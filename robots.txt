@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mirabulb.app/sitemap.xml

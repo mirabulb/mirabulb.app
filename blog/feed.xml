@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mirabulb blog</title>
+    <link>https://mirabulb.app/blog/</link>
+    <atom:link href="https://mirabulb.app/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Notes on making Mirabulb, holiday lights for the Mac.</description>
+    <language>en</language>
+    <item>
+      <title>Why I made Mirabulb</title>
+      <link>https://mirabulb.app/blog/why-mirabulb/</link>
+      <guid>https://mirabulb.app/blog/why-mirabulb/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Story</category>
+      <description>A string of holiday lights for the top of your Mac’s screen, calm enough to leave on while you work.</description>
+    </item>
+    <item>
+      <title>Get started with Mirabulb in a minute</title>
+      <link>https://mirabulb.app/blog/get-started/</link>
+      <guid>https://mirabulb.app/blog/get-started/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Tutorial</category>
+      <description>Turn the lights on and off, pick a theme and find Settings, all from the bulb in your menu bar.</description>
+    </item>
+    <item>
+      <title>Keep the lights calm while you work</title>
+      <link>https://mirabulb.app/blog/calm-while-you-work/</link>
+      <guid>https://mirabulb.app/blog/calm-while-you-work/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Tutorial</category>
+      <description>See-through bulbs near the pointer, a quieter evening, and steady lights over full-screen apps.</description>
+    </item>
+  </channel>
+</rss>

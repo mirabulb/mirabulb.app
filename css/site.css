@@ -1,0 +1,973 @@
+/* Mirabulb's site: the base tokens, header, footer and text pages. Colours from design/brand/tokens.json (dark roles,
+   with Increase Contrast for prefers-contrast: more). No fonts, images or scripts from other sites. */
+
+:root {
+    --night: #0E1626;
+    --surface: #16233A;
+    --paper: #FBF6EE;
+    --muted: #9AA3B5;
+    --brand: #FF932C;
+    --glow: #F4C288;
+    --line: rgba(251, 246, 238, 0.1);
+    --well: rgba(0, 0, 0, 0.25);
+    --shadow: rgba(0, 0, 0, 0.35);
+    --on-brand: #0E1626;
+    --bulb-edge: transparent;
+    --candy-cable: #E9E4DC;
+    --knob-x: 1.25rem;
+    --show-sun: none;
+    --show-moon: block;
+    --measure: 40rem;
+    color-scheme: dark;
+}
+
+/* Light and dark start from the system. The header's one switch flips to the other appearance for this page only:
+   the site keeps nothing in the browser, so the next page starts from the system again. Light roles from
+   design/brand/tokens.json; the variable names keep their dark meaning (--night is the page, --paper the text). */
+@media (prefers-color-scheme: light) {
+    :root:not(:has(.appearance input:checked)) {
+        --night: #FBF6EE;
+        --surface: #FFFFFF;
+        --paper: #1A1F2B;
+        --muted: #5A6478;
+        --brand: #A34A00;
+        --line: rgba(26, 31, 43, 0.12);
+        --well: rgba(26, 31, 43, 0.07);
+        --shadow: rgba(26, 31, 43, 0.12);
+        --on-brand: #FFFFFF;
+        --bulb-edge: rgba(26, 31, 43, 0.35);
+        --candy-cable: #B9B2A8;
+        --knob-x: 0rem;
+        --show-sun: block;
+        --show-moon: none;
+        color-scheme: light;
+    }
+}
+
+@media not all and (prefers-color-scheme: light) {
+    :root:has(.appearance input:checked) {
+        --night: #FBF6EE;
+        --surface: #FFFFFF;
+        --paper: #1A1F2B;
+        --muted: #5A6478;
+        --brand: #A34A00;
+        --line: rgba(26, 31, 43, 0.12);
+        --well: rgba(26, 31, 43, 0.07);
+        --shadow: rgba(26, 31, 43, 0.12);
+        --on-brand: #FFFFFF;
+        --bulb-edge: rgba(26, 31, 43, 0.35);
+        --candy-cable: #B9B2A8;
+        --knob-x: 0rem;
+        --show-sun: block;
+        --show-moon: none;
+        color-scheme: light;
+    }
+}
+
+@media (prefers-contrast: more) {
+    :root {
+        --muted: var(--paper);
+    }
+}
+
+/* Ember IC, light-ic's brand text, wherever the light roles are on. */
+@media (prefers-contrast: more) and (prefers-color-scheme: light) {
+    :root:not(:has(.appearance input:checked)) {
+        --brand: #7F3800;
+    }
+}
+
+@media (prefers-contrast: more) and (not (prefers-color-scheme: light)) {
+    :root:has(.appearance input:checked) {
+        --brand: #7F3800;
+    }
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+/* Large screens and TVs, viewed from further away: everything is sized in rem, so it grows together. */
+@media (min-width: 1800px) {
+    html { font-size: 118.75%; }
+}
+
+@media (min-width: 2400px) {
+    html { font-size: 150%; }
+}
+
+@media (min-width: 3200px) {
+    html { font-size: 200%; }
+}
+
+body {
+    margin: 0;
+    background: var(--night);
+    color: var(--paper);
+    font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    min-height: 100vh;
+    overflow-wrap: anywhere;
+    overflow-x: clip;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: var(--brand);
+    text-underline-offset: 0.15em;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -3rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--surface);
+    z-index: 1;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/* Header and footer: the same markup on every page, checked by scripts/website/check.sh. */
+
+.site-header,
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
+    padding: 1rem max(1.25rem, calc((100% - 60rem) / 2));
+}
+
+.site-header {
+    border-bottom: 1px solid var(--line);
+}
+
+.wordmark {
+    color: var(--paper);
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+}
+
+.wordmark img {
+    width: 1.75rem;
+    height: 1.75rem;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav a {
+    display: inline-block;
+    padding: 0.6rem 0;
+    color: var(--paper);
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    color: var(--brand);
+}
+
+/* Names never break mid-word, whatever the body's overflow-wrap does to long text. */
+.wordmark,
+.site-nav a,
+.site-tools {
+    overflow-wrap: normal;
+    white-space: nowrap;
+}
+
+.site-tools {
+    flex-wrap: wrap;
+}
+
+/* Appearance and language, at the header's end. */
+
+.site-tools {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.appearance {
+    position: relative;
+    display: inline-flex;
+    cursor: pointer;
+}
+
+.appearance input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.appearance .track {
+    position: relative;
+    display: block;
+    width: 3.25rem;
+    height: 2rem;
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--muted);
+}
+
+/* The knob shows the appearance on screen: a moon on the right in Dark, a sun on the left in Light. */
+.appearance .knob {
+    position: absolute;
+    top: 0.2rem;
+    left: 0.2rem;
+    display: grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background: var(--paper);
+    color: var(--night);
+    transform: translateX(var(--knob-x));
+    transition: transform 0.2s;
+}
+
+.appearance svg {
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+}
+
+.appearance .sun { display: var(--show-sun); }
+.appearance .moon { display: var(--show-moon); }
+/* The switch is named for what it does next: display none takes the other name out of the accessibility tree. */
+.appearance .to-light { display: var(--show-moon); }
+.appearance .to-dark { display: var(--show-sun); }
+
+.appearance:has(:focus-visible) .track {
+    outline: 3px solid var(--brand);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .appearance .knob { transition: none; }
+}
+
+.language {
+    position: relative;
+}
+
+.language summary {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 2.25rem;
+    padding: 0 0.6rem;
+    border-radius: 999px;
+    background: var(--well);
+    color: var(--paper);
+    font-size: 0.875rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.language .code {
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.language summary::-webkit-details-marker {
+    display: none;
+}
+
+.language summary::after {
+    content: "";
+    width: 0.4rem;
+    height: 0.4rem;
+    margin: -0.2rem 0.1rem 0 0.1rem;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.2s;
+}
+
+.language[open] summary::after {
+    margin-top: 0.2rem;
+    transform: rotate(-135deg);
+}
+
+.language summary svg {
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+}
+
+.language ul {
+    position: absolute;
+    inset-inline-end: 0;
+    z-index: 2;
+    min-width: 10rem;
+    margin: 0.4rem 0 0;
+    padding: 0.35rem;
+    list-style: none;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    box-shadow: 0 0.75rem 2rem var(--shadow);
+}
+
+.language a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    color: var(--paper);
+    text-decoration: none;
+}
+
+.language a[aria-current] {
+    font-weight: 600;
+}
+
+.language a:hover {
+    background: var(--well);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Narrow windows: the wordmark and the switchers share the first row, the nav takes the second. */
+@media (max-width: 760px) {
+    .site-header {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: space-between;
+        grid-template-areas: "mark tools" "nav nav";
+        align-items: center;
+    }
+
+    .wordmark { grid-area: mark; }
+    .site-tools { grid-area: tools; gap: 0.5rem; flex-wrap: nowrap; }
+    .site-nav { grid-area: nav; }
+}
+
+@media (max-width: 480px) {
+    .site-nav ul { gap: 0 0.7rem; }
+    .site-nav a { font-size: 0.9375rem; }
+    .language summary { padding: 0 0.5rem; }
+}
+
+@media (max-width: 320px) {
+    /* The switchers share the wordmark's row, so the header leaves most of a watch screen to the page. */
+    .site-header { grid-template-columns: auto auto; justify-content: space-between; grid-template-areas: "mark tools" "nav nav"; padding-block: 0.375rem; }
+    .site-tools { flex-wrap: nowrap; gap: 0.375rem; }
+    .site-nav ul { gap: 0 0.5rem; }
+    .site-nav a { padding-block: 0.125rem; }
+    /* The globe alone: the language's name stays for screen readers. */
+    .language summary { font-size: 0; gap: 0; padding: 0 0.4rem; }
+    .language summary { min-height: 2rem; }
+}
+
+.site-footer {
+    margin-top: auto;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9375rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* Text pages: privacy, support, the holding page and 404. */
+
+.page {
+    width: 100%;
+    max-width: calc(var(--measure) + 2.5rem);
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    margin: 0 0 0.5rem;
+}
+
+h2 {
+    font-size: 1.375rem;
+    margin: 2.5rem 0 0.5rem;
+}
+
+.updated,
+.lede-note {
+    color: var(--muted);
+    margin-top: 0;
+}
+
+.lede {
+    font-size: 1.1875rem;
+}
+
+.contact {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0 0;
+}
+
+.contact p {
+    margin: 0.25rem 0;
+}
+
+.faq details {
+    border-bottom: 1px solid var(--line);
+}
+
+.faq summary {
+    cursor: pointer;
+    padding: 0.9rem 0;
+    font-weight: 600;
+    min-height: 44px;
+}
+
+.faq details > :not(summary) {
+    margin-top: 0;
+}
+
+.faq details[open] {
+    padding-bottom: 0.75rem;
+}
+
+kbd {
+    font: inherit;
+    font-size: 0.9em;
+    padding: 0.05em 0.35em;
+    border: 1px solid var(--muted);
+    border-radius: 4px;
+}
+
+.holding {
+    text-align: center;
+    padding-top: clamp(1rem, 10vh, 6rem);
+}
+
+/* Watches and very narrow windows: less padding, smaller headings. */
+@media (max-width: 320px) {
+    body { font-size: 0.9375rem; }
+    .festive .string { margin-top: 0; }
+    .page { padding: 1.25rem 0.75rem 2rem; }
+    .site-header, .site-footer { padding: 0.5rem 0.75rem; gap: 0 1rem; }
+    /* The icon alone: the name stays for screen readers, and the row has room for both switchers. */
+    .wordmark { font-size: 0; gap: 0; min-height: 2rem; }
+    .wordmark img { width: 1.25rem; height: 1.25rem; }
+    .site-nav ul { gap: 0 0.75rem; }
+    .site-nav a { padding: 0.25rem 0; font-size: 0.875rem; min-height: 24px; }
+    .contact { padding: 1rem; }
+    .lede { font-size: 1rem; }
+    h1 { font-size: 1.625rem; }
+    h2 { font-size: 1.1875rem; }
+}
+
+.holding .glyph {
+    width: 4rem;
+    height: 4rem;
+}
+
+/* The home page's string of lights and the panel that plays with it. CSS only, driven by the panel's radios through
+   :has(), so the page runs no script. The default twinkle can be stopped right in the panel (Steady or Lights off),
+   which WCAG 2.2.2 asks of motion that starts by itself, and nothing moves under Reduce Motion. */
+
+.festive {
+    padding-top: 0;
+    --c-a: #E8463A;
+    --c-b: #3DBA5C;
+    --c-c: #E8463A;
+    --cable: #1E4C2B;
+    --glow: 1;
+}
+
+.festive:has(.theme-warm input:checked) { --c-a: #F8D5AC; --c-b: #F8D5AC; --c-c: #F8D5AC; }
+.festive:has(.theme-candy input:checked) { --c-a: #E8463A; --c-b: #FFF4EA; --c-c: #E8463A; --cable: var(--candy-cable); }
+.festive:has(.theme-gold input:checked) { --c-a: #FFE08A; --c-b: #DDE3EC; --c-c: #FFE08A; --cable: #2A2F38; }
+.festive:has(.bright-80 input:checked) { --glow: 0.8; }
+.festive:has(.bright-60 input:checked) { --glow: 0.6; }
+
+.festive .string {
+    display: block;
+    width: 100vw;
+    height: clamp(5rem, 9vw, 9rem);
+    margin: -2.5rem calc(50% - 50vw) clamp(1.5rem, 5vh, 3.5rem);
+    /* Hangs at the top of the window as the page scrolls, and lets clicks through, as the app's lights do. */
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    pointer-events: none;
+    /* Text scrolling up under the string fades into the page colour, so bulbs never sit on legible words. */
+    background: linear-gradient(var(--night) 62%, transparent);
+}
+
+.string .cable {
+    fill: none;
+    stroke: var(--cable);
+    stroke-width: 3;
+    transition: stroke 0.4s;
+}
+
+.string .cap { fill: #3A3F48; }
+.string .k-a { --c: var(--c-a); }
+.string .k-b { --c: var(--c-b); }
+.string .k-c { --c: var(--c-c); }
+
+.string .glass {
+    fill: var(--c);
+    opacity: var(--glow);
+    /* Pale bulbs keep an edge on Paper; none on Night. */
+    stroke: var(--bulb-edge);
+    stroke-width: 1;
+    transition: fill 0.4s, opacity 0.4s;
+}
+
+.string .halo {
+    fill: var(--c);
+    opacity: calc(var(--glow) * 0.35);
+    filter: blur(6px);
+    transition: fill 0.4s, opacity 0.4s;
+}
+
+/* Candles for the Classics, globes for Candy Cane and Gold and Silver, as the app's themes have them. */
+.string .globe { display: none; }
+.festive:has(.theme-candy input:checked) .string .globe,
+.festive:has(.theme-gold input:checked) .string .globe { display: inline; }
+.festive:has(.theme-candy input:checked) .string .candle,
+.festive:has(.theme-gold input:checked) .string .candle { display: none; }
+
+.festive:has(.switch input:not(:checked)) .string .glass { fill: #4A505C; opacity: 0.6; }
+.festive:has(.switch input:not(:checked)) .string .halo { opacity: 0; }
+
+/* Patterns. Twinkle, the default, lets each bulb breathe at its own pace, so the string never pulses in step: the glass
+   dims to 40% and its glow swells as it comes back, never off. Chase sends a brighter wave along the string. Both stay far
+   slower than the app's cap of two flashes a second. */
+@keyframes twinkle {
+    0%, 100% { opacity: var(--glow); }
+    48% { opacity: calc(var(--glow) * 0.4); }
+    62% { opacity: calc(var(--glow) * 0.55); }
+}
+
+@keyframes halo {
+    0%, 100% { opacity: calc(var(--glow) * 0.6); }
+    48% { opacity: calc(var(--glow) * 0.08); }
+}
+
+@keyframes chase {
+    0%, 30%, 100% { opacity: calc(var(--glow) * 0.45); }
+    12% { opacity: var(--glow); }
+}
+
+@keyframes chase-halo {
+    0%, 30%, 100% { opacity: calc(var(--glow) * 0.1); }
+    12% { opacity: calc(var(--glow) * 0.7); }
+}
+
+/* Six paces that never line up for long, so neighbours drift in and out of step. */
+.string .d0 { --pace: 3.1s; --lag: 0s; }
+.string .d1 { --pace: 2.7s; --lag: -0.8s; }
+.string .d2 { --pace: 3.7s; --lag: -1.9s; }
+.string .d3 { --pace: 2.9s; --lag: -1.2s; }
+.string .d4 { --pace: 4.1s; --lag: -2.6s; }
+.string .d5 { --pace: 3.4s; --lag: -0.4s; }
+
+.festive:has(.pattern-twinkle input:checked):has(.switch input:checked) .string .glass {
+    animation: twinkle var(--pace) ease-in-out var(--lag) infinite;
+}
+
+.festive:has(.pattern-twinkle input:checked):has(.switch input:checked) .string .halo {
+    animation: halo var(--pace) ease-in-out var(--lag) infinite;
+}
+
+.festive:has(.pattern-chase input:checked):has(.switch input:checked) .string .glass {
+    animation: chase 2s ease-in-out var(--step) infinite;
+}
+
+.festive:has(.pattern-chase input:checked):has(.switch input:checked) .string .halo {
+    animation: chase-halo 2s ease-in-out var(--step) infinite;
+}
+
+.string .s0 { --step: -2s; }
+.string .s1 { --step: -1.75s; }
+.string .s2 { --step: -1.5s; }
+.string .s3 { --step: -1.25s; }
+.string .s4 { --step: -1s; }
+.string .s5 { --step: -0.75s; }
+.string .s6 { --step: -0.5s; }
+.string .s7 { --step: -0.25s; }
+
+@media (prefers-reduced-motion: reduce) {
+    .festive .string :is(.glass, .halo) { animation: none !important; transition: none; }
+}
+
+/* The panel: a sketch of the app's 340 pt quick panel, in the brand's Night surface. */
+
+.panel {
+    max-width: 26rem;
+    margin: 2.5rem auto 2rem;
+    padding: 0.5rem 1.25rem 1rem;
+    text-align: start;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    box-shadow: 0 1.25rem 3rem var(--shadow);
+}
+
+.panel .row {
+    margin: 0;
+    padding: 0.85rem 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+}
+
+.panel .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 0;
+}
+
+.panel h2 {
+    margin: 0;
+    font-size: 1.0625rem;
+}
+
+.panel legend {
+    float: left;
+    width: 100%;
+    margin-bottom: 0.5rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+
+.panel .choices {
+    clear: both;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    padding: 0.2rem;
+    background: var(--well);
+    border-radius: 0.6rem;
+}
+
+.panel .choices label {
+    flex: 1 1 auto;
+    position: relative;
+}
+
+.panel input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    margin: 0;
+}
+
+.panel .choices span {
+    display: block;
+    min-height: 2.25rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: 0.45rem;
+    text-align: center;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.panel .choices label:has(input:checked) span {
+    background: var(--paper);
+    color: var(--night);
+    font-weight: 600;
+}
+
+.panel label:has(input:focus-visible) span,
+.switch:has(input:focus-visible) .track {
+    outline: 3px solid var(--brand);
+    outline-offset: 2px;
+}
+
+/* Theme choices carry their colours as a small dot. */
+.panel .theme span::before {
+    content: "";
+    display: inline-block;
+    width: 0.6rem;
+    height: 0.6rem;
+    margin-inline-end: 0.35rem;
+    border-radius: 50%;
+    vertical-align: 0.05em;
+    box-shadow: 0 0 0 1px var(--line);
+}
+
+.panel .theme-warm span::before { background: #F8D5AC; }
+.panel .theme-holly span::before { background: linear-gradient(90deg, #E8463A 50%, #3DBA5C 50%); }
+.panel .theme-candy span::before { background: linear-gradient(90deg, #E8463A 50%, #FFF4EA 50%); }
+.panel .theme-gold span::before { background: linear-gradient(90deg, #FFE08A 50%, #DDE3EC 50%); }
+
+.switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.switch input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+.switch .track {
+    width: 2.6rem;
+    height: 1.5rem;
+    border-radius: 1rem;
+    background: #4A505C;
+    position: relative;
+    transition: background 0.2s;
+}
+
+.switch .track::after {
+    content: "";
+    position: absolute;
+    top: 0.15rem;
+    left: 0.15rem;
+    width: 1.2rem;
+    height: 1.2rem;
+    border-radius: 50%;
+    background: #FFFFFF;
+    transition: transform 0.2s;
+}
+
+.switch:has(input:checked) .track { background: #34C759; }
+.switch:has(input:checked) .track::after { transform: translateX(1.1rem); }
+
+.panel .note {
+    margin: 0.5rem 0 0;
+    color: var(--muted);
+    font-size: 0.8125rem;
+}
+
+.panel .theme .choices {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 320px) {
+    .festive .string { margin-top: 0; }
+    .panel { padding: 0.25rem 0.75rem 0.75rem; }
+    .panel .theme .choices { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Blog, Updates and Feature requests: pages scripts/website/build.sh makes. */
+
+.posts {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+}
+
+.posts li {
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--line);
+}
+
+.posts a {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--paper);
+    text-decoration: none;
+}
+
+.posts a:hover {
+    text-decoration: underline;
+}
+
+.posts time,
+.release time {
+    display: block;
+    color: var(--muted);
+    font-size: 0.9375rem;
+}
+
+.posts p {
+    margin: 0.35rem 0 0;
+}
+
+.post h2 {
+    margin-top: 2rem;
+}
+
+.back {
+    margin-top: 3rem;
+}
+
+.release {
+    border-top: 1px solid var(--line);
+    margin-top: 2rem;
+}
+
+.release h2 {
+    margin-top: 1.5rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0 1rem;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.6rem 1.1rem;
+    border-radius: 0.6rem;
+    background: var(--brand);
+    color: var(--on-brand);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.button.secondary {
+    background: transparent;
+    color: var(--paper);
+    box-shadow: inset 0 0 0 1px var(--muted);
+}
+
+.roadmap {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    gap: 1rem;
+}
+
+.roadmap section {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    padding: 0.25rem 1rem 0.75rem;
+}
+
+.roadmap h3 {
+    font-size: 1rem;
+    margin: 0.75rem 0 0.5rem;
+}
+
+.roadmap ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.roadmap .empty {
+    list-style: none;
+    margin-left: -1.1rem;
+    color: var(--muted);
+}
+
+/* A post's kind, Tutorial or Story, above its title. */
+.kind {
+    display: inline-block;
+    margin: 0 0 0.25rem;
+    color: var(--brand);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+.posts .kind { display: block; }
+
+/* Pictures and videos from the app in posts and on the home page. */
+.about {
+    max-width: 40rem;
+    margin: 3rem auto 0;
+    text-align: start;
+}
+
+.about h2 {
+    margin-top: 2rem;
+}
+
+.about ul {
+    padding-inline-start: 1.25rem;
+}
+
+.about li + li {
+    margin-top: 0.4rem;
+}
+
+.media {
+    margin: 1.75rem 0;
+}
+
+.media img,
+.media video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+    border-radius: 0.75rem;
+    border: 1px solid var(--line);
+    background: var(--surface);
+}
+
+.media video {
+    width: 100%;
+}
+
+/* Japanese headings break between phrases, not mid-word, where the browser can tell them apart. */
+:lang(ja) :is(h1, h2, h3) {
+    word-break: auto-phrase;
+}
