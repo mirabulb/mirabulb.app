@@ -550,9 +550,19 @@ kbd {
     pointer-events: none;
     /* Text scrolling up under the string fades into the page colour, so bulbs never sit on legible words. */
     background: linear-gradient(var(--night) 62%, transparent);
-    /* Covers the strip above the window's top too: Safari on iPhone shows the page under its status bar, where words
-       scrolled past the string would show above the bulbs. The shadow ends at the string's top edge. */
-    box-shadow: 0 calc(-50vh - clamp(5rem, 9vw, 9rem)) 0 50vh var(--night);
+}
+
+/* Safari on iPhone shows the page under its status bar, above the window's top edge, so words scrolled past the
+   stuck string would show above the bulbs. A page-coloured cover sits wholly above the window, so it hides only that
+   strip and never the header while the string still hangs below it. */
+body:has(.festive .string)::before {
+    content: "";
+    position: fixed;
+    inset: auto 0 100% 0;
+    height: 100vh;
+    z-index: 2;
+    pointer-events: none;
+    background: var(--night);
 }
 
 .string .cable {
