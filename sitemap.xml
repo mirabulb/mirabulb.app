@@ -309,6 +309,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/blog/why-mirabulb/"/>
   </url>
   <url>
+    <loc>https://mirabulb.app/christmas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/christmas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/christmas/"/>
+  </url>
+  <url>
     <loc>https://mirabulb.app/ideas/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/ideas/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/ideas/"/>

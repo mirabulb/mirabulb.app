@@ -487,6 +487,16 @@ h2 {
     margin: 0.25rem 0;
 }
 
+/* The download page: install steps, and commands and checksums that must wrap on a watch rather than scroll. */
+
+.steps li {
+    margin: 0.4rem 0;
+}
+
+.page code {
+    overflow-wrap: anywhere;
+}
+
 .faq details {
     border-bottom: 1px solid var(--line);
 }
