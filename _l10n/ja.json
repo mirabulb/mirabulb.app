@@ -168,7 +168,6 @@
   "The quick panel: the Lights switch and Brightness, six theme pictures, three densities with Bulb size, and the Twinkle pattern, with Settings and Quit Mirabulb at the foot": "クイックパネル：LightsスイッチとBrightness、6つのテーマの画像、Bulb size付きの3つの密度、Twinkleパターン、下部にSettingsとQuit Mirabulb",
   "Video: a pointer moves under the lights and the bulbs near it turn see-through, then light up again as it leaves": "ビデオ：ポインタがライトの下を通ると近くの電球が透け、離れると再び灯る",
   "Video: the lights change from Classic Warm to Holly, Candy Cane, then Gold and Silver, below the menu bar": "ビデオ：メニューバーの下で、ライトがClassic WarmからHolly、Candy Cane、Gold and Silverへと変わる",
-  "Video: the lights first steady, captioned Steady, then twinkling, captioned Twinkle": "ビデオ：最初は「Steady」の字幕で動かないライト、次に「Twinkle」の字幕できらめくライト",
   "Video: warm white lights twinkling just below the menu bar of a Mac desktop": "ビデオ：Macのデスクトップで、メニューバーのすぐ下に温かい白のライトがきらめく",
   "Switch to light": "ライトに切り替え",
   "Switch to dark": "ダークに切り替え",
@@ -212,6 +211,8 @@
   "Mirabulb feature requests: suggest and vote on ideas": "Mirabulbへの機能リクエスト：提案と投票",
   "Mirabulb blog": "Mirabulbブログ",
   "Privacy: Mirabulb collects no data": "プライバシー：Mirabulbはデータを収集しません",
-  "Support and FAQ for holiday lights on Mac · Mirabulb": "Macのホリデーライトのサポートとよくある質問 · Mirabulb"
+  "Support and FAQ for holiday lights on Mac · Mirabulb": "Macのホリデーライトのサポートとよくある質問 · Mirabulb",
+  "In the clip below, the lights start on <strong>Steady</strong>, then switch to <strong>Twinkle</strong>.": "下のクリップでは、ライトは <strong>Steady</strong> で始まり、その後 <strong>Twinkle</strong> に切り替わります。",
+  "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "動画：暖かい白のホリデーライトが Mac の画面上端に沿って静かに灯り、やがてきらめき始める"
  }
 }

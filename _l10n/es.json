@@ -168,7 +168,6 @@
   "The quick panel: the Lights switch and Brightness, six theme pictures, three densities with Bulb size, and the Twinkle pattern, with Settings and Quit Mirabulb at the foot": "El panel rápido: el interruptor Lights y Brightness, seis imágenes de temas, tres densidades con Bulb size y el patrón Twinkle, con Settings y Quit Mirabulb al pie",
   "Video: a pointer moves under the lights and the bulbs near it turn see-through, then light up again as it leaves": "Vídeo: un puntero pasa bajo las luces y las bombillas cercanas se vuelven transparentes, y se vuelven a encender cuando se aleja",
   "Video: the lights change from Classic Warm to Holly, Candy Cane, then Gold and Silver, below the menu bar": "Vídeo: las luces cambian de Classic Warm a Holly, Candy Cane y luego Gold and Silver, bajo la barra de menús",
-  "Video: the lights first steady, captioned Steady, then twinkling, captioned Twinkle": "Vídeo: las luces primero quietas, con el rótulo Steady, y luego parpadeando, con el rótulo Twinkle",
   "Video: warm white lights twinkling just below the menu bar of a Mac desktop": "Vídeo: luces de blanco cálido parpadean justo debajo de la barra de menús de un escritorio de Mac",
   "Switch to light": "Cambiar a claro",
   "Switch to dark": "Cambiar a oscuro",
@@ -212,6 +211,8 @@
   "Mirabulb feature requests: suggest and vote on ideas": "Sugerencias para Mirabulb: propón y vota ideas",
   "Mirabulb blog": "Blog de Mirabulb",
   "Privacy: Mirabulb collects no data": "Privacidad: Mirabulb no recopila datos",
-  "Support and FAQ for holiday lights on Mac · Mirabulb": "Soporte y preguntas sobre luces festivas en Mac · Mirabulb"
+  "Support and FAQ for holiday lights on Mac · Mirabulb": "Soporte y preguntas sobre luces festivas en Mac · Mirabulb",
+  "In the clip below, the lights start on <strong>Steady</strong>, then switch to <strong>Twinkle</strong>.": "En el clip de abajo, las luces empiezan en <strong>Steady</strong> y luego cambian a <strong>Twinkle</strong>.",
+  "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Vídeo: luces navideñas de blanco cálido brillan fijas a lo largo de la parte superior de una pantalla de Mac y luego empiezan a centellear"
  }
 }

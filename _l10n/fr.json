@@ -168,7 +168,6 @@
   "The quick panel: the Lights switch and Brightness, six theme pictures, three densities with Bulb size, and the Twinkle pattern, with Settings and Quit Mirabulb at the foot": "Le panneau rapide : l’interrupteur Lights et Brightness, six images de thèmes, trois densités avec Bulb size et le motif Twinkle, avec Settings et Quit Mirabulb en bas",
   "Video: a pointer moves under the lights and the bulbs near it turn see-through, then light up again as it leaves": "Vidéo : un pointeur passe sous les lumières, les ampoules proches deviennent transparentes puis se rallument quand il s’éloigne",
   "Video: the lights change from Classic Warm to Holly, Candy Cane, then Gold and Silver, below the menu bar": "Vidéo : les lumières passent de Classic Warm à Holly, Candy Cane puis Gold and Silver, sous la barre des menus",
-  "Video: the lights first steady, captioned Steady, then twinkling, captioned Twinkle": "Vidéo : les lumières d’abord fixes, légendées Steady, puis scintillantes, légendées Twinkle",
   "Video: warm white lights twinkling just below the menu bar of a Mac desktop": "Vidéo : des lumières blanc chaud scintillent juste sous la barre des menus d’un bureau Mac",
   "Switch to light": "Passer au mode clair",
   "Switch to dark": "Passer au mode sombre",
@@ -212,6 +211,8 @@
   "Mirabulb feature requests: suggest and vote on ideas": "Suggestions pour Mirabulb : proposez et votez",
   "Mirabulb blog": "Blog de Mirabulb",
   "Privacy: Mirabulb collects no data": "Confidentialité : Mirabulb ne collecte aucune donnée",
-  "Support and FAQ for holiday lights on Mac · Mirabulb": "Assistance et FAQ des lumières de fête sur Mac · Mirabulb"
+  "Support and FAQ for holiday lights on Mac · Mirabulb": "Assistance et FAQ des lumières de fête sur Mac · Mirabulb",
+  "In the clip below, the lights start on <strong>Steady</strong>, then switch to <strong>Twinkle</strong>.": "Dans la vidéo ci-dessous, les lumières commencent sur <strong>Steady</strong>, puis passent à <strong>Twinkle</strong>.",
+  "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Vidéo : des guirlandes blanc chaud brillent sans bouger en haut d’un écran de Mac, puis se mettent à scintiller"
  }
 }

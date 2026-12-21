@@ -168,7 +168,6 @@
   "The quick panel: the Lights switch and Brightness, six theme pictures, three densities with Bulb size, and the Twinkle pattern, with Settings and Quit Mirabulb at the foot": "Das Schnellmenü: der Lights-Schalter und Brightness, sechs Themenbilder, drei Dichten mit Bulb size und das Muster Twinkle, unten Settings und Quit Mirabulb",
   "Video: a pointer moves under the lights and the bulbs near it turn see-through, then light up again as it leaves": "Video: Ein Zeiger bewegt sich unter den Lichtern, die Birnen in seiner Nähe werden durchsichtig und leuchten wieder auf, wenn er weiterzieht",
   "Video: the lights change from Classic Warm to Holly, Candy Cane, then Gold and Silver, below the menu bar": "Video: Die Lichter wechseln von Classic Warm zu Holly, Candy Cane und dann Gold and Silver, unter der Menüleiste",
-  "Video: the lights first steady, captioned Steady, then twinkling, captioned Twinkle": "Video: Die Lichter zuerst ruhig, mit der Beschriftung Steady, dann funkelnd, mit der Beschriftung Twinkle",
   "Video: warm white lights twinkling just below the menu bar of a Mac desktop": "Video: Warmweiße Lichter funkeln direkt unter der Menüleiste eines Mac-Schreibtischs",
   "Switch to light": "Zu hell wechseln",
   "Switch to dark": "Zu dunkel wechseln",
@@ -212,6 +211,8 @@
   "Mirabulb feature requests: suggest and vote on ideas": "Funktionswünsche für Mirabulb: vorschlagen und abstimmen",
   "Mirabulb blog": "Mirabulb-Blog",
   "Privacy: Mirabulb collects no data": "Datenschutz: Mirabulb sammelt keine Daten",
-  "Support and FAQ for holiday lights on Mac · Mirabulb": "Support und FAQ zur Lichterkette am Mac · Mirabulb"
+  "Support and FAQ for holiday lights on Mac · Mirabulb": "Support und FAQ zur Lichterkette am Mac · Mirabulb",
+  "In the clip below, the lights start on <strong>Steady</strong>, then switch to <strong>Twinkle</strong>.": "Im Clip unten leuchten die Lichter zuerst mit <strong>Steady</strong> und wechseln dann zu <strong>Twinkle</strong>.",
+  "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Video: Warmweiße Lichterketten leuchten ruhig am oberen Rand eines Mac-Bildschirms und beginnen dann zu funkeln"
  }
 }

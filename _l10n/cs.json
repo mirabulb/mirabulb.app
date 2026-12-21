@@ -168,7 +168,6 @@
   "The quick panel: the Lights switch and Brightness, six theme pictures, three densities with Bulb size, and the Twinkle pattern, with Settings and Quit Mirabulb at the foot": "Rychlý panel: přepínač Lights a Brightness, šest obrázků motivů, tři hustoty s Bulb size a vzor Twinkle, dole Settings a Quit Mirabulb",
   "Video: a pointer moves under the lights and the bulbs near it turn see-through, then light up again as it leaves": "Video: ukazatel projede pod světly, žárovky u něj zprůhlední a zase se rozsvítí, když se vzdálí",
   "Video: the lights change from Classic Warm to Holly, Candy Cane, then Gold and Silver, below the menu bar": "Video: světla se pod řádkem nabídek mění z Classic Warm na Holly, Candy Cane a pak Gold and Silver",
-  "Video: the lights first steady, captioned Steady, then twinkling, captioned Twinkle": "Video: nejdřív nehybná světla s popiskem Steady, pak třpytivá s popiskem Twinkle",
   "Video: warm white lights twinkling just below the menu bar of a Mac desktop": "Video: teple bílá světla se třpytí těsně pod řádkem nabídek na ploše Macu",
   "Switch to light": "Přepnout na světlý",
   "Switch to dark": "Přepnout na tmavý",
@@ -212,6 +211,8 @@
   "Mirabulb feature requests: suggest and vote on ideas": "Návrhy funkcí pro Mirabulb: navrhujte a hlasujte",
   "Mirabulb blog": "Blog Mirabulb",
   "Privacy: Mirabulb collects no data": "Soukromí: Mirabulb nesbírá žádná data",
-  "Support and FAQ for holiday lights on Mac · Mirabulb": "Podpora a časté dotazy ke světýlkům na Macu · Mirabulb"
+  "Support and FAQ for holiday lights on Mac · Mirabulb": "Podpora a časté dotazy ke světýlkům na Macu · Mirabulb",
+  "In the clip below, the lights start on <strong>Steady</strong>, then switch to <strong>Twinkle</strong>.": "V klipu níže svítí světla nejdřív v režimu <strong>Steady</strong>, pak přepnou na <strong>Twinkle</strong>.",
+  "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Video: teple bílá vánoční světla svítí klidně podél horního okraje obrazovky Macu a pak se rozblikají"
  }
 }

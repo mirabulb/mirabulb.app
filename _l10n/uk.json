@@ -168,7 +168,6 @@
   "The quick panel: the Lights switch and Brightness, six theme pictures, three densities with Bulb size, and the Twinkle pattern, with Settings and Quit Mirabulb at the foot": "Швидка панель: перемикач Lights і Brightness, шість зображень тем, три щільності з Bulb size і візерунок Twinkle, унизу Settings і Quit Mirabulb",
   "Video: a pointer moves under the lights and the bulbs near it turn see-through, then light up again as it leaves": "Відео: вказівник проходить під вогниками, лампочки біля нього стають прозорими й знову світять, коли він віддаляється",
   "Video: the lights change from Classic Warm to Holly, Candy Cane, then Gold and Silver, below the menu bar": "Відео: вогники змінюються з Classic Warm на Holly, Candy Cane, а потім Gold and Silver під рядком меню",
-  "Video: the lights first steady, captioned Steady, then twinkling, captioned Twinkle": "Відео: спершу нерухомі вогники з підписом Steady, потім мерехтливі з підписом Twinkle",
   "Video: warm white lights twinkling just below the menu bar of a Mac desktop": "Відео: теплі білі вогники мерехтять просто під рядком меню на робочому столі Mac",
   "Switch to light": "Перейти до світлої",
   "Switch to dark": "Перейти до темної",
@@ -212,6 +211,8 @@
   "Mirabulb feature requests: suggest and vote on ideas": "Пропозиції для Mirabulb: пропонуйте й голосуйте",
   "Mirabulb blog": "Блог Mirabulb",
   "Privacy: Mirabulb collects no data": "Конфіденційність: Mirabulb не збирає даних",
-  "Support and FAQ for holiday lights on Mac · Mirabulb": "Підтримка й запитання про святкові вогники на Mac · Mirabulb"
+  "Support and FAQ for holiday lights on Mac · Mirabulb": "Підтримка й запитання про святкові вогники на Mac · Mirabulb",
+  "In the clip below, the lights start on <strong>Steady</strong>, then switch to <strong>Twinkle</strong>.": "У кліпі нижче вогники спершу світять у режимі <strong>Steady</strong>, а потім перемикаються на <strong>Twinkle</strong>.",
+  "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Відео: теплі білі святкові вогники рівно світять уздовж верхнього краю екрана Mac, а потім починають мерехтіти"
  }
 }
