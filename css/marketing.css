@@ -1,0 +1,227 @@
+/* Mirabulb marketing pages: home, press and the season pages.
+   Loaded after site.css, which owns the Night page, the header, the footer and the skip link.
+   Colours come from design/brand/tokens.json; bulb colours from Presets.swift. */
+
+/* Fontsource's subsets of Fraunces 5.3.2, unmodified. A browser fetches latin-ext or vietnamese only for a page
+   that uses those letters (Czech, Polish, Vietnamese and the like). */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-soft-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-ext-soft-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/fraunces-vietnamese-soft-normal.woff2") format("woff2-variations");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+:root {
+  --night-top: #152035;
+  --night-surface: #16233A;
+  --muted-dark: #9AA3B5;
+  --candlelight: #FF932C;
+
+  /* site.css sets the page in Night; these name the roles this file uses. */
+  --fg: var(--paper, #FBF6EE);
+  --muted: var(--muted-dark);
+  --brand-text: var(--candlelight);
+  --card: var(--night-surface);
+  --line: rgba(251, 246, 238, .12);
+  --tint: #172238;
+  --night-line: rgba(251, 246, 238, .12);
+
+  --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* Fraunces has no Greek, Cyrillic, Thai or CJK letters. Greek and Cyrillic fall through to Georgia, which has them;
+   the others get their own serif, or the system font where Apple ships no serif for the script. */
+:lang(ja) { --display: "Hiragino Mincho ProN", "Yu Mincho", serif; }
+:lang(ko) { --display: "AppleMyungjo", "Nanum Myeongjo", serif; }
+:lang(zh-Hans) { --display: "Songti SC", "Noto Serif SC", serif; }
+:lang(zh-Hant) { --display: "Songti TC", "Noto Serif TC", serif; }
+:lang(th) { --display: var(--body); }
+
+@media (prefers-contrast: more) {
+  :root { --muted: var(--fg); }
+}
+
+img { max-width: 100%; height: auto; }
+
+.gutter { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.wide { max-width: 1120px; margin: 0 auto; }
+
+h1, h2, h3, .display {
+  font-family: var(--display); font-optical-sizing: auto; font-variation-settings: "SOFT" 100, "WONK" 0;
+  text-wrap: balance; margin: 0; letter-spacing: -0.012em;
+}
+h2 { font-size: clamp(28px, 3.6vw, 40px); font-weight: 540; line-height: 1.12; }
+h3 { font-size: 20px; font-weight: 580; line-height: 1.25; }
+p { margin: 0; }
+.eyebrow { font-size: 13px; font-weight: 650; letter-spacing: .09em; text-transform: uppercase; color: var(--brand-text); }
+.lead { color: var(--muted); max-width: 60ch; }
+
+/* The hero band: the string hangs just under the header, as it hangs under the menu bar in the app. */
+.night { background: radial-gradient(120% 90% at 50% 0%, var(--night-top) 0%, var(--night) 62%); color: var(--fg); }
+.hero { position: relative; overflow: hidden; }
+.hero-lights { position: absolute; left: 0; top: 0; width: 100%; height: 124px; display: block; }
+.hero-inner { position: relative; padding-top: 150px; padding-bottom: 64px; display: grid; gap: 22px; justify-items: start; }
+.hero h1 { font-size: clamp(40px, 6.6vw, 76px); font-weight: 500; line-height: 1.02; max-width: 15ch; }
+.hero.season-hero h1 { font-size: clamp(36px, 5.4vw, 62px); max-width: 18ch; }
+.hero .sub { color: var(--muted-dark); font-size: clamp(17px, 1.8vw, 20px); max-width: 50ch; }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 6px; }
+.fine { font-size: 14px; color: var(--muted-dark); }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 18px; }
+.controls[hidden] { display: none; }
+.seg { display: inline-flex; margin: 0; padding: 3px; border: 1px solid var(--night-line); border-radius: 999px; background: rgba(255, 255, 255, .03); }
+.seg legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.seg label { position: relative; }
+.seg input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.seg span, .pause {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  font: 600 14px/1 var(--body); color: var(--muted-dark);
+}
+.seg input:checked + span { background: rgba(255, 255, 255, .12); color: var(--paper); }
+.seg input:focus-visible + span { outline: 2px solid var(--candlelight); outline-offset: 1px; }
+.pause { background: transparent; border: 1px solid var(--night-line); cursor: pointer; }
+.pause:hover, .seg label:hover span { color: var(--paper); }
+.hint { font-size: 13px; color: var(--muted-dark); }
+@media (hover: none) { .hint { display: none; } }
+
+/* Stand-in for Apple's badge. Replace with the official, self-hosted artwork before go-live: Apple forbids home-made badges. */
+.store-badge {
+  display: inline-flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 8px 18px;
+  border-radius: 10px; background: #000; color: #fff; text-decoration: none; line-height: 1.1;
+  box-shadow: 0 0 0 1px rgba(251, 246, 238, .35);
+}
+.store-badge small { font-size: 11px; font-weight: 500; }
+.store-badge strong { font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+
+/* Sections */
+.section { padding-block: 84px; display: grid; gap: 36px; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 40px 56px; align-items: center; }
+@media (max-width: 860px) { .split { grid-template-columns: minmax(0, 1fr); } .section { padding-block: 64px; } }
+.stack { display: grid; gap: 16px; align-content: start; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; padding: 0; list-style: none; }
+.chips li { font-size: 14px; font-weight: 600; background: var(--tint); border-radius: 999px; padding: 6px 12px; }
+
+.specimen {
+  background: radial-gradient(100% 120% at 50% 0%, var(--night-top), var(--night)); border: 1px solid var(--line); border-radius: 18px; padding: 26px 18px 18px;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 8px; color: var(--muted-dark);
+}
+.specimen figure { margin: 0; display: grid; justify-items: center; gap: 6px; }
+.specimen svg { width: 52px; height: 84px; overflow: visible; }
+.specimen figcaption { font-size: 12px; letter-spacing: .04em; }
+.specimen .sock { fill: #1F4D2B; }
+.specimen .glass { fill: currentColor; filter: drop-shadow(0 0 3px currentColor) drop-shadow(0 0 10px currentColor); }
+.specimen .detail { fill: none; stroke: rgba(14, 22, 38, .45); stroke-width: 1.2; stroke-linecap: round; }
+.specimen .eye { fill: rgba(14, 22, 38, .75); }
+.specimen .cord { stroke: #1F4D2B; stroke-width: 2; }
+
+/* Bulb and swatch colours, from Presets.swift (CSP forbids style attributes, so each colour is a class). */
+.c-warm { color: #F4C288; }
+.c-amber { color: #FF932C; }
+.c-blue { color: #59A5FF; }
+.c-gold { color: #FFC64C; }
+.c-pale-gold { color: #FFE08A; }
+.c-pumpkin { color: #FF7A1A; }
+.c-purple { color: #9B59FF; }
+.c-lilac { color: #B39DFF; }
+.c-lime { color: #8CFF66; }
+.c-silver { color: #DBE0EF; }
+.c-ice { color: #CCE5FF; }
+.c-red { color: #FF2119; }
+.c-green { color: #3FE06A; }
+
+.calm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 36px; }
+@media (max-width: 860px) { .calm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 540px) { .calm-grid { grid-template-columns: minmax(0, 1fr); } }
+.calm-grid > div { display: grid; gap: 6px; align-content: start; padding-top: 16px; border-top: 2px solid var(--line); }
+.calm-grid p { color: var(--muted); font-size: 16px; }
+.honest { border-left: 3px solid var(--brand-text); padding: 4px 0 4px 16px; color: var(--muted); max-width: 70ch; }
+
+.privacy-band { background: var(--card); border-block: 1px solid var(--line); }
+.statement { font-family: var(--display); font-variation-settings: "SOFT" 100, "WONK" 0; font-size: clamp(30px, 4.6vw, 54px); font-weight: 480; line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance; max-width: 20ch; }
+.statement em { font-style: normal; color: var(--brand-text); }
+
+.seasons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 860px) { .seasons { grid-template-columns: minmax(0, 1fr); } }
+.season { background: var(--card); border: 1px solid var(--line); color: var(--paper); border-radius: 16px; padding: 22px; display: grid; gap: 12px; align-content: start; }
+.season p { color: var(--muted-dark); font-size: 15px; }
+.season a { color: var(--paper); font-weight: 600; }
+.swatches { display: flex; gap: 8px; }
+.swatches span { width: 16px; height: 16px; border-radius: 50%; background: currentColor; box-shadow: 0 0 10px 1px currentColor; }
+.when { font: 12px/1 var(--mono); color: var(--muted-dark); letter-spacing: .02em; }
+
+.prices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 760px) { .prices { grid-template-columns: minmax(0, 1fr); } }
+.price { border: 1px solid var(--line); border-radius: 16px; padding: 26px; display: grid; gap: 14px; align-content: start; background: var(--card); }
+.price.unlock { border-color: var(--brand-text); }
+.price .amount { font-family: var(--display); font-variation-settings: "SOFT" 100, "WONK" 0; font-size: 40px; font-weight: 560; line-height: 1; }
+.price .amount small { font-family: var(--body); font-size: 15px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.price ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.price li::marker { color: var(--brand-text); }
+.note { font-size: 14px; color: var(--muted); }
+
+.faq { border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); padding-block: 16px; }
+.faq summary { cursor: pointer; font-weight: 650; min-height: 24px; }
+.faq details p { color: var(--muted); margin-top: 8px; max-width: 65ch; }
+
+/* Press page */
+.facts { width: 100%; border-collapse: collapse; font-size: 16px; }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+.facts th { width: 26%; font-weight: 650; }
+.facts td { color: var(--muted); }
+.blurb { display: grid; gap: 8px; padding: 20px 22px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
+.blurb h3 { font-size: 16px; font-family: var(--body); font-weight: 650; letter-spacing: 0; }
+.blurb p { color: var(--muted); max-width: 72ch; }
+.release { display: grid; gap: 18px; max-width: 72ch; padding: 32px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); }
+.release .dateline { font-weight: 650; }
+.release h3 { font-size: clamp(24px, 3vw, 32px); font-weight: 540; line-height: 1.15; }
+.release .dek { color: var(--muted); font-size: 19px; }
+.release ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.release .end { text-align: center; color: var(--muted); letter-spacing: .3em; }
+.assets { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.assets li { display: grid; gap: 4px; padding: 18px; border-radius: 14px; border: 1px dashed var(--line); }
+.assets li span { font-size: 14px; color: var(--muted); }
+
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* Staged copy: a placeholder or gated sentence is marked so it can't go live unnoticed (website/_staged/README.md). */
+[data-placeholder] { background: rgba(255, 147, 44, .18); outline: 1px dashed var(--candlelight); outline-offset: 2px; }
+
+/* Japanese and Chinese have no spaces; break headings at phrase boundaries where the browser can. */
+:lang(ja) :is(h1, h2, h3, .statement), :lang(zh) :is(h1, h2, h3, .statement) { word-break: auto-phrase; line-break: strict; }
+
+/* The email list's signup (website.md, Email list): one field, one button, no script. Sized in rem so it grows with
+   site.css's root steps on large screens. */
+.signup { display: grid; gap: 0.5rem; max-width: 34rem; margin-top: 1.5rem; }
+.signup label { font-weight: 600; }
+.signup-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.signup input {
+  flex: 1 1 14rem; min-height: 2.75rem; padding: 0 0.875rem; border-radius: 0.625rem;
+  border: 1px solid var(--line); background: var(--card); color: var(--fg); font: inherit;
+}
+.signup button {
+  min-height: 2.75rem; padding: 0 1.25rem; border-radius: 0.625rem; border: 0;
+  background: var(--candlelight); color: #1A1206; font: 600 1rem/1 var(--body); cursor: pointer;
+}
+.signup :focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
+.signup .fine { margin: 0; }

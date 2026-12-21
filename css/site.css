@@ -550,6 +550,9 @@ kbd {
     pointer-events: none;
     /* Text scrolling up under the string fades into the page colour, so bulbs never sit on legible words. */
     background: linear-gradient(var(--night) 62%, transparent);
+    /* Covers the strip above the window's top too: Safari on iPhone shows the page under its status bar, where words
+       scrolled past the string would show above the bulbs. The shadow ends at the string's top edge. */
+    box-shadow: 0 calc(-50vh - clamp(5rem, 9vw, 9rem)) 0 50vh var(--night);
 }
 
 .string .cable {
@@ -966,6 +969,10 @@ kbd {
 .media video {
     width: 100%;
 }
+
+/* A picture of the app follows the page: its Light version in Light, its Dark one in Dark. */
+.media .for-light { display: var(--show-sun); }
+.media .for-dark { display: var(--show-moon); }
 
 /* Japanese headings break between phrases, not mid-word, where the browser can tell them apart. */
 :lang(ja) :is(h1, h2, h3) {
