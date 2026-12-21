@@ -178,6 +178,9 @@ a:hover {
 .wordmark img {
     width: 1.75rem;
     height: 1.75rem;
+    /* The icon's night tile would melt into the dark page; a hairline keeps the lock-up's shape. */
+    border-radius: 22%;
+    box-shadow: 0 0 0 1px var(--line);
 }
 
 .site-nav ul {
@@ -375,12 +378,12 @@ a:hover {
     white-space: nowrap;
 }
 
-/* Narrow windows: the wordmark and the switchers share the first row, the nav takes the second. */
-@media (max-width: 760px) {
+/* Narrow windows and tablets held upright: the wordmark and the switchers share the first row, the nav takes the
+   second. The first column takes the slack, so the switchers sit at the right edge however wide the nav is. */
+@media (max-width: 920px) {
     .site-header {
         display: grid;
-        grid-template-columns: auto auto;
-        justify-content: space-between;
+        grid-template-columns: 1fr auto;
         grid-template-areas: "mark tools" "nav nav";
         align-items: center;
     }
@@ -391,14 +394,33 @@ a:hover {
 }
 
 @media (max-width: 480px) {
-    .site-nav ul { gap: 0 0.7rem; }
+    .site-nav ul { gap: 0 clamp(0.55rem, 2.4vw, 0.7rem); }
     .site-nav a { font-size: 0.9375rem; }
     .language summary { padding: 0 0.5rem; }
 }
 
+/* Too narrow for the six links on one row: two even rows of three, never one link left alone. English fits one row
+   from 375 px; the translations' longer names need two rows up to 430 px. A watch keeps the plain wrap, which never
+   scrolls sideways. */
+/* A watch: two even columns, three rows, whatever the language's longest name. */
+@media (max-width: 240px) {
+    .site-nav ul { display: grid; grid-template-columns: repeat(2, max-content); justify-content: start; column-gap: 0.75rem; }
+    .site-header .site-nav a { font-size: 0.8125rem; }
+}
+
+@media (min-width: 241px) and (max-width: 370px) {
+    .site-nav li:nth-child(n + 4) { order: 2; }
+    .site-nav ul::before { content: ""; order: 1; flex-basis: 100%; }
+}
+
+@media (min-width: 371px) and (max-width: 430px) {
+    :root:not(:lang(en)) .site-nav li:nth-child(n + 4) { order: 2; }
+    :root:not(:lang(en)) .site-nav ul::before { content: ""; order: 1; flex-basis: 100%; }
+}
+
 @media (max-width: 320px) {
     /* The switchers share the wordmark's row, so the header leaves most of a watch screen to the page. */
-    .site-header { grid-template-columns: auto auto; justify-content: space-between; grid-template-areas: "mark tools" "nav nav"; padding-block: 0.375rem; }
+    .site-header { grid-template-columns: 1fr auto; grid-template-areas: "mark tools" "nav nav"; padding-block: 0.375rem; }
     .site-tools { flex-wrap: nowrap; gap: 0.375rem; }
     .site-nav ul { gap: 0 0.5rem; }
     .site-nav a { padding-block: 0.125rem; }
