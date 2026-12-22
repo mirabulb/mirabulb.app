@@ -67,7 +67,7 @@
   "Candy Cane": "Candy Cane",
   "Gold and Silver": "Gold and Silver",
   "Pattern": "Motif",
-  "Steady": "Steady",
+  "Steady": "Fixe",
   "Twinkle": "Twinkle",
   "Chase": "Chase",
   "Brightness": "Luminosité",
@@ -159,7 +159,7 @@
   "Gold and Silver: gold and silver globe bulbs on a dark string": "Gold and Silver : ampoules globe dorées et argentées sur un fil sombre",
   "Holly: red and green candle bulbs on a green string": "Holly : ampoules bougie rouges et vertes sur un fil vert",
   "Rendered by the app itself, not drawn by hand.": "Rendu par l’app elle-même, pas dessiné à la main.",
-  "See it on a Mac": "Sur un Mac",
+  "See it on a Mac": "Voyez-le sur un Mac",
   "The Lights page in Settings: the Lights card, Theme, Density with Bulb size, and Pattern with Speed": "La page Lights des réglages : la carte Lights, Theme, Density avec Bulb size, et Pattern avec Speed",
   "The quick panel: the Lights switch and Brightness, six theme pictures, three densities with Bulb size, and the Twinkle pattern, with Settings and Quit Mirabulb at the foot": "Le panneau rapide : l’interrupteur Lights et Brightness, six images de thèmes, trois densités avec Bulb size et le motif Twinkle, avec Settings et Quit Mirabulb en bas",
   "Video: a pointer moves under the lights and the bulbs near it turn see-through, then light up again as it leaves": "Vidéo : un pointeur passe sous les lumières, les ampoules proches deviennent transparentes puis se rallument quand il s’éloigne",
@@ -212,7 +212,6 @@
   "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Vidéo : des guirlandes blanc chaud brillent sans bouger en haut d’un écran de Mac, puis se mettent à scintiller",
   "Mirabulb hangs real-looking holiday lights from the top of every Mac display, from October’s pumpkins to New Year’s Eve.": "Mirabulb suspend des guirlandes lumineuses réalistes en haut de chaque écran de Mac, des citrouilles d’octobre au Nouvel An.",
   "Coming soon to the Mac App Store · <a href=\"/updates/\">Follow the updates</a>": "Bientôt sur le Mac App Store · <a href=\"/updates/\">Suivre les nouveautés</a>",
-  "For macOS 15 Sequoia or later": "Pour macOS 15 Sequoia ou version ultérieure",
   "On a Mac, move the pointer over the lights: bulbs near it turn see-through.": "Sur un Mac, passez le pointeur sur les lumières : les ampoules proches deviennent transparentes.",
   "October": "Octobre",
   "Pumpkins, bats and ghosts": "Citrouilles, chauves-souris et fantômes",
@@ -269,7 +268,6 @@
   "Bats: purple and orange bat bulbs on a black string": "Bats : ampoules chauves-souris violettes et orange sur un fil noir",
   "Ghosts: lilac and lime-green ghost bulbs on a black string": "Ghosts : ampoules fantômes lilas et vert citron sur un fil noir",
   "Bulbs near the pointer turn see-through over a work window": "Les ampoules proches du pointeur deviennent transparentes au-dessus d’une fenêtre de travail",
-  "Patterns": "Motifs",
   "Try the Mirabulb beta: holiday lights for your Mac": "Bêta de Mirabulb : guirlande lumineuse pour votre Mac",
   "Join the free Mirabulb beta on Apple’s TestFlight and hang holiday lights along the top of your Mac’s screen before the app reaches the Mac App Store.": "Rejoignez la bêta gratuite de Mirabulb sur TestFlight et accrochez une guirlande en haut de l’écran de votre Mac avant sa sortie sur le Mac App Store.",
   "Try Mirabulb before it’s out": "Essayez Mirabulb avant sa sortie",
@@ -299,6 +297,7 @@
   "New versions go to testers through Apple’s TestFlight before they reach the App Store. The beta is free for anyone with a Mac on macOS 15 Sequoia or later: <a href=\"/beta/\">join the beta</a>.": "Les nouvelles versions passent par TestFlight d’Apple pour les testeurs avant d’arriver sur l’App Store. La bêta est gratuite pour toute personne ayant un Mac avec macOS 15 Sequoia ou version ultérieure : <a href=\"/beta/\">rejoignez la bêta</a>.",
   "20 seconds": "20 secondes",
   "A 20-second tour of Mirabulb on a Mac": "Une visite de Mirabulb sur Mac en 20 secondes",
-  "With music and an English AI voice; captions are in the player.": "Avec musique et une voix d’IA en anglais ; les sous-titres sont dans le lecteur."
+  "With music and an English AI voice; captions are in the player.": "Avec musique et une voix d’IA en anglais ; les sous-titres sont dans le lecteur.",
+  "<span>Coming soon to the Mac App Store</span> <span>macOS 15 Sequoia or later</span>": "<span>Bientôt sur le Mac App Store</span> <span>macOS 15 Sequoia ou version ultérieure</span>"
  }
 }

@@ -108,9 +108,8 @@
             <div class="hero-inner">
                 <h1 id="hero-title">画面の上に、小さな驚きを。</h1>
                 <p class="sub">Mirabulbは、10月のカボチャから大晦日まで、本物そっくりのホリデーライトをすべてのMacディスプレイの上端に吊るします。</p>
-                <div class="cta"><a class="button" href="/ja/beta/">ベータ版を試す</a></div>
-                <p class="soon">まもなくMac App Storeに登場 · <a href="/ja/updates/">最新情報を見る</a></p>
-                <p class="fine">macOS 15 Sequoia以降に対応</p>
+                <div class="cta"><a class="button" href="/ja/beta/">ベータ版を試す</a><a class="more" href="#film">Macで見てみる</a></div>
+                <p class="fine"><span>まもなくMac App Storeに登場</span> <span>macOS 15 Sequoia以降</span></p>
                 <div class="controls" hidden>
                     <fieldset class="seg">
                         <legend>季節</legend>
@@ -118,16 +117,30 @@
                         <label><input type="radio" name="season" value="winter"><span>冬</span></label>
                         <label><input type="radio" name="season" value="newyear"><span>お正月</span></label>
                     </fieldset>
-                    <div class="player"><div class="pattern-dots" role="group" aria-label="パターン"></div></div>
+                    <fieldset class="patterns" data-label-steady="点灯"><legend>パターン</legend></fieldset>
                 </div>
                 <p class="hint">Macでは、ポインタをライトに重ねてみてください。近くの電球が透けて見えます。</p>
             </div>
         </section>
-        <section class="chapter film" aria-labelledby="film-title">
+        <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20秒</p><h2 id="film-title">Macで見てみる</h2></div>
             <div class="story">
                 <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="MacでのMirabulbを20秒で紹介"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 <p class="fine">音楽と英語のAI音声付き。字幕はプレーヤーで表示できます。</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">シーズン中ずっと</p><h2 id="calm-title">仕事の邪魔にならない</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="作業ウインドウの上で、ポインタの近くの電球が透けて見えます" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>クリックが通り抜ける</strong><span>クリックはそのまま下のウインドウに届きます。</span></li>
+                    <li><strong>フォーカスを奪わない</strong><span>キーボードは使用中のアプリのままです。</span></li>
+                    <li><strong>透けて見える</strong><span>ポインタ近くの電球が薄くなり、ツールバーに手が届きます。</span></li>
+                    <li><strong>必要なときは静止</strong><span>「視差効果を減らす」で静止。点滅は1秒に2回まで。</span></li>
+                </ul>
+                <p class="honest">ライトは画面共有に映ります。通話の前に、Optionキーを押しながらメニューバーの電球をクリックしてオフにしてください。</p>
+                <p class="private">アカウント不要。トラッキングなし。初期設定では、Macから何も送信されません。<a href="/ja/privacy/">プライバシーポリシー</a></p>
             </div>
         </section>
         <section class="chapter" aria-labelledby="december-title">
@@ -149,20 +162,6 @@
             <div class="story">
                 <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch：緑のコードにオレンジのジャック・オー・ランタン電球"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats：黒いコードに紫とオレンジのコウモリ電球"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts：黒いコードにライラックとライムグリーンのおばけ電球"></canvas><figcaption>Ghosts</figcaption></figure></div>
                 <p>Pumpkin Patch、Bats、Ghosts。Hauntedパターンでは、いくつかの電球が切れかけのようにちらつきます。</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">シーズン中ずっと</p><h2 id="calm-title">仕事の邪魔にならない</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through.jpg" alt="作業ウインドウの上で、ポインタの近くの電球が透けて見えます" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>クリックが通り抜ける</strong><span>クリックはそのまま下のウインドウに届きます。</span></li>
-                    <li><strong>フォーカスを奪わない</strong><span>キーボードは使用中のアプリのままです。</span></li>
-                    <li><strong>透けて見える</strong><span>ポインタ近くの電球が薄くなり、ツールバーに手が届きます。</span></li>
-                    <li><strong>必要なときは静止</strong><span>「視差効果を減らす」で静止。点滅は1秒に2回まで。</span></li>
-                </ul>
-                <p class="honest">ライトは画面共有に映ります。通話の前に、Optionキーを押しながらメニューバーの電球をクリックしてオフにしてください。</p>
-                <p class="private">アカウント不要。トラッキングなし。初期設定では、Macから何も送信されません。<a href="/ja/privacy/">プライバシーポリシー</a></p>
             </div>
         </section>
         <section class="chapter faq" aria-labelledby="faq-title">

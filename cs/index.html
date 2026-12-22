@@ -108,9 +108,8 @@
             <div class="hero-inner">
                 <h1 id="hero-title">Malý zázrak nahoře na vaší obrazovce.</h1>
                 <p class="sub">Mirabulb zavěsí realisticky vypadající sváteční světýlka na horní okraj každého displeje Macu, od říjnových dýní po Silvestra.</p>
-                <div class="cta"><a class="button" href="/cs/beta/">Vyzkoušet betu</a></div>
-                <p class="soon">Brzy v Mac App Storu · <a href="/cs/updates/">Sledovat novinky</a></p>
-                <p class="fine">Pro macOS 15 Sequoia nebo novější</p>
+                <div class="cta"><a class="button" href="/cs/beta/">Vyzkoušet betu</a><a class="more" href="#film">Jak to vypadá na Macu</a></div>
+                <p class="fine"><span>Brzy v Mac App Storu</span> <span>macOS 15 Sequoia nebo novější</span></p>
                 <div class="controls" hidden>
                     <fieldset class="seg">
                         <legend>Období</legend>
@@ -118,16 +117,30 @@
                         <label><input type="radio" name="season" value="winter"><span>Zima</span></label>
                         <label><input type="radio" name="season" value="newyear"><span>Nový rok</span></label>
                     </fieldset>
-                    <div class="player"><div class="pattern-dots" role="group" aria-label="Vzory"></div></div>
+                    <fieldset class="patterns" data-label-steady="Stálý"><legend>Vzor</legend></fieldset>
                 </div>
                 <p class="hint">Na Macu přejeďte ukazatelem přes světýlka: žárovky v jeho blízkosti zprůhlední.</p>
             </div>
         </section>
-        <section class="chapter film" aria-labelledby="film-title">
+        <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20 sekund</p><h2 id="film-title">Jak to vypadá na Macu</h2></div>
             <div class="story">
                 <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Dvacetisekundová prohlídka Mirabulb na Macu"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 <p class="fine">S hudbou a anglickým hlasem AI; titulky najdete v přehrávači.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">Celou sezónu</p><h2 id="calm-title">Dost klidný na práci</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="Žárovky u ukazatele zprůhlední nad pracovním oknem" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>Propouští kliknutí</strong><span>Kliknutí jdou rovnou do okna pod nimi.</span></li>
+                    <li><strong>Nikdy nebere fokus</strong><span>Klávesnice zůstává v aplikaci, kterou právě používáte.</span></li>
+                    <li><strong>Průhledné</strong><span>Žárovky u ukazatele zeslábnou, takže panely nástrojů zůstanou na dosah.</span></li>
+                    <li><strong>Klidné, když chcete</strong><span>Při zapnutém Omezit pohyb stojí; nikdy víc než dvě bliknutí za sekundu.</span></li>
+                </ul>
+                <p class="honest">Světýlka jsou vidět při sdílení obrazovky. Před hovorem je vypnete kliknutím na žárovku v řádku nabídek se stisknutou klávesou Option.</p>
+                <p class="private">Žádný účet. Žádné sledování. Ve výchozím nastavení nic neopustí váš Mac. <a href="/cs/privacy/">Zásady ochrany soukromí</a></p>
             </div>
         </section>
         <section class="chapter" aria-labelledby="december-title">
@@ -149,20 +162,6 @@
             <div class="story">
                 <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: oranžové dýňové žárovky na zelené šňůře"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: fialové a oranžové žárovky ve tvaru netopýrů na černé šňůře"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: šeříkové a limetkově zelené žárovky ve tvaru duchů na černé šňůře"></canvas><figcaption>Ghosts</figcaption></figure></div>
                 <p>Pumpkin Patch, Bats a Ghosts se vzorem Haunted, ve kterém pár žárovek bliká jako vadné.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">Celou sezónu</p><h2 id="calm-title">Dost klidný na práci</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through.jpg" alt="Žárovky u ukazatele zprůhlední nad pracovním oknem" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Propouští kliknutí</strong><span>Kliknutí jdou rovnou do okna pod nimi.</span></li>
-                    <li><strong>Nikdy nebere fokus</strong><span>Klávesnice zůstává v aplikaci, kterou právě používáte.</span></li>
-                    <li><strong>Průhledné</strong><span>Žárovky u ukazatele zeslábnou, takže panely nástrojů zůstanou na dosah.</span></li>
-                    <li><strong>Klidné, když chcete</strong><span>Při zapnutém Omezit pohyb stojí; nikdy víc než dvě bliknutí za sekundu.</span></li>
-                </ul>
-                <p class="honest">Světýlka jsou vidět při sdílení obrazovky. Před hovorem je vypnete kliknutím na žárovku v řádku nabídek se stisknutou klávesou Option.</p>
-                <p class="private">Žádný účet. Žádné sledování. Ve výchozím nastavení nic neopustí váš Mac. <a href="/cs/privacy/">Zásady ochrany soukromí</a></p>
             </div>
         </section>
         <section class="chapter faq" aria-labelledby="faq-title">

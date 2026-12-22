@@ -108,9 +108,8 @@
             <div class="hero-inner">
                 <h1 id="hero-title">Ein kleines Wunder am oberen Rand deines Bildschirms.</h1>
                 <p class="sub">Mirabulb hängt echt wirkende Festtagslichter oben an jedes Mac-Display, von den Kürbissen im Oktober bis Silvester.</p>
-                <div class="cta"><a class="button" href="/de/beta/">Beta testen</a></div>
-                <p class="soon">Bald im Mac App Store · <a href="/de/updates/">Neuigkeiten verfolgen</a></p>
-                <p class="fine">Für macOS 15 Sequoia oder neuer</p>
+                <div class="cta"><a class="button" href="/de/beta/">Beta testen</a><a class="more" href="#film">So sieht es auf dem Mac aus</a></div>
+                <p class="fine"><span>Bald im Mac App Store</span> <span>macOS 15 Sequoia oder neuer</span></p>
                 <div class="controls" hidden>
                     <fieldset class="seg">
                         <legend>Saison</legend>
@@ -118,16 +117,30 @@
                         <label><input type="radio" name="season" value="winter"><span>Winter</span></label>
                         <label><input type="radio" name="season" value="newyear"><span>Silvester</span></label>
                     </fieldset>
-                    <div class="player"><div class="pattern-dots" role="group" aria-label="Muster"></div></div>
+                    <fieldset class="patterns" data-label-steady="Ruhig"><legend>Muster</legend></fieldset>
                 </div>
                 <p class="hint">Bewege auf einem Mac den Zeiger über die Lichter: Birnen in seiner Nähe werden durchsichtig.</p>
             </div>
         </section>
-        <section class="chapter film" aria-labelledby="film-title">
+        <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20 Sekunden</p><h2 id="film-title">So sieht es auf dem Mac aus</h2></div>
             <div class="story">
                 <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Eine 20-sekündige Tour durch Mirabulb auf dem Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 <p class="fine">Mit Musik und einer englischen KI-Stimme; Untertitel findest du im Player.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">Die ganze Saison</p><h2 id="calm-title">Ruhig genug zum Arbeiten</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="Birnen nahe dem Zeiger werden über einem Arbeitsfenster durchsichtig" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>Klicks gehen hindurch</strong><span>Klicks landen direkt im Fenster darunter.</span></li>
+                    <li><strong>Nimmt nie den Fokus</strong><span>Deine Tastatur bleibt in der App, die du gerade nutzt.</span></li>
+                    <li><strong>Durchsichtig</strong><span>Birnen nahe dem Zeiger werden blasser, damit Symbolleisten gut erreichbar bleiben.</span></li>
+                    <li><strong>Ruhig, wenn gewünscht</strong><span>Steht still mit „Bewegung reduzieren“; nie mehr als zwei Blitze pro Sekunde.</span></li>
+                </ul>
+                <p class="honest">Die Lichter sind bei der Bildschirmfreigabe zu sehen. Klicke mit gedrückter Wahltaste auf die Birne in der Menüleiste, um sie vor einem Anruf auszuschalten.</p>
+                <p class="private">Kein Konto. Kein Tracking. Standardmäßig verlässt nichts deinen Mac. <a href="/de/privacy/">Datenschutzerklärung</a></p>
             </div>
         </section>
         <section class="chapter" aria-labelledby="december-title">
@@ -149,20 +162,6 @@
             <div class="story">
                 <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: orange Kürbislaternen-Birnen an einer grünen Lichterkette"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: lila und orange Fledermausbirnen an einer schwarzen Lichterkette"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: fliederfarbene und limettengrüne Geisterbirnen an einer schwarzen Lichterkette"></canvas><figcaption>Ghosts</figcaption></figure></div>
                 <p>Pumpkin Patch, Bats und Ghosts, mit dem Muster Haunted, bei dem ein paar Birnen wie defekte flackern.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">Die ganze Saison</p><h2 id="calm-title">Ruhig genug zum Arbeiten</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through.jpg" alt="Birnen nahe dem Zeiger werden über einem Arbeitsfenster durchsichtig" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Klicks gehen hindurch</strong><span>Klicks landen direkt im Fenster darunter.</span></li>
-                    <li><strong>Nimmt nie den Fokus</strong><span>Deine Tastatur bleibt in der App, die du gerade nutzt.</span></li>
-                    <li><strong>Durchsichtig</strong><span>Birnen nahe dem Zeiger werden blasser, damit Symbolleisten gut erreichbar bleiben.</span></li>
-                    <li><strong>Ruhig, wenn gewünscht</strong><span>Steht still mit „Bewegung reduzieren“; nie mehr als zwei Blitze pro Sekunde.</span></li>
-                </ul>
-                <p class="honest">Die Lichter sind bei der Bildschirmfreigabe zu sehen. Klicke mit gedrückter Wahltaste auf die Birne in der Menüleiste, um sie vor einem Anruf auszuschalten.</p>
-                <p class="private">Kein Konto. Kein Tracking. Standardmäßig verlässt nichts deinen Mac. <a href="/de/privacy/">Datenschutzerklärung</a></p>
             </div>
         </section>
         <section class="chapter faq" aria-labelledby="faq-title">

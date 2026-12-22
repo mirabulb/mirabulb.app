@@ -63,17 +63,21 @@
 
 /* The stage */
 .hero { position: relative; overflow: hidden; background-color: var(--stage); background-image: radial-gradient(120% 90% at 50% 0%, var(--stage-top) 0%, var(--stage) 62%); color: var(--on-stage); }
-.hero-lights { position: absolute; left: 0; top: 0; width: 100%; height: 7.75rem; display: block; }
-.hero-inner { position: relative; max-width: 70rem; margin: 0 auto; padding: 9rem 1.25rem 3rem; display: grid; gap: 1rem; justify-items: center; text-align: center; }
+.hero-lights { position: absolute; left: 0; top: 0; width: 100%; height: 10rem; display: block; }
+.hero-inner { position: relative; max-width: 70rem; margin: 0 auto; padding: 10.25rem 1.25rem 2.5rem; display: grid; gap: 1rem; justify-items: center; text-align: center; }
 .hero h1 { font-size: clamp(2.4rem, 6.4vw, 5rem); max-width: 18ch; }
-.hero .sub { font-family: var(--display); font-style: italic; font-size: clamp(1.125rem, 2vw, 1.375rem); color: var(--on-stage-muted); max-width: 46ch; margin: 0; }
+.hero .sub { font-family: var(--display); font-style: italic; font-size: clamp(1.125rem, 2vw, 1.375rem); color: var(--on-stage-muted); max-width: 46ch; margin: 0; text-wrap: balance; }
 .soon { font-weight: 600; margin: 0.5rem 0 0; }
 .hero .soon a, .closing .soon a { color: var(--candlelight); white-space: nowrap; }
 /* The stage is Night in both appearances, so its button keeps the Night roles. */
-.cta { margin-top: 0.5rem; }
+.cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem 1.25rem; margin-top: 0.75rem; }
+.home .cta .more { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--on-stage); font-weight: 600; text-underline-offset: 0.25em; }
 .home .cta .button { background: var(--candlelight); color: var(--stage); }
-.hero .fine { font-size: 0.875rem; color: var(--on-stage-muted); margin: 0; }
-.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem 1.125rem; margin-top: 0.75rem; }
+.hero .fine { font-size: 0.875rem; color: var(--on-stage-muted); margin: 0; text-wrap: balance; }
+.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem 1.125rem; margin-top: 1.25rem; }
+.hero .fine span { display: inline-block; }
+.hero .fine span + span::before { content: "· "; }
+@media (max-width: 600px) { .hero .fine span { display: block; } .hero .fine span + span::before { content: none; } }
 .controls[hidden] { display: none; }
 .seg { display: inline-flex; margin: 0; padding: 0.1875rem; border: 1px solid var(--stage-line); border-radius: 999px; }
 .seg legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -81,23 +85,22 @@
 .seg input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
 .seg span { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1rem; border-radius: 999px; font: 600 0.875rem/1 system-ui, -apple-system, sans-serif; color: var(--on-stage); }
 .seg input:checked + span { background: var(--on-stage); color: var(--stage); }
-.seg input:focus-visible + span, .pattern-dots .dot:focus-visible span { outline: 3px solid var(--candlelight); outline-offset: 2px; }
-/* The player, in Apple's carousel idiom: one dot per pattern in the loop, the playing one stretching and filling over
-   its time; a tap jumps to that pattern. No pause button (Engineer, 21 Dec 2026). Hit areas stay 44 px. */
-.player { flex-basis: 100%; display: flex; justify-content: center; align-items: center; gap: 0.5rem; }
-.pattern-dots { display: flex; align-items: center; gap: 0.125rem; height: 2.25rem; padding: 0 0.625rem; border-radius: 999px; background: var(--stage-frost); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-.pattern-dots:empty { display: none; }
-.pattern-dots .dot { display: grid; place-items: center; height: 2.75rem; min-width: 1.5rem; padding: 0; border: 0; background: none; cursor: pointer; }
-.pattern-dots .dot span { position: relative; display: block; width: 0.5rem; height: 0.5rem; border-radius: 999px; background: var(--stage-dot); overflow: hidden; transition: width 0.4s ease; }
-.pattern-dots .dot[aria-current] span { width: 2.25rem; background: var(--stage-frost-hover); }
-.pattern-dots .dot[aria-current] span::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--on-stage); transform-origin: left; transform: scaleX(0); }
-.pattern-dots .dot.filling span::after { animation: dot-fill var(--seconds, 12s) linear forwards; }
-.is-paused .pattern-dots .dot span::after { animation-play-state: paused; }
-@keyframes dot-fill { to { transform: scaleX(1); } }
-@media (prefers-reduced-motion: reduce) { .pattern-dots .dot span { transition: none; } }
+.seg input:focus-visible + span, .patterns input:focus-visible + span { outline: 3px solid var(--candlelight); outline-offset: 2px; }
+/* The patterns, as quiet words under the switcher: no player, no icons. Steady, the app's own pattern, is what holds the
+   lights still (WCAG 2.2.2). While the loop runs, the playing name's underline fills over its time; a pick stays. */
+.patterns { display: flex; flex-wrap: wrap; justify-content: center; margin: 0; padding: 0; border: 0; min-width: 0; }
+.patterns legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.patterns label { position: relative; }
+.patterns input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.patterns span { position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.75rem; font: 500 0.875rem/1 system-ui, -apple-system, sans-serif; color: var(--on-stage-muted); }
+.patterns label:hover span, .patterns input:checked + span { color: var(--on-stage); }
+.patterns input:checked + span::before, .patterns input:checked + span::after { content: ""; position: absolute; left: 0.75rem; right: 0.75rem; bottom: 0.5rem; height: 2px; border-radius: 2px; background: var(--on-stage); }
+.patterns input:checked + span::before { opacity: 0.3; }
+.patterns.looping input:checked + span::after { transform-origin: left; animation: pattern-time var(--seconds, 12s) linear both; }
+@keyframes pattern-time { from { transform: scaleX(0); } }
 .hint { font-size: 0.8125rem; color: var(--on-stage-muted); margin: 0; }
 @media (hover: none) { .hint { display: none; } }
-@media (prefers-contrast: more) { .hero .sub, .hero .fine, .hint { color: var(--on-stage); } .seg { border-color: var(--on-stage); } .pattern-dots { outline: 1px solid var(--on-stage); } }
+@media (prefers-contrast: more) { .hero .sub, .hero .fine, .hint { color: var(--on-stage); } .seg { border-color: var(--on-stage); } .patterns span { color: var(--on-stage); } }
 @media (max-width: 600px) { .hero-inner { padding-top: 7rem; padding-bottom: 2.5rem; } }
 
 /* Chapters: the date and title beside the story on wide screens, above it on narrow ones. */

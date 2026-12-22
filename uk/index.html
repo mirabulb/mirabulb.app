@@ -108,9 +108,8 @@
             <div class="hero-inner">
                 <h1 id="hero-title">Маленьке диво вгорі вашого екрана.</h1>
                 <p class="sub">Mirabulb вішає реалістичні святкові вогники вгорі кожного дисплея Mac, від жовтневих гарбузів до Новорічної ночі.</p>
-                <div class="cta"><a class="button" href="/uk/beta/">Спробувати бету</a></div>
-                <p class="soon">Незабаром у Mac App Store · <a href="/uk/updates/">Стежити за оновленнями</a></p>
-                <p class="fine">Для macOS 15 Sequoia або новішої</p>
+                <div class="cta"><a class="button" href="/uk/beta/">Спробувати бету</a><a class="more" href="#film">Як це виглядає на Mac</a></div>
+                <p class="fine"><span>Незабаром у Mac App Store</span> <span>macOS 15 Sequoia або новішої</span></p>
                 <div class="controls" hidden>
                     <fieldset class="seg">
                         <legend>Сезон</legend>
@@ -118,16 +117,30 @@
                         <label><input type="radio" name="season" value="winter"><span>Зима</span></label>
                         <label><input type="radio" name="season" value="newyear"><span>Новий рік</span></label>
                     </fieldset>
-                    <div class="player"><div class="pattern-dots" role="group" aria-label="Візерунки"></div></div>
+                    <fieldset class="patterns" data-label-steady="Рівний"><legend>Візерунок</legend></fieldset>
                 </div>
                 <p class="hint">На Mac наведіть вказівник на вогники: лампочки поруч із ним стають прозорими.</p>
             </div>
         </section>
-        <section class="chapter film" aria-labelledby="film-title">
+        <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20 секунд</p><h2 id="film-title">Як це виглядає на Mac</h2></div>
             <div class="story">
                 <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="20-секундний огляд Mirabulb на Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 <p class="fine">З музикою та англійським голосом ШІ; субтитри є в програвачі.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">Увесь сезон</p><h2 id="calm-title">Досить спокійно для роботи</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="Лампочки біля вказівника стають прозорими над робочим вікном" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>Кліки проходять крізь</strong><span>Кліки йдуть просто у вікно під вогниками.</span></li>
+                    <li><strong>Ніколи не забирає фокус</strong><span>Клавіатура лишається в програмі, якою ви користуєтеся.</span></li>
+                    <li><strong>Прозорість</strong><span>Лампочки біля вказівника тьмяніють, тож панелі інструментів легко досягти.</span></li>
+                    <li><strong>Спокій за бажанням</strong><span>Не рухаються з «Зменшенням руху»; не більше двох спалахів на секунду.</span></li>
+                </ul>
+                <p class="honest">Вогники видно під час спільного доступу до екрана. Перед дзвінком клацніть лампочку на смузі меню, утримуючи Option, щоб їх вимкнути.</p>
+                <p class="private">Без облікового запису. Без стеження. За замовчуванням ніщо не залишає ваш Mac. <a href="/uk/privacy/">Політика конфіденційності</a></p>
             </div>
         </section>
         <section class="chapter" aria-labelledby="december-title">
@@ -149,20 +162,6 @@
             <div class="story">
                 <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: помаранчеві лампочки-гарбузи на зеленому дроті"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: фіолетові й помаранчеві лампочки-кажани на чорному дроті"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: бузкові й салатові лампочки-привиди на чорному дроті"></canvas><figcaption>Ghosts</figcaption></figure></div>
                 <p>Pumpkin Patch, Bats і Ghosts із візерунком Haunted, де кілька лампочок мерехтять, мов несправні.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">Увесь сезон</p><h2 id="calm-title">Досить спокійно для роботи</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through.jpg" alt="Лампочки біля вказівника стають прозорими над робочим вікном" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Кліки проходять крізь</strong><span>Кліки йдуть просто у вікно під вогниками.</span></li>
-                    <li><strong>Ніколи не забирає фокус</strong><span>Клавіатура лишається в програмі, якою ви користуєтеся.</span></li>
-                    <li><strong>Прозорість</strong><span>Лампочки біля вказівника тьмяніють, тож панелі інструментів легко досягти.</span></li>
-                    <li><strong>Спокій за бажанням</strong><span>Не рухаються з «Зменшенням руху»; не більше двох спалахів на секунду.</span></li>
-                </ul>
-                <p class="honest">Вогники видно під час спільного доступу до екрана. Перед дзвінком клацніть лампочку на смузі меню, утримуючи Option, щоб їх вимкнути.</p>
-                <p class="private">Без облікового запису. Без стеження. За замовчуванням ніщо не залишає ваш Mac. <a href="/uk/privacy/">Політика конфіденційності</a></p>
             </div>
         </section>
         <section class="chapter faq" aria-labelledby="faq-title">

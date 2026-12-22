@@ -108,9 +108,8 @@
             <div class="hero-inner">
                 <h1 id="hero-title">Un pequeño asombro en la parte superior de tu pantalla.</h1>
                 <p class="sub">Mirabulb cuelga luces navideñas realistas en la parte superior de cada pantalla del Mac, desde las calabazas de octubre hasta Nochevieja.</p>
-                <div class="cta"><a class="button" href="/es/beta/">Probar la beta</a></div>
-                <p class="soon">Muy pronto en el Mac App Store · <a href="/es/updates/">Sigue las novedades</a></p>
-                <p class="fine">Para macOS 15 Sequoia o posterior</p>
+                <div class="cta"><a class="button" href="/es/beta/">Probar la beta</a><a class="more" href="#film">Así se ve en un Mac</a></div>
+                <p class="fine"><span>Muy pronto en el Mac App Store</span> <span>macOS 15 Sequoia o posterior</span></p>
                 <div class="controls" hidden>
                     <fieldset class="seg">
                         <legend>Temporada</legend>
@@ -118,16 +117,30 @@
                         <label><input type="radio" name="season" value="winter"><span>Invierno</span></label>
                         <label><input type="radio" name="season" value="newyear"><span>Año Nuevo</span></label>
                     </fieldset>
-                    <div class="player"><div class="pattern-dots" role="group" aria-label="Patrones"></div></div>
+                    <fieldset class="patterns" data-label-steady="Fijo"><legend>Patrón</legend></fieldset>
                 </div>
                 <p class="hint">En un Mac, pasa el puntero sobre las luces: las bombillas cercanas se vuelven transparentes.</p>
             </div>
         </section>
-        <section class="chapter film" aria-labelledby="film-title">
+        <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20 segundos</p><h2 id="film-title">Así se ve en un Mac</h2></div>
             <div class="story">
                 <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Un recorrido de 20 segundos por Mirabulb en un Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 <p class="fine">Con música y una voz de IA en inglés; los subtítulos están en el reproductor.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">Toda la temporada</p><h2 id="calm-title">Lo bastante tranquilo para trabajar</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="Las bombillas cerca del puntero se vuelven transparentes sobre una ventana de trabajo" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>Los clics las atraviesan</strong><span>Los clics van directos a la ventana de debajo.</span></li>
+                    <li><strong>Nunca toma el foco</strong><span>Tu teclado se queda en la app que estás usando.</span></li>
+                    <li><strong>Transparentes</strong><span>Las bombillas cerca del puntero se atenúan para que las barras de herramientas sigan a mano.</span></li>
+                    <li><strong>Fijas cuando quieras</strong><span>Quietas con Reducir movimiento; nunca más de dos destellos por segundo.</span></li>
+                </ul>
+                <p class="honest">Las luces se ven al compartir pantalla. Haz clic con Opción en la bombilla de la barra de menús para apagarlas antes de una llamada.</p>
+                <p class="private">Sin cuenta. Sin rastreo. Por omisión, nada sale de tu Mac. <a href="/es/privacy/">Política de privacidad</a></p>
             </div>
         </section>
         <section class="chapter" aria-labelledby="december-title">
@@ -149,20 +162,6 @@
             <div class="story">
                 <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: bombillas naranjas de calabaza en un cable verde"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: bombillas de murciélago moradas y naranjas en un cable negro"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: bombillas de fantasma lila y verde lima en un cable negro"></canvas><figcaption>Ghosts</figcaption></figure></div>
                 <p>Pumpkin Patch, Bats y Ghosts, con un patrón Haunted en el que algunas bombillas parpadean como si fallaran.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">Toda la temporada</p><h2 id="calm-title">Lo bastante tranquilo para trabajar</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through.jpg" alt="Las bombillas cerca del puntero se vuelven transparentes sobre una ventana de trabajo" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Los clics las atraviesan</strong><span>Los clics van directos a la ventana de debajo.</span></li>
-                    <li><strong>Nunca toma el foco</strong><span>Tu teclado se queda en la app que estás usando.</span></li>
-                    <li><strong>Transparentes</strong><span>Las bombillas cerca del puntero se atenúan para que las barras de herramientas sigan a mano.</span></li>
-                    <li><strong>Fijas cuando quieras</strong><span>Quietas con Reducir movimiento; nunca más de dos destellos por segundo.</span></li>
-                </ul>
-                <p class="honest">Las luces se ven al compartir pantalla. Haz clic con Opción en la bombilla de la barra de menús para apagarlas antes de una llamada.</p>
-                <p class="private">Sin cuenta. Sin rastreo. Por omisión, nada sale de tu Mac. <a href="/es/privacy/">Política de privacidad</a></p>
             </div>
         </section>
         <section class="chapter faq" aria-labelledby="faq-title">

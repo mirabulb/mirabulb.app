@@ -67,7 +67,7 @@
   "Candy Cane": "Candy Cane",
   "Gold and Silver": "Gold and Silver",
   "Pattern": "パターン",
-  "Steady": "Steady",
+  "Steady": "点灯",
   "Twinkle": "Twinkle",
   "Chase": "Chase",
   "Brightness": "明るさ",
@@ -212,7 +212,6 @@
   "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "動画：暖かい白のホリデーライトが Mac の画面上端に沿って静かに灯り、やがてきらめき始める",
   "Mirabulb hangs real-looking holiday lights from the top of every Mac display, from October’s pumpkins to New Year’s Eve.": "Mirabulbは、10月のカボチャから大晦日まで、本物そっくりのホリデーライトをすべてのMacディスプレイの上端に吊るします。",
   "Coming soon to the Mac App Store · <a href=\"/updates/\">Follow the updates</a>": "まもなくMac App Storeに登場 · <a href=\"/updates/\">最新情報を見る</a>",
-  "For macOS 15 Sequoia or later": "macOS 15 Sequoia以降に対応",
   "On a Mac, move the pointer over the lights: bulbs near it turn see-through.": "Macでは、ポインタをライトに重ねてみてください。近くの電球が透けて見えます。",
   "October": "10月",
   "Pumpkins, bats and ghosts": "カボチャ、コウモリ、おばけ",
@@ -269,7 +268,6 @@
   "Bats: purple and orange bat bulbs on a black string": "Bats：黒いコードに紫とオレンジのコウモリ電球",
   "Ghosts: lilac and lime-green ghost bulbs on a black string": "Ghosts：黒いコードにライラックとライムグリーンのおばけ電球",
   "Bulbs near the pointer turn see-through over a work window": "作業ウインドウの上で、ポインタの近くの電球が透けて見えます",
-  "Patterns": "パターン",
   "Try the Mirabulb beta: holiday lights for your Mac": "Mirabulbのベータ版を試す：Macのためのイルミネーション",
   "Join the free Mirabulb beta on Apple’s TestFlight and hang holiday lights along the top of your Mac’s screen before the app reaches the Mac App Store.": "AppleのTestFlightでMirabulbの無料ベータ版に参加して、Mac App Storeに登場する前に、Macの画面の上端にライトを飾りましょう。",
   "Try Mirabulb before it’s out": "Mirabulbをひと足先に",
@@ -299,6 +297,7 @@
   "New versions go to testers through Apple’s TestFlight before they reach the App Store. The beta is free for anyone with a Mac on macOS 15 Sequoia or later: <a href=\"/beta/\">join the beta</a>.": "新しいバージョンは、App Storeに並ぶ前にAppleのTestFlightでテスターに届きます。ベータ版は無料で、macOS 15 Sequoia以降のMacをお持ちの方が参加できます：<a href=\"/beta/\">ベータ版に参加</a>。",
   "20 seconds": "20秒",
   "A 20-second tour of Mirabulb on a Mac": "MacでのMirabulbを20秒で紹介",
-  "With music and an English AI voice; captions are in the player.": "音楽と英語のAI音声付き。字幕はプレーヤーで表示できます。"
+  "With music and an English AI voice; captions are in the player.": "音楽と英語のAI音声付き。字幕はプレーヤーで表示できます。",
+  "<span>Coming soon to the Mac App Store</span> <span>macOS 15 Sequoia or later</span>": "<span>まもなくMac App Storeに登場</span> <span>macOS 15 Sequoia以降</span>"
  }
 }

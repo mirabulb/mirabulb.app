@@ -108,9 +108,8 @@
             <div class="hero-inner">
                 <h1 id="hero-title">Un petit émerveillement en haut de votre écran.</h1>
                 <p class="sub">Mirabulb suspend des guirlandes lumineuses réalistes en haut de chaque écran de Mac, des citrouilles d’octobre au Nouvel An.</p>
-                <div class="cta"><a class="button" href="/fr/beta/">Essayer la bêta</a></div>
-                <p class="soon">Bientôt sur le Mac App Store · <a href="/fr/updates/">Suivre les nouveautés</a></p>
-                <p class="fine">Pour macOS 15 Sequoia ou version ultérieure</p>
+                <div class="cta"><a class="button" href="/fr/beta/">Essayer la bêta</a><a class="more" href="#film">Voyez-le sur un Mac</a></div>
+                <p class="fine"><span>Bientôt sur le Mac App Store</span> <span>macOS 15 Sequoia ou version ultérieure</span></p>
                 <div class="controls" hidden>
                     <fieldset class="seg">
                         <legend>Saison</legend>
@@ -118,16 +117,30 @@
                         <label><input type="radio" name="season" value="winter"><span>Hiver</span></label>
                         <label><input type="radio" name="season" value="newyear"><span>Nouvel An</span></label>
                     </fieldset>
-                    <div class="player"><div class="pattern-dots" role="group" aria-label="Motifs"></div></div>
+                    <fieldset class="patterns" data-label-steady="Fixe"><legend>Motif</legend></fieldset>
                 </div>
                 <p class="hint">Sur un Mac, passez le pointeur sur les lumières : les ampoules proches deviennent transparentes.</p>
             </div>
         </section>
-        <section class="chapter film" aria-labelledby="film-title">
-            <div class="side"><p class="when">20 secondes</p><h2 id="film-title">Sur un Mac</h2></div>
+        <section id="film" class="chapter film" aria-labelledby="film-title">
+            <div class="side"><p class="when">20 secondes</p><h2 id="film-title">Voyez-le sur un Mac</h2></div>
             <div class="story">
                 <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Une visite de Mirabulb sur Mac en 20 secondes"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 <p class="fine">Avec musique et une voix d’IA en anglais ; les sous-titres sont dans le lecteur.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">Toute la saison</p><h2 id="calm-title">Assez calme pour travailler</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="Les ampoules proches du pointeur deviennent transparentes au-dessus d’une fenêtre de travail" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>Les clics passent au travers</strong><span>Les clics vont directement à la fenêtre en dessous.</span></li>
+                    <li><strong>Ne prend jamais le focus</strong><span>Votre clavier reste dans l’app que vous utilisez.</span></li>
+                    <li><strong>Transparentes</strong><span>Les ampoules proches du pointeur s’estompent, pour garder les barres d’outils à portée.</span></li>
+                    <li><strong>Fixes si vous le voulez</strong><span>Immobiles avec Réduire les animations ; jamais plus de deux clignotements par seconde.</span></li>
+                </ul>
+                <p class="honest">Les lumières apparaissent lors du partage d’écran. Option-clic sur l’ampoule de la barre des menus pour les éteindre avant un appel.</p>
+                <p class="private">Pas de compte. Pas de pistage. Par défaut, rien ne quitte votre Mac. <a href="/fr/privacy/">Politique de confidentialité</a></p>
             </div>
         </section>
         <section class="chapter" aria-labelledby="december-title">
@@ -149,20 +162,6 @@
             <div class="story">
                 <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch : ampoules citrouilles orange sur un fil vert"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats : ampoules chauves-souris violettes et orange sur un fil noir"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts : ampoules fantômes lilas et vert citron sur un fil noir"></canvas><figcaption>Ghosts</figcaption></figure></div>
                 <p>Pumpkin Patch, Bats et Ghosts, avec un motif Haunted où quelques ampoules vacillent comme si elles étaient défectueuses.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">Toute la saison</p><h2 id="calm-title">Assez calme pour travailler</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through.jpg" alt="Les ampoules proches du pointeur deviennent transparentes au-dessus d’une fenêtre de travail" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Les clics passent au travers</strong><span>Les clics vont directement à la fenêtre en dessous.</span></li>
-                    <li><strong>Ne prend jamais le focus</strong><span>Votre clavier reste dans l’app que vous utilisez.</span></li>
-                    <li><strong>Transparentes</strong><span>Les ampoules proches du pointeur s’estompent, pour garder les barres d’outils à portée.</span></li>
-                    <li><strong>Fixes si vous le voulez</strong><span>Immobiles avec Réduire les animations ; jamais plus de deux clignotements par seconde.</span></li>
-                </ul>
-                <p class="honest">Les lumières apparaissent lors du partage d’écran. Option-clic sur l’ampoule de la barre des menus pour les éteindre avant un appel.</p>
-                <p class="private">Pas de compte. Pas de pistage. Par défaut, rien ne quitte votre Mac. <a href="/fr/privacy/">Politique de confidentialité</a></p>
             </div>
         </section>
         <section class="chapter faq" aria-labelledby="faq-title">

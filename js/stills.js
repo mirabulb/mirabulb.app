@@ -1,4 +1,4 @@
-// The chapter stills play their look's pattern while on screen; under Reduce Motion they stay as bulbs.js painted them.
+// The chapter stills play their look's pattern while on screen, unless the visitor picks Steady; under Reduce Motion they stay as bulbs.js painted them.
 (function () {
   "use strict";
   const B = window.MirabulbBulbs, P = window.MirabulbPatterns;
@@ -38,12 +38,14 @@
     context.clearRect(0, 0, canvas.width, canvas.height);
     context.drawImage(tile.cord, 0, 0);
     context.setTransform(tile.scale, 0, 0, tile.scale, 0, 0);
-    tile.bulbs.forEach(function (b, i) { b.level = Math.max(0, Math.min(1, tile.curves[i](t))); });
+    tile.bulbs.forEach(function (b, i) { b.level = steady() ? 1 : Math.max(0, Math.min(1, tile.curves[i](t))); });
     B.drawBulbs(context, tile.bulbs);
   }
 
   const onScreen = new Set();
-  function frame(now) {
+  const steady = function () { return document.documentElement.classList.contains("lights-steady"); };
+  let running = false;
+  function drawAll(now) {
     onScreen.forEach(function (canvas) {
       let tile = tiles.get(canvas);
       if (!tile || tile.width !== canvas.getBoundingClientRect().width) {
@@ -53,6 +55,16 @@
       }
       draw(canvas, tile, now / 1000);
     });
+  }
+  // Runs only while a look is on screen, and stops after one last frame with every bulb lit when the visitor picks Steady.
+  function frame(now) {
+    drawAll(now);
+    running = onScreen.size > 0 && !steady();
+    if (running) requestAnimationFrame(frame);
+  }
+  function start() {
+    if (running) return;
+    running = true;
     requestAnimationFrame(frame);
   }
 
@@ -60,7 +72,8 @@
     entries.forEach(function (entry) {
       if (entry.isIntersecting) onScreen.add(entry.target); else onScreen.delete(entry.target);
     });
+    start();
   });
   document.querySelectorAll("canvas[data-theme]").forEach(function (canvas) { watcher.observe(canvas); });
-  requestAnimationFrame(frame);
+  document.addEventListener("lightschange", start);
 })();

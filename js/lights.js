@@ -9,7 +9,7 @@
   const seasonInputs = hero.querySelectorAll("input[name='season']");
   const controls = hero.querySelector(".controls");
   const label = hero.querySelector("[data-lights-label]");
-  const patternDots = hero.querySelector(".pattern-dots");
+  const patterns = hero.querySelector(".patterns");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
 
@@ -20,7 +20,8 @@
     newyear: { theme: "gold-and-silver", label: "A string of gold and silver globe bulbs" }
   };
   const FRAME_MS = 1000 / 30;          // The app's frame cap.
-  const EASE_IN_S = 1;                 // Start steady and ease in, as the app does (branding.md, Motion).
+  const EASE_S = 1;                    // Start steady and ease in, as the app does (branding.md, Motion), and back out.
+  const STEADY = "steady";
   // The hero plays by itself, so each season loops three of the app's calmer patterns. Scored for the hero on
   // 21 Dec 2026: Sparkle, Drift and Twinkle lead; Chase and Fade are too busy or too dark beside the headline.
   const PLAYLISTS = {
@@ -41,9 +42,9 @@
   }
 
   let season = hero.dataset.lights === "switch" ? seasonOn(new Date()) : hero.dataset.lights;
-  let paused = reduceMotion.matches;
+  let paused = reduceMotion.matches, looping = !paused;
   let width = 0, height = 0, scale = 1;
-  let cord = null, bulbs = [], startedAt = null, pausedAt = null;
+  let cord = null, bulbs = [], motion = 0, lastDraw = null;
   let curves = {}, lengthScale = 1;
   let playing = null;    // { pattern, since, seconds, from, fadeFrom }
   let pointer = null;
@@ -64,10 +65,10 @@
     canvas.width = Math.round(width * scale);
     canvas.height = Math.round(height * scale);
 
-    // The app's default bulb (28 pt) and cord (4 pt), a little smaller on a phone.
+    // Larger than the app's default bulb (28 pt), so the glass reads as glass; the cord keeps its share.
     // Grows with the root font size, which the TV steps raise, so the string keeps its weight beside the headline.
     const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1;
-    const size = (width < 600 ? 22 : Math.max(26, Math.min(32, width / 48))) * rem;
+    const size = (width < 600 ? 28 : Math.max(32, Math.min(44, width / 34))) * rem;
     const cordWidth = size / 7;
     const theme = window.MirabulbBulbs.THEMES[LOOKS[season].theme];
     const string = window.MirabulbBulbs.layout({ width: width, swagWidth: size * 7.2, sag: 0.13, top: 5, perSwag: 3, seed: 20271006 });
@@ -99,43 +100,44 @@
 
   function play(pattern, seconds, at) {
     playing = { pattern: pattern, since: at, seconds: seconds, from: playing && playing.pattern, fadeFrom: at };
-    showDots();
+    showPattern();
   }
 
-  // One dot per pattern in the season's loop; the playing one stretches and fills over its time.
-  function buildDots() {
-    if (!patternDots) return;
-    patternDots.textContent = "";
-    PLAYLISTS[season].forEach(function (entry) {
-      const dot = document.createElement("button");
-      dot.type = "button";
-      dot.className = "dot";
-      dot.setAttribute("aria-label", PATTERN_NAMES[entry[0]]);
-      dot.dataset.pattern = entry[0];
-      dot.appendChild(document.createElement("span"));
-      dot.addEventListener("click", function () {
-        play(entry[0], entry[1], performance.now() / 1000);
-        if (paused) setPaused(false); else redraw();
-      });
-      patternDots.appendChild(dot);
+  // The season's patterns by name, with the app's Steady first: it holds every string on the page still.
+  function buildPatterns() {
+    if (!patterns) return;
+    patterns.querySelectorAll("label").forEach(function (option) { option.remove(); });
+    const steady = [STEADY, patterns.dataset.labelSteady || "Steady"];
+    [steady].concat(PLAYLISTS[season].map(function (entry) { return [entry[0], PATTERN_NAMES[entry[0]]]; })).forEach(function (entry) {
+      const option = document.createElement("label"), input = document.createElement("input"), name = document.createElement("span");
+      input.type = "radio";
+      input.name = "pattern";
+      input.value = entry[0];
+      name.textContent = entry[1];
+      option.append(input, name);
+      patterns.appendChild(option);
     });
+    showPattern();
   }
-  function showDots() {
-    if (!patternDots) return;
-    patternDots.querySelectorAll(".dot").forEach(function (dot) {
-      const current = !!playing && dot.dataset.pattern === playing.pattern;
-      dot.toggleAttribute("aria-current", current);
-      if (current) {
-        dot.style.setProperty("--seconds", playing.seconds + "s");
-        // Restarts the fill.
-        dot.classList.remove("filling"); void dot.offsetWidth; dot.classList.add("filling");
-      } else dot.classList.remove("filling");
-    });
+  function showPattern() {
+    if (!patterns) return;
+    const current = paused || !playing ? STEADY : playing.pattern;
+    patterns.classList.toggle("looping", looping && !paused);
+    if (playing) patterns.style.setProperty("--seconds", playing.seconds + "s");
+    patterns.querySelectorAll("input").forEach(function (input) { input.checked = input.value === current; });
+  }
+
+  // A choice stays: the loop only runs until the visitor picks something.
+  function choose(name) {
+    looping = false;
+    const entry = PLAYLISTS[season].find(function (item) { return item[0] === name; });
+    if (entry && (!playing || playing.pattern !== name)) play(entry[0], entry[1], performance.now() / 1000);
+    setPaused(!entry);
   }
 
   // Moves on to the next pattern in the season's loop once the current one has had its time.
   function advance(at) {
-    if (playing && at - playing.since < playing.seconds) return;
+    if (playing && (!looping || at - playing.since < playing.seconds)) return;
     const list = PLAYLISTS[season];
     const here = playing ? list.findIndex(function (entry) { return entry[0] === playing.pattern; }) : -1;
     const next = list[(here + 1) % list.length];
@@ -158,7 +160,7 @@
     return SEE_THROUGH_FLOOR + (1 - SEE_THROUGH_FLOOR) * t * t * (3 - 2 * t);
   }
 
-  // Returns true while a See through fade is still easing, so a paused string keeps drawing until it settles.
+  // Returns true while a fade is still easing, so a steady string keeps drawing until it settles.
   function draw(now) {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -166,16 +168,18 @@
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
 
     const seconds = now / 1000;
-    if (startedAt === null) startedAt = seconds;
-    const easeIn = Math.min(1, (seconds - startedAt) / EASE_IN_S);
+    const step = reduceMotion.matches ? 1 : Math.min(0.1, lastDraw === null ? 0 : seconds - lastDraw) / EASE_S;
+    lastDraw = seconds;
+    motion = paused ? Math.max(0, motion - step) : Math.min(1, motion + step);
     if (!paused) advance(seconds);
+    const swing = motion * motion * (3 - 2 * motion);
     const easing = reduceMotion.matches ? 1 : 0.25;
-    let settling = false;
+    let settling = paused && motion > 0;
     bulbs.forEach(function (bulb) {
       const target = targetPresence(bulb);
       bulb.presence += (target - bulb.presence) * easing;
       if (Math.abs(target - bulb.presence) > 0.01) settling = true; else bulb.presence = target;
-      bulb.level = paused || !playing ? 1 : 1 + (levelOf(bulb, seconds) - 1) * easeIn * easeIn * (3 - 2 * easeIn);
+      bulb.level = !playing || motion === 0 ? 1 : 1 + (levelOf(bulb, seconds) - 1) * swing;
     });
     window.MirabulbBulbs.drawBulbs(ctx, bulbs);
     return settling;
@@ -207,18 +211,21 @@
     // A page with one fixed look keeps its own (possibly translated) label.
     if (label && hero.dataset.lights === "switch") label.setAttribute("aria-label", lookLabel(name));
     hangString();
-    playing = null;
-    buildDots();
+    const kept = !looping && playing && PLAYLISTS[name].some(function (entry) { return entry[0] === playing.pattern; });
+    if (!kept) {
+      playing = null;
+      looping = !paused;
+    }
+    buildPatterns();
     redraw();
   }
   function setPaused(value) {
-    // The loop picks up where it paused, so a pattern keeps the rest of its time.
-    const now = performance.now() / 1000;
-    if (value) pausedAt = now;
-    else if (playing && pausedAt !== null) playing.since += now - pausedAt;
     paused = value;
-    hero.classList.toggle("is-paused", paused);
-    if (paused) { stop(); redraw(); } else { startedAt = null; start(); }
+    showPattern();
+    // The looks further down the page hold still with the string (stills.js).
+    document.documentElement.classList.toggle("lights-steady", paused);
+    document.dispatchEvent(new Event("lightschange"));
+    if (paused) { stop(); redraw(); } else start();
   }
 
   hero.addEventListener("pointermove", function (event) {
@@ -231,6 +238,15 @@
   seasonInputs.forEach(function (input) {
     input.addEventListener("change", function () { if (input.checked) setSeason(input.value); });
   });
+  if (patterns) {
+    patterns.addEventListener("change", function (event) { choose(event.target.value); });
+    // Picking the name that is already playing sends no change event, but it is a choice too.
+    patterns.addEventListener("click", function (event) { if (looping && event.target.name === "pattern") choose(event.target.value); });
+    // The loop never moves the selection from under a keyboard.
+    patterns.addEventListener("focusin", function (event) {
+      if (looping && event.target.matches(":focus-visible")) { looping = false; showPattern(); }
+    });
+  }
   document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
 
   if ("ResizeObserver" in window) {

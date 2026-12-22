@@ -67,7 +67,7 @@
   "Candy Cane": "Candy Cane",
   "Gold and Silver": "Gold and Silver",
   "Pattern": "Vzor",
-  "Steady": "Steady",
+  "Steady": "Stálý",
   "Twinkle": "Twinkle",
   "Chase": "Chase",
   "Brightness": "Jas",
@@ -212,7 +212,6 @@
   "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Video: teple bílá vánoční světla svítí klidně podél horního okraje obrazovky Macu a pak se rozblikají",
   "Mirabulb hangs real-looking holiday lights from the top of every Mac display, from October’s pumpkins to New Year’s Eve.": "Mirabulb zavěsí realisticky vypadající sváteční světýlka na horní okraj každého displeje Macu, od říjnových dýní po Silvestra.",
   "Coming soon to the Mac App Store · <a href=\"/updates/\">Follow the updates</a>": "Brzy v Mac App Storu · <a href=\"/updates/\">Sledovat novinky</a>",
-  "For macOS 15 Sequoia or later": "Pro macOS 15 Sequoia nebo novější",
   "On a Mac, move the pointer over the lights: bulbs near it turn see-through.": "Na Macu přejeďte ukazatelem přes světýlka: žárovky v jeho blízkosti zprůhlední.",
   "October": "Říjen",
   "Pumpkins, bats and ghosts": "Dýně, netopýři a duchové",
@@ -269,7 +268,6 @@
   "Bats: purple and orange bat bulbs on a black string": "Bats: fialové a oranžové žárovky ve tvaru netopýrů na černé šňůře",
   "Ghosts: lilac and lime-green ghost bulbs on a black string": "Ghosts: šeříkové a limetkově zelené žárovky ve tvaru duchů na černé šňůře",
   "Bulbs near the pointer turn see-through over a work window": "Žárovky u ukazatele zprůhlední nad pracovním oknem",
-  "Patterns": "Vzory",
   "Try the Mirabulb beta: holiday lights for your Mac": "Vyzkoušejte betu Mirabulb: sváteční světýlka pro váš Mac",
   "Join the free Mirabulb beta on Apple’s TestFlight and hang holiday lights along the top of your Mac’s screen before the app reaches the Mac App Store.": "Přidejte se k bezplatné betě Mirabulb v TestFlightu od Applu a pověste si světýlka na horní okraj obrazovky Macu dřív, než aplikace dorazí do Mac App Storu.",
   "Try Mirabulb before it’s out": "Vyzkoušejte Mirabulb ještě před vydáním",
@@ -299,6 +297,7 @@
   "New versions go to testers through Apple’s TestFlight before they reach the App Store. The beta is free for anyone with a Mac on macOS 15 Sequoia or later: <a href=\"/beta/\">join the beta</a>.": "Nové verze se k testerům dostávají přes TestFlight od Applu dřív, než dorazí do App Storu. Beta je zdarma pro každého, kdo má Mac se systémem macOS 15 Sequoia nebo novějším: <a href=\"/beta/\">přidejte se k betě</a>.",
   "20 seconds": "20 sekund",
   "A 20-second tour of Mirabulb on a Mac": "Dvacetisekundová prohlídka Mirabulb na Macu",
-  "With music and an English AI voice; captions are in the player.": "S hudbou a anglickým hlasem AI; titulky najdete v přehrávači."
+  "With music and an English AI voice; captions are in the player.": "S hudbou a anglickým hlasem AI; titulky najdete v přehrávači.",
+  "<span>Coming soon to the Mac App Store</span> <span>macOS 15 Sequoia or later</span>": "<span>Brzy v Mac App Storu</span> <span>macOS 15 Sequoia nebo novější</span>"
  }
 }

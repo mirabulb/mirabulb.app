@@ -67,7 +67,7 @@
   "Candy Cane": "Candy Cane",
   "Gold and Silver": "Gold and Silver",
   "Pattern": "Muster",
-  "Steady": "Steady",
+  "Steady": "Ruhig",
   "Twinkle": "Twinkle",
   "Chase": "Chase",
   "Brightness": "Helligkeit",
@@ -212,7 +212,6 @@
   "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Video: Warmweiße Lichterketten leuchten ruhig am oberen Rand eines Mac-Bildschirms und beginnen dann zu funkeln",
   "Mirabulb hangs real-looking holiday lights from the top of every Mac display, from October’s pumpkins to New Year’s Eve.": "Mirabulb hängt echt wirkende Festtagslichter oben an jedes Mac-Display, von den Kürbissen im Oktober bis Silvester.",
   "Coming soon to the Mac App Store · <a href=\"/updates/\">Follow the updates</a>": "Bald im Mac App Store · <a href=\"/updates/\">Neuigkeiten verfolgen</a>",
-  "For macOS 15 Sequoia or later": "Für macOS 15 Sequoia oder neuer",
   "On a Mac, move the pointer over the lights: bulbs near it turn see-through.": "Bewege auf einem Mac den Zeiger über die Lichter: Birnen in seiner Nähe werden durchsichtig.",
   "October": "Oktober",
   "Pumpkins, bats and ghosts": "Kürbisse, Fledermäuse und Geister",
@@ -269,7 +268,6 @@
   "Bats: purple and orange bat bulbs on a black string": "Bats: lila und orange Fledermausbirnen an einer schwarzen Lichterkette",
   "Ghosts: lilac and lime-green ghost bulbs on a black string": "Ghosts: fliederfarbene und limettengrüne Geisterbirnen an einer schwarzen Lichterkette",
   "Bulbs near the pointer turn see-through over a work window": "Birnen nahe dem Zeiger werden über einem Arbeitsfenster durchsichtig",
-  "Patterns": "Muster",
   "Try the Mirabulb beta: holiday lights for your Mac": "Die Mirabulb-Beta testen: Lichterkette für deinen Mac",
   "Join the free Mirabulb beta on Apple’s TestFlight and hang holiday lights along the top of your Mac’s screen before the app reaches the Mac App Store.": "Teste die kostenlose Mirabulb-Beta mit Apples TestFlight und häng eine Lichterkette an deinen Mac-Bildschirm, bevor die App in den Mac App Store kommt.",
   "Try Mirabulb before it’s out": "Teste Mirabulb, bevor es erscheint",
@@ -299,6 +297,7 @@
   "New versions go to testers through Apple’s TestFlight before they reach the App Store. The beta is free for anyone with a Mac on macOS 15 Sequoia or later: <a href=\"/beta/\">join the beta</a>.": "Neue Versionen gehen über Apples TestFlight an Tester, bevor sie in den App Store kommen. Die Beta ist kostenlos für alle, die einen Mac mit macOS 15 Sequoia oder neuer haben: <a href=\"/beta/\">an der Beta teilnehmen</a>.",
   "20 seconds": "20 Sekunden",
   "A 20-second tour of Mirabulb on a Mac": "Eine 20-sekündige Tour durch Mirabulb auf dem Mac",
-  "With music and an English AI voice; captions are in the player.": "Mit Musik und einer englischen KI-Stimme; Untertitel findest du im Player."
+  "With music and an English AI voice; captions are in the player.": "Mit Musik und einer englischen KI-Stimme; Untertitel findest du im Player.",
+  "<span>Coming soon to the Mac App Store</span> <span>macOS 15 Sequoia or later</span>": "<span>Bald im Mac App Store</span> <span>macOS 15 Sequoia oder neuer</span>"
  }
 }

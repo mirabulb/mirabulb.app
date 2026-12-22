@@ -67,7 +67,7 @@
   "Candy Cane": "Candy Cane",
   "Gold and Silver": "Gold and Silver",
   "Pattern": "Patrón",
-  "Steady": "Steady",
+  "Steady": "Fijo",
   "Twinkle": "Twinkle",
   "Chase": "Chase",
   "Brightness": "Brillo",
@@ -212,7 +212,6 @@
   "Video: warm white holiday lights shine steady along the top of a Mac screen, then start to twinkle": "Vídeo: luces navideñas de blanco cálido brillan fijas a lo largo de la parte superior de una pantalla de Mac y luego empiezan a centellear",
   "Mirabulb hangs real-looking holiday lights from the top of every Mac display, from October’s pumpkins to New Year’s Eve.": "Mirabulb cuelga luces navideñas realistas en la parte superior de cada pantalla del Mac, desde las calabazas de octubre hasta Nochevieja.",
   "Coming soon to the Mac App Store · <a href=\"/updates/\">Follow the updates</a>": "Muy pronto en el Mac App Store · <a href=\"/updates/\">Sigue las novedades</a>",
-  "For macOS 15 Sequoia or later": "Para macOS 15 Sequoia o posterior",
   "On a Mac, move the pointer over the lights: bulbs near it turn see-through.": "En un Mac, pasa el puntero sobre las luces: las bombillas cercanas se vuelven transparentes.",
   "October": "Octubre",
   "Pumpkins, bats and ghosts": "Calabazas, murciélagos y fantasmas",
@@ -269,7 +268,6 @@
   "Bats: purple and orange bat bulbs on a black string": "Bats: bombillas de murciélago moradas y naranjas en un cable negro",
   "Ghosts: lilac and lime-green ghost bulbs on a black string": "Ghosts: bombillas de fantasma lila y verde lima en un cable negro",
   "Bulbs near the pointer turn see-through over a work window": "Las bombillas cerca del puntero se vuelven transparentes sobre una ventana de trabajo",
-  "Patterns": "Patrones",
   "Try the Mirabulb beta: holiday lights for your Mac": "Prueba la beta de Mirabulb: luces festivas para tu Mac",
   "Join the free Mirabulb beta on Apple’s TestFlight and hang holiday lights along the top of your Mac’s screen before the app reaches the Mac App Store.": "Únete a la beta gratuita de Mirabulb en TestFlight y cuelga luces en la parte superior de tu Mac antes de que la app llegue al Mac App Store.",
   "Try Mirabulb before it’s out": "Prueba Mirabulb antes de que salga",
@@ -299,6 +297,7 @@
   "New versions go to testers through Apple’s TestFlight before they reach the App Store. The beta is free for anyone with a Mac on macOS 15 Sequoia or later: <a href=\"/beta/\">join the beta</a>.": "Las versiones nuevas llegan a los testers a través de TestFlight de Apple antes de llegar al App Store. La beta es gratuita para cualquiera que tenga un Mac con macOS 15 Sequoia o posterior: <a href=\"/beta/\">únete a la beta</a>.",
   "20 seconds": "20 segundos",
   "A 20-second tour of Mirabulb on a Mac": "Un recorrido de 20 segundos por Mirabulb en un Mac",
-  "With music and an English AI voice; captions are in the player.": "Con música y una voz de IA en inglés; los subtítulos están en el reproductor."
+  "With music and an English AI voice; captions are in the player.": "Con música y una voz de IA en inglés; los subtítulos están en el reproductor.",
+  "<span>Coming soon to the Mac App Store</span> <span>macOS 15 Sequoia or later</span>": "<span>Muy pronto en el Mac App Store</span> <span>macOS 15 Sequoia o posterior</span>"
  }
 }
