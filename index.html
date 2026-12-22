@@ -36,6 +36,10 @@
     <link rel="canonical" href="https://mirabulb.app/">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
+    <link rel="stylesheet" href="/css/home.css">
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/lights.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -79,7 +83,6 @@
                 <li><a href="/updates/">Updates</a></li>
                 <li><a href="/ideas/">Ideas</a></li>
                 <li><a href="/support/">Support</a></li>
-                <li><a href="/privacy/">Privacy</a></li>
             </ul>
         </nav>
         <div class="site-tools">
@@ -98,93 +101,76 @@
             </details>
         </div>
     </header>
-    <main id="main" class="page">
-        <div class="holding festive">
-            <svg class="string" viewBox="0 0 1600 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
-                <path class="cable" d="M0,8.0 Q160.0,100.0 320.0,8.0 Q480.0,100.0 640.0,8.0 Q800.0,100.0 960.0,8.0 Q1120.0,100.0 1280.0,8.0 Q1440.0,100.0 1600.0,8.0"/>
-                <g class="bulb k-a d0 s0" transform="translate(20.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s1" transform="translate(60.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s2" transform="translate(100.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s3" transform="translate(140.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d4 s4" transform="translate(180.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s5" transform="translate(220.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d0 s6" transform="translate(260.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s7" transform="translate(300.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d2 s0" transform="translate(340.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s1" transform="translate(380.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d4 s2" transform="translate(420.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s3" transform="translate(460.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d0 s4" transform="translate(500.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s5" transform="translate(540.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s6" transform="translate(580.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s7" transform="translate(620.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d4 s0" transform="translate(660.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s1" transform="translate(700.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d0 s2" transform="translate(740.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s3" transform="translate(780.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d2 s4" transform="translate(820.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s5" transform="translate(860.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d4 s6" transform="translate(900.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s7" transform="translate(940.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d0 s0" transform="translate(980.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s1" transform="translate(1020.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s2" transform="translate(1060.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s3" transform="translate(1100.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d4 s4" transform="translate(1140.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s5" transform="translate(1180.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d0 s6" transform="translate(1220.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s7" transform="translate(1260.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d2 s0" transform="translate(1300.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s1" transform="translate(1340.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d4 s2" transform="translate(1380.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s3" transform="translate(1420.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d0 s4" transform="translate(1460.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s5" transform="translate(1500.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s6" transform="translate(1540.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s7" transform="translate(1580.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g>
-            </svg>
-            <h1>Holiday lights for your Mac screen.</h1>
-            <p class="lede">Mirabulb hangs real-looking holiday lights along the top of your Mac’s screen: warm white, Holly red and green, Candy Cane, or gold and silver for New Year.</p>
-            <p class="lede-note">Coming soon to the Mac App Store.</p>
-            <section class="panel" aria-labelledby="panel-title">
-                <div class="row head">
-                    <h2 id="panel-title">Try the lights</h2>
-                    <label class="switch"><input type="checkbox" role="switch" name="on" checked><span class="track" aria-hidden="true"></span><span class="label">Lights</span></label>
+    <main id="main" class="home">
+        <section class="hero" data-lights="switch" aria-labelledby="hero-title">
+            <canvas class="hero-lights" data-lights-label role="img" aria-label="A string of warm-white candle bulbs" data-label-halloween="A string of orange pumpkin bulbs" data-label-winter="A string of warm-white candle bulbs" data-label-newyear="A string of gold and silver globe bulbs"></canvas>
+            <div class="hero-inner">
+                <h1 id="hero-title">A little wonder at the top of your screen.</h1>
+                <p class="sub">Mirabulb hangs real-looking holiday lights from the top of every Mac display, from October’s pumpkins to New Year’s Eve.</p>
+                <p class="soon">Coming soon to the Mac App Store · <a href="/updates/">Follow the updates</a></p>
+                <p class="fine">For macOS 15 Sequoia or later</p>
+                <div class="controls" hidden>
+                    <fieldset class="seg">
+                        <legend>Season</legend>
+                        <label><input type="radio" name="season" value="halloween"><span>Halloween</span></label>
+                        <label><input type="radio" name="season" value="winter"><span>Winter</span></label>
+                        <label><input type="radio" name="season" value="newyear"><span>New Year</span></label>
+                    </fieldset>
+                    <div class="player"><div class="pattern-dots" role="group" aria-label="Patterns"></div></div>
                 </div>
-                <fieldset class="row seg theme">
-                    <legend>Theme</legend>
-                    <div class="choices">
-                        <label class="theme-warm"><input type="radio" name="theme" value="warm"><span>Classic Warm</span></label>
-                        <label class="theme-holly"><input type="radio" name="theme" value="holly" checked><span>Holly</span></label>
-                        <label class="theme-candy"><input type="radio" name="theme" value="candy"><span>Candy Cane</span></label>
-                        <label class="theme-gold"><input type="radio" name="theme" value="gold"><span>Gold and Silver</span></label>
-                    </div>
-                </fieldset>
-                <fieldset class="row seg pattern">
-                    <legend>Pattern</legend>
-                    <div class="choices">
-                        <label class="pattern-steady"><input type="radio" name="pattern" value="steady"><span>Steady</span></label>
-                        <label class="pattern-twinkle"><input type="radio" name="pattern" value="twinkle" checked><span>Twinkle</span></label>
-                        <label class="pattern-chase"><input type="radio" name="pattern" value="chase"><span>Chase</span></label>
-                    </div>
-                </fieldset>
-                <fieldset class="row seg bright">
-                    <legend>Brightness</legend>
-                    <div class="choices">
-                        <label class="bright-60"><input type="radio" name="bright" value="60"><span>60%</span></label>
-                        <label class="bright-80"><input type="radio" name="bright" value="80"><span>80%</span></label>
-                        <label class="bright-100"><input type="radio" name="bright" value="100" checked><span>100%</span></label>
-                    </div>
-                </fieldset>
-                <p class="note">A sketch of the app’s quick panel. It runs on this page alone and keeps nothing.</p>
-            </section>
-            <section class="on-a-mac" aria-labelledby="on-a-mac-title">
-                <h2 id="on-a-mac-title">See it on a Mac</h2>
-                <figure class="media"><video controls muted loop playsinline preload="none" poster="/media/hero.jpg" width="960" height="540" aria-label="Video: warm white lights twinkling just below the menu bar of a Mac desktop"><source src="/media/hero.mp4" type="video/mp4"></video></figure>
-                <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/classic-warm-narrow.webp"><img src="/media/classic-warm.webp" alt="Classic Warm: warm white candle bulbs on a green string" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
-                <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/candy-cane-narrow.webp"><img src="/media/candy-cane.webp" alt="Candy Cane: red and white globe bulbs on a white string" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
-                <p class="note">Rendered by the app itself, not drawn by hand.</p>
-            </section>
-            <section class="about" aria-labelledby="about-title">
-                <h2 id="about-title">What Mirabulb does</h2>
-                <p>Mirabulb is a macOS menu bar app that hangs holiday lights along the top of your Mac’s screen, just below the menu bar and clear of the camera notch.</p>
-                <ul>
-                    <li>Glass bulbs that glow on a softly sagging string: 8 bulb shapes, 12 themes and 11 patterns.</li>
-                    <li>Holiday themes from Halloween to New Year: pumpkins, bats and ghosts, the Christmas classics, gold and silver.</li>
-                    <li>Hang the string evenly, by hand or loose, and choose how the bulbs lean.</li>
-                    <li>Warm to cool white, one colour or many, in Subtle, Festive or Lavish density.</li>
-                    <li>Set the size, spacing, swags, sag, string colour and thickness, brightness, speed and opacity.</li>
-                    <li>Show the lights in front of your windows or behind them.</li>
+                <p class="hint">On a Mac, move the pointer over the lights: bulbs near it turn see-through.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="december-title">
+            <div class="side"><p class="when">December</p><h2 id="december-title">The classics</h2></div>
+            <div class="story">
+                <div class="looks-grid"><figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm: warm white candle bulbs on a green string"></canvas><figcaption>Classic Warm</figcaption></figure><figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly: red and green candle bulbs on a green string"></canvas><figcaption>Holly</figcaption></figure><figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane: red and white globe bulbs on a white string"></canvas><figcaption>Candy Cane</figcaption></figure><figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue: cool white and blue candle bulbs on a white string"></canvas><figcaption>Icy Blue</figcaption></figure></div>
+                <p>Warm white, Holly red and green, Candy Cane and Icy Blue, on glass bulbs that lean the way real ones do. <a class="nowrap" href="/christmas/">Christmas lights</a></p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="new-year-title">
+            <div class="side"><p class="when">New Year’s Eve</p><h2 id="new-year-title">Gold and silver</h2></div>
+            <div class="story">
+                <canvas class="still wide" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver: gold and silver globe bulbs on a black string"></canvas>
+                <p>See the year out in gold and silver globes on a black string.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="october-title">
+            <div class="side"><p class="when">October</p><h2 id="october-title">Pumpkins, bats and ghosts</h2></div>
+            <div class="story">
+                <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: orange jack-o’-lantern bulbs on a green string"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: purple and orange bat bulbs on a black string"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: lilac and lime-green ghost bulbs on a black string"></canvas><figcaption>Ghosts</figcaption></figure></div>
+                <p>Pumpkin Patch, Bats and Ghosts, with a Haunted pattern where a few bulbs stutter like faulty ones.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">All season</p><h2 id="calm-title">Calm enough for work</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="Bulbs near the pointer turn see-through over a work window" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>Click-through</strong><span>Clicks go straight to the window underneath.</span></li>
+                    <li><strong>Never takes focus</strong><span>Your keyboard stays in the app you’re using.</span></li>
+                    <li><strong>See-through</strong><span>Bulbs near the pointer fade, so toolbars stay easy to reach.</span></li>
+                    <li><strong>Steady when asked</strong><span>Holds still with Reduce Motion; never more than two flashes a second.</span></li>
                 </ul>
-                <h2>Calm on a work screen</h2>
-                <ul>
-                    <li>Click-through: you keep working as usual, and the lights never take focus.</li>
-                    <li>Bulbs near the pointer turn see-through.</li>
-                    <li>With Reduce Motion on, the lights stay steady.</li>
-                    <li>No bulb flashes more than twice a second.</li>
-                    <li>The lights animate at most 30 frames a second, 15 for slow patterns.</li>
-                </ul>
-                <h2>Private by design</h2>
-                <p>No account, no tracking and no network access. This site sets no cookies and loads nothing from other sites. Read the <a href="/privacy/">privacy policy</a>.</p>
-                <h2>Requirements and price</h2>
-                <ul>
-                    <li>A Mac with macOS 15 Sequoia or later.</li>
-                    <li>Coming soon to the Mac App Store. The price is set at launch.</li>
-                </ul>
-                <h2>Questions</h2>
-                <h3>How do I put Christmas lights on my Mac screen?</h3>
-                <p>Install Mirabulb and open it. The lights hang along the top of every display, just below the menu bar. Click the bulb in the menu bar to pick a theme, how many bulbs hang and how they twinkle.</p>
-                <h3>Is it a wallpaper or a screensaver?</h3>
-                <p>Neither. The lights hang over your windows at the top of the screen while you work, and clicks pass straight through them.</p>
-                <h3>Will the lights get in my way?</h3>
-                <p>No. They never take focus, bulbs near the pointer turn see-through, and you can show them behind your windows instead.</p>
-                <h3>Does Mirabulb collect any data?</h3>
-                <p>No. It has no account, no tracking and no network access.</p>
-                <p>Questions about showing or hiding the lights, more than one display or keeping them still? See <a href="/support/">Support</a>.</p>
-            </section>
-            <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a></p>
-        </div>
+                <p class="honest">The lights show in screen shares. Option-click the bulb in the menu bar to turn them off before a call.</p>
+                <p class="private">No account. No tracking. By default, nothing leaves your Mac. <a href="/privacy/">Privacy policy</a></p>
+            </div>
+        </section>
+        <section class="chapter faq" aria-labelledby="faq-title">
+            <div class="side"><h2 id="faq-title">Before you hang them</h2></div>
+            <div class="story">
+                <details><summary>Is it a wallpaper or a screensaver?</summary><p>Neither. The lights hang over your windows at the top of the screen while you work, and clicks pass straight through them.</p></details>
+                <details><summary>Will the lights show when I share my screen?</summary><p>Yes. The lights show in screen shares and recordings. Option-click the bulb in the menu bar to turn them off before a call, and again to bring them back.</p></details>
+                <details><summary>I use Reduce Motion. Will the lights move?</summary><p>No. With Reduce Motion on, the lights stay steady. And no bulb ever flashes more than twice a second.</p></details>
+                <details><summary>Does it work with more than one display?</summary><p>Yes. The lights hang on every display and every Space, just below the menu bar, and you choose which displays get them.</p></details>
+                <details><summary>Does Mirabulb collect any data?</summary><p>No account and no tracking. By default nothing leaves your Mac; an anonymous usage summary is sent only if you turn it on.</p></details>
+                <details><summary>When can I get it?</summary><p>Mirabulb is coming soon to the Mac App Store. The <a href="/updates/">Updates</a> page says when it arrives.</p></details>
+            </div>
+        </section>
+        <section class="closing" aria-labelledby="closing-title">
+            <h2 id="closing-title">Hang them this season.</h2>
+            <p class="soon">Coming soon to the Mac App Store · <a href="/updates/">Follow the updates</a></p>
+        </section>
     </main>
     <footer class="site-footer">
         <p>Holiday lights for the top of your Mac’s screen.</p>

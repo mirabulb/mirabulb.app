@@ -399,10 +399,10 @@ a:hover {
     .language summary { padding: 0 0.5rem; }
 }
 
-/* Too narrow for the six links on one row: two even rows of three, never one link left alone. English fits one row
+/* Too narrow for the five links on one row: three, then two, never one link left alone. English fits one row
    from 375 px; the translations' longer names need two rows up to 430 px. A watch keeps the plain wrap, which never
    scrolls sideways. */
-/* A watch: two even columns, three rows, whatever the language's longest name. */
+/* A watch: two columns, whatever the language's longest name; Support ends the third row. */
 @media (max-width: 240px) {
     .site-nav ul { display: grid; grid-template-columns: repeat(2, max-content); justify-content: start; column-gap: 0.75rem; }
     .site-header .site-nav a { font-size: 0.8125rem; }
@@ -575,26 +575,12 @@ kbd {
     width: 100vw;
     height: clamp(5rem, 9vw, 9rem);
     margin: -2.5rem calc(50% - 50vw) clamp(1.5rem, 5vh, 3.5rem);
-    /* Hangs at the top of the window as the page scrolls, and lets clicks through, as the app's lights do. */
-    position: sticky;
-    top: 0;
+    /* Hangs at the top of the page and scrolls away with it, so it never covers words. A stuck string needed an opaque
+       band of page colour to keep text from showing through the bulbs, which cut across cards in another colour, and
+       Safari on iPhone shows the page above that band, under its status bar. Clicks pass through, as the app's lights. */
+    position: relative;
     z-index: 1;
     pointer-events: none;
-    /* Text scrolling up under the string fades into the page colour, so bulbs never sit on legible words. */
-    background: linear-gradient(var(--night) 62%, transparent);
-}
-
-/* Safari on iPhone shows the page under its status bar, above the window's top edge, so words scrolled past the
-   stuck string would show above the bulbs. A page-coloured cover sits wholly above the window, so it hides only that
-   strip and never the header while the string still hangs below it. */
-body:has(.festive .string)::before {
-    content: "";
-    position: fixed;
-    inset: auto 0 100% 0;
-    height: 100vh;
-    z-index: 2;
-    pointer-events: none;
-    background: var(--night);
 }
 
 .string .cable {

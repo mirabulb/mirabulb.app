@@ -36,6 +36,10 @@
     <link rel="canonical" href="https://mirabulb.app/cs/">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
+    <link rel="stylesheet" href="/css/home.css">
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/lights.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -79,7 +83,6 @@
                 <li><a href="/cs/updates/">Novinky</a></li>
                 <li><a href="/cs/ideas/">Nápady</a></li>
                 <li><a href="/cs/support/">Podpora</a></li>
-                <li><a href="/cs/privacy/">Soukromí</a></li>
             </ul>
         </nav>
         <div class="site-tools">
@@ -98,93 +101,76 @@
             </details>
         </div>
     </header>
-    <main id="main" class="page">
-        <div class="holding festive">
-            <svg class="string" viewBox="0 0 1600 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
-                <path class="cable" d="M0,8.0 Q160.0,100.0 320.0,8.0 Q480.0,100.0 640.0,8.0 Q800.0,100.0 960.0,8.0 Q1120.0,100.0 1280.0,8.0 Q1440.0,100.0 1600.0,8.0"/>
-                <g class="bulb k-a d0 s0" transform="translate(20.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s1" transform="translate(60.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s2" transform="translate(100.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s3" transform="translate(140.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d4 s4" transform="translate(180.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s5" transform="translate(220.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d0 s6" transform="translate(260.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s7" transform="translate(300.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d2 s0" transform="translate(340.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s1" transform="translate(380.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d4 s2" transform="translate(420.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s3" transform="translate(460.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d0 s4" transform="translate(500.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s5" transform="translate(540.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s6" transform="translate(580.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s7" transform="translate(620.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d4 s0" transform="translate(660.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s1" transform="translate(700.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d0 s2" transform="translate(740.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s3" transform="translate(780.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d2 s4" transform="translate(820.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s5" transform="translate(860.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d4 s6" transform="translate(900.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s7" transform="translate(940.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d0 s0" transform="translate(980.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s1" transform="translate(1020.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s2" transform="translate(1060.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s3" transform="translate(1100.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d4 s4" transform="translate(1140.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s5" transform="translate(1180.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d0 s6" transform="translate(1220.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s7" transform="translate(1260.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d2 s0" transform="translate(1300.0 18.8) rotate(16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s1" transform="translate(1340.0 36.0) rotate(11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d4 s2" transform="translate(1380.0 47.5) rotate(7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d5 s3" transform="translate(1420.0 53.3) rotate(2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-a d0 s4" transform="translate(1460.0 53.3) rotate(-2.5)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d1 s5" transform="translate(1500.0 47.5) rotate(-7.3)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-c d2 s6" transform="translate(1540.0 36.0) rotate(-11.9)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g><g class="bulb k-b d3 s7" transform="translate(1580.0 18.8) rotate(-16.0)"><circle class="halo" cx="0" cy="18" r="13"/><rect class="cap" x="-3.5" y="0" width="7" height="7" rx="1.5"/><path class="glass candle" d="M0,6 C6,6 7,15 6,21 C5,27 2,30 0,30 C-2,30 -5,27 -6,21 C-7,15 -6,6 0,6Z"/><circle class="glass globe" cx="0" cy="17" r="10"/></g>
-            </svg>
-            <h1>Sváteční světýlka pro obrazovku vašeho Macu.</h1>
-            <p class="lede">Mirabulb pověsí věrohodná vánoční světla na horní okraj obrazovky vašeho Macu: teple bílá, červenozelený Holly, Candy Cane, nebo zlatá a stříbrná na Nový rok.</p>
-            <p class="lede-note">Brzy v Mac App Storu.</p>
-            <section class="panel" aria-labelledby="panel-title">
-                <div class="row head">
-                    <h2 id="panel-title">Vyzkoušejte světla</h2>
-                    <label class="switch"><input type="checkbox" role="switch" name="on" checked><span class="track" aria-hidden="true"></span><span class="label">Světla</span></label>
+    <main id="main" class="home">
+        <section class="hero" data-lights="switch" aria-labelledby="hero-title">
+            <canvas class="hero-lights" data-lights-label role="img" aria-label="Řetěz teple bílých svíčkových žárovek" data-label-halloween="Řetěz oranžových dýňových žárovek" data-label-winter="Řetěz teple bílých svíčkových žárovek" data-label-newyear="Řetěz zlatých a stříbrných kulatých žárovek"></canvas>
+            <div class="hero-inner">
+                <h1 id="hero-title">Malý zázrak nahoře na vaší obrazovce.</h1>
+                <p class="sub">Mirabulb zavěsí realisticky vypadající sváteční světýlka na horní okraj každého displeje Macu, od říjnových dýní po Silvestra.</p>
+                <p class="soon">Brzy v Mac App Storu · <a href="/cs/updates/">Sledovat novinky</a></p>
+                <p class="fine">Pro macOS 15 Sequoia nebo novější</p>
+                <div class="controls" hidden>
+                    <fieldset class="seg">
+                        <legend>Období</legend>
+                        <label><input type="radio" name="season" value="halloween"><span>Halloween</span></label>
+                        <label><input type="radio" name="season" value="winter"><span>Zima</span></label>
+                        <label><input type="radio" name="season" value="newyear"><span>Nový rok</span></label>
+                    </fieldset>
+                    <div class="player"><div class="pattern-dots" role="group" aria-label="Vzory"></div></div>
                 </div>
-                <fieldset class="row seg theme">
-                    <legend>Motiv</legend>
-                    <div class="choices">
-                        <label class="theme-warm"><input type="radio" name="theme" value="warm"><span>Classic Warm</span></label>
-                        <label class="theme-holly"><input type="radio" name="theme" value="holly" checked><span>Holly</span></label>
-                        <label class="theme-candy"><input type="radio" name="theme" value="candy"><span>Candy Cane</span></label>
-                        <label class="theme-gold"><input type="radio" name="theme" value="gold"><span>Gold and Silver</span></label>
-                    </div>
-                </fieldset>
-                <fieldset class="row seg pattern">
-                    <legend>Vzor</legend>
-                    <div class="choices">
-                        <label class="pattern-steady"><input type="radio" name="pattern" value="steady"><span>Steady</span></label>
-                        <label class="pattern-twinkle"><input type="radio" name="pattern" value="twinkle" checked><span>Twinkle</span></label>
-                        <label class="pattern-chase"><input type="radio" name="pattern" value="chase"><span>Chase</span></label>
-                    </div>
-                </fieldset>
-                <fieldset class="row seg bright">
-                    <legend>Jas</legend>
-                    <div class="choices">
-                        <label class="bright-60"><input type="radio" name="bright" value="60"><span>60%</span></label>
-                        <label class="bright-80"><input type="radio" name="bright" value="80"><span>80%</span></label>
-                        <label class="bright-100"><input type="radio" name="bright" value="100" checked><span>100%</span></label>
-                    </div>
-                </fieldset>
-                <p class="note">Náčrt rychlého panelu aplikace. Funguje jen na této stránce a nic neukládá.</p>
-            </section>
-            <section class="on-a-mac" aria-labelledby="on-a-mac-title">
-                <h2 id="on-a-mac-title">Jak to vypadá na Macu</h2>
-                <figure class="media"><video controls muted loop playsinline preload="none" poster="/media/hero.jpg" width="960" height="540" aria-label="Video: teple bílá světla se třpytí těsně pod řádkem nabídek na ploše Macu"><source src="/media/hero.mp4" type="video/mp4"></video></figure>
-                <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/classic-warm-narrow.webp"><img src="/media/classic-warm.webp" alt="Classic Warm: teple bílé svíčkové žárovky na zelené šňůře" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
-                <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/candy-cane-narrow.webp"><img src="/media/candy-cane.webp" alt="Candy Cane: červené a bílé kulaté žárovky na bílé šňůře" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
-                <p class="note">Vykreslila sama aplikace, ne ručně kresleno.</p>
-            </section>
-            <section class="about" aria-labelledby="about-title">
-                <h2 id="about-title">Co Mirabulb umí</h2>
-                <p>Mirabulb je aplikace pro řádek nabídek macOS, která pověsí sváteční světýlka podél horního okraje obrazovky vašeho Macu, těsně pod řádek nabídek a mimo výřez kamery.</p>
-                <ul>
-                    <li>Skleněné žárovky, které září na volně prověšeném kabelu: 8 tvarů žárovek, 12 motivů a 11 vzorů.</li>
-                    <li>Sváteční motivy od Halloweenu po Nový rok: dýně, netopýři a duchové, vánoční klasika, zlatá a stříbrná.</li>
-                    <li>Pověste řetěz rovnoměrně, ručně nebo volně a vyberte, jak se žárovky naklánějí.</li>
-                    <li>Teplá až studená bílá, jedna barva nebo mnoho, v hustotě Subtle, Festive nebo Lavish.</li>
-                    <li>Nastavte velikost, rozestupy, oblouky, prověšení, barvu a tloušťku kabelu, jas, rychlost a průhlednost.</li>
-                    <li>Zobrazte světýlka před okny, nebo za nimi.</li>
+                <p class="hint">Na Macu přejeďte ukazatelem přes světýlka: žárovky v jeho blízkosti zprůhlední.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="december-title">
+            <div class="side"><p class="when">Prosinec</p><h2 id="december-title">Klasika</h2></div>
+            <div class="story">
+                <div class="looks-grid"><figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm: teple bílé svíčkové žárovky na zelené šňůře"></canvas><figcaption>Classic Warm</figcaption></figure><figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly: červené a zelené svíčkové žárovky na zelené šňůře"></canvas><figcaption>Holly</figcaption></figure><figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane: červené a bílé kulaté žárovky na bílé šňůře"></canvas><figcaption>Candy Cane</figcaption></figure><figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue: studeně bílé a modré svíčkové žárovky na bílé šňůře"></canvas><figcaption>Icy Blue</figcaption></figure></div>
+                <p>Teplá bílá, Holly v červené a zelené, Candy Cane a Icy Blue na skleněných žárovkách, které se naklánějí jako skutečné. <a class="nowrap" href="/christmas/">Vánoční světýlka</a></p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="new-year-title">
+            <div class="side"><p class="when">Silvestr</p><h2 id="new-year-title">Zlatá a stříbrná</h2></div>
+            <div class="story">
+                <canvas class="still wide" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver: zlaté a stříbrné kulaté žárovky na černém kabelu"></canvas>
+                <p>Rozlučte se s rokem zlatými a stříbrnými koulemi na černém kabelu.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="october-title">
+            <div class="side"><p class="when">Říjen</p><h2 id="october-title">Dýně, netopýři a duchové</h2></div>
+            <div class="story">
+                <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: oranžové dýňové žárovky na zelené šňůře"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: fialové a oranžové žárovky ve tvaru netopýrů na černé šňůře"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: šeříkové a limetkově zelené žárovky ve tvaru duchů na černé šňůře"></canvas><figcaption>Ghosts</figcaption></figure></div>
+                <p>Pumpkin Patch, Bats a Ghosts se vzorem Haunted, ve kterém pár žárovek bliká jako vadné.</p>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="calm-title">
+            <div class="side"><p class="when">Celou sezónu</p><h2 id="calm-title">Dost klidný na práci</h2></div>
+            <div class="story">
+                <img class="shot" src="/media/see-through.jpg" alt="Žárovky u ukazatele zprůhlední nad pracovním oknem" width="1920" height="1080" loading="lazy" decoding="async">
+                <ul class="calm">
+                    <li><strong>Propouští kliknutí</strong><span>Kliknutí jdou rovnou do okna pod nimi.</span></li>
+                    <li><strong>Nikdy nebere fokus</strong><span>Klávesnice zůstává v aplikaci, kterou právě používáte.</span></li>
+                    <li><strong>Průhledné</strong><span>Žárovky u ukazatele zeslábnou, takže panely nástrojů zůstanou na dosah.</span></li>
+                    <li><strong>Klidné, když chcete</strong><span>Při zapnutém Omezit pohyb stojí; nikdy víc než dvě bliknutí za sekundu.</span></li>
                 </ul>
-                <h2>Klid na pracovní obrazovce</h2>
-                <ul>
-                    <li>Světýlka propouštějí kliknutí: pracujete jako obvykle a nikdy nepřeberou fokus.</li>
-                    <li>Žárovky u ukazatele se stanou průhlednými.</li>
-                    <li>Když je zapnuté Omezit pohyb, světýlka svítí klidně.</li>
-                    <li>Žádná žárovka neblikne víc než dvakrát za sekundu.</li>
-                    <li>Světýlka se animují nejvýš 30 snímky za sekundu, u pomalých vzorů 15.</li>
-                </ul>
-                <h2>Soukromý od základu</h2>
-                <p>Žádný účet, žádné sledování a žádný přístup k síti. Tento web nenastavuje cookies a nenačítá nic z jiných webů. Přečtěte si <a href="/cs/privacy/">zásady ochrany soukromí</a>.</p>
-                <h2>Požadavky a cena</h2>
-                <ul>
-                    <li>Mac se systémem macOS 15 Sequoia nebo novějším.</li>
-                    <li>Brzy v Mac App Storu. Cena bude stanovena při spuštění.</li>
-                </ul>
-                <h2>Otázky</h2>
-                <h3>Jak dostanu vánoční světýlka na obrazovku Macu?</h3>
-                <p>Nainstalujte Mirabulb a otevřete ho. Světýlka visí podél horního okraje každého displeje, těsně pod řádkem nabídek. Kliknutím na žárovku v řádku nabídek vyberete motiv, kolik žárovek visí a jak blikají.</p>
-                <h3>Je to tapeta, nebo spořič obrazovky?</h3>
-                <p>Ani jedno. Světýlka visí nad okny u horního okraje obrazovky, zatímco pracujete, a kliknutí jimi projdou.</p>
-                <h3>Budou mi světýlka překážet?</h3>
-                <p>Ne. Nikdy nepřeberou fokus, žárovky u ukazatele se stanou průhlednými a můžete je zobrazit i za okny.</p>
-                <h3>Sbírá Mirabulb nějaká data?</h3>
-                <p>Ne. Nemá účet, žádné sledování ani přístup k síti.</p>
-                <p>Máte otázky ke zobrazení či skrytí světýlek, k více displejům nebo k tomu, jak je zastavit? Podívejte se na <a href="/cs/support/">Podporu</a>.</p>
-            </section>
-            <p><a href="/cs/support/">Podpora</a> · <a href="/cs/privacy/">Soukromí</a></p>
-        </div>
+                <p class="honest">Světýlka jsou vidět při sdílení obrazovky. Před hovorem je vypnete kliknutím na žárovku v řádku nabídek se stisknutou klávesou Option.</p>
+                <p class="private">Žádný účet. Žádné sledování. Ve výchozím nastavení nic neopustí váš Mac. <a href="/cs/privacy/">Zásady ochrany soukromí</a></p>
+            </div>
+        </section>
+        <section class="chapter faq" aria-labelledby="faq-title">
+            <div class="side"><h2 id="faq-title">Než je pověsíte</h2></div>
+            <div class="story">
+                <details><summary>Je to tapeta, nebo spořič obrazovky?</summary><p>Ani jedno. Světýlka visí nad okny u horního okraje obrazovky, zatímco pracujete, a kliknutí jimi projdou.</p></details>
+                <details><summary>Jsou světýlka vidět, když sdílím obrazovku?</summary><p>Ano. Světýlka jsou vidět při sdílení obrazovky i na nahrávkách. Před hovorem je vypnete kliknutím na žárovku v řádku nabídek se stisknutou klávesou Option a dalším kliknutím je vrátíte.</p></details>
+                <details><summary>Používám Omezit pohyb. Budou se světýlka hýbat?</summary><p>Ne. Se zapnutou volbou Omezit pohyb svítí světýlka klidně. A žádná žárovka nikdy nebliká víc než dvakrát za sekundu.</p></details>
+                <details><summary>Funguje s více displeji?</summary><p>Ano. Světýlka visí na každém displeji a v každém Space, těsně pod řádkem nabídek, a vy si vyberete, které displeje je dostanou.</p></details>
+                <details><summary>Sbírá Mirabulb nějaká data?</summary><p>Žádný účet a žádné sledování. Ve výchozím nastavení nic neopustí váš Mac; anonymní souhrn používání se odešle, jen pokud ho zapnete.</p></details>
+                <details><summary>Kdy ho můžu získat?</summary><p>Mirabulb brzy dorazí do Mac App Storu. Stránka <a href="/cs/updates/">Novinky</a> řekne kdy.</p></details>
+            </div>
+        </section>
+        <section class="closing" aria-labelledby="closing-title">
+            <h2 id="closing-title">Pověste je tuhle sezónu.</h2>
+            <p class="soon">Brzy v Mac App Storu · <a href="/cs/updates/">Sledovat novinky</a></p>
+        </section>
     </main>
     <footer class="site-footer">
         <p>Vánoční světýlka na horním okraji obrazovky vašeho Macu.</p>
