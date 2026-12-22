@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Macの画面上端にかかるホリデーライト">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -43,10 +43,11 @@
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "Why I made Mirabulb",
-        "description": "A string of holiday lights for the top of your Mac’s screen, calm enough to leave on while you work.",
+        "headline": "Mirabulbを作った理由",
+        "description": "Macの画面上端にかかるホリデーライト。仕事中もつけておけるほど穏やかです。",
+        "inLanguage": "ja",
         "datePublished": "2026-12-21",
-        "url": "https://mirabulb.app/blog/why-mirabulb/",
+        "url": "https://mirabulb.app/ja/blog/why-mirabulb/",
         "image": "https://mirabulb.app/media/share.png",
         "author": {
             "@type": "Organization",
@@ -60,6 +61,7 @@
         }
     }
     </script>
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">本文へスキップ</a>
@@ -90,6 +92,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">訪問を数えてもよいですか？</h2>
+                <p>同意すると、GoatCounterが、開いたページを国や画面の大きさなどの情報とともに数えます。Cookieも広告もありません。 <a href="/ja/privacy/#visits">集計の内容</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">同意する</button><button type="button" data-answer="no">拒否する</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">ありがとうございます。これから訪問を数えます。 <a href="/ja/privacy/#visits">変更する</a></p>
+        <p data-reply="no" tabindex="-1">わかりました。訪問は数えません。 <a href="/ja/privacy/#visits">変更する</a></p>
+    </section>
     <main id="main" class="page">
         <article class="post">
         <p class="kind">ストーリー</p>
@@ -101,7 +114,7 @@
         <h2>仕事の邪魔にならない</h2>
         <p>クリックはライトを通り抜けるので、いつも通り作業でき、MirabulbがAppのフォーカスを奪うこともありません。ポインタ近くの電球は透けます。フルスクリーンAppの上では、ライトは動かずに点灯するか、お好みで隠れます。「視差効果を減らす」でも止まります。どの電球も1秒に2回より多く点滅しません。</p>
         <h2>設計からプライベート</h2>
-        <p>Mirabulbにはアカウントもトラッキングもなく、初期設定ではMacの外に何も送りません。設定はMacの中にとどまります。このWebサイトもCookieを使わず、アクセス解析もしません。</p>
+        <p>Mirabulbにはアカウントもトラッキングもなく、初期設定ではMacの外に何も送りません。設定はMacの中にとどまります。このWebサイトはCookieを使わず、同意があるときだけ訪問数を数えます。</p>
         <h2>ハロウィンから新年まで</h2>
         <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/holly-narrow.webp"><img src="/media/holly.webp" alt="Holly：緑のコードに赤と緑のキャンドル電球" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
         <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/gold-and-silver-narrow.webp"><img src="/media/gold-and-silver.webp" alt="Gold and Silver：暗い色のコードに金と銀の丸い電球" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
@@ -112,7 +125,7 @@
     </main>
     <footer class="site-footer">
         <p>Macの画面上端にかかるホリデーライト。</p>
-        <p><a href="/ja/support/">サポート</a> · <a href="/ja/privacy/">プライバシー</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/ja/support/">サポート</a> · <a href="/ja/privacy/">プライバシー</a> · <a href="/ja/privacy/#visits">訪問数の集計</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

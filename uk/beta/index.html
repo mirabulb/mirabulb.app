@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Святкові вогники вгорі екрана Mac">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Перейти до вмісту</a>
@@ -67,6 +68,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">Чи можна порахувати ваше відвідування?</h2>
+                <p>Якщо ви погодитеся, GoatCounter рахуватиме сторінки, які ви відкриваєте, разом із такими даними, як країна та розмір екрана. Без cookie та реклами. <a href="/uk/privacy/#visits">Що рахується</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Погодитися</button><button type="button" data-answer="no">Відмовитися</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Дякуємо. Відтепер ваші відвідування рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
+        <p data-reply="no" tabindex="-1">Гаразд, ваші відвідування не рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
+    </section>
     <main id="main" class="page">
         <h1>Спробуйте Mirabulb до виходу</h1>
         <p class="lede">Бета безкоштовна й відкрита для всіх, хто має Mac із macOS 15 Sequoia або новішою. Її можна отримати через TestFlight, програму Apple для раннього тестування.</p>
@@ -100,7 +112,7 @@
     </main>
     <footer class="site-footer">
         <p>Святкові вогники вгорі екрана вашого Mac.</p>
-        <p><a href="/uk/support/">Підтримка</a> · <a href="/uk/privacy/">Приватність</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/uk/support/">Підтримка</a> · <a href="/uk/privacy/">Приватність</a> · <a href="/uk/privacy/#visits">Підрахунок відвідувань</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Luces festivas colgadas en la parte superior de la pantalla de un Mac">
     <meta property="og:locale" content="es_ES">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Ir al contenido</a>
@@ -67,6 +68,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">¿Podemos contar tu visita?</h2>
+                <p>Si aceptas, GoatCounter cuenta las páginas que abres, con datos como tu país y el tamaño de tu pantalla. Sin cookies ni anuncios. <a href="/es/privacy/#visits">Qué se cuenta</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Aceptar</button><button type="button" data-answer="no">Rechazar</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Gracias. Tus visitas se cuentan a partir de ahora. <a href="/es/privacy/#visits">Cambiar</a></p>
+        <p data-reply="no" tabindex="-1">De acuerdo, tus visitas no se cuentan. <a href="/es/privacy/#visits">Cambiar</a></p>
+    </section>
     <main id="main" class="page">
         <h1>Soporte</h1>
         <p class="lede">Preguntas, problemas o ideas: escríbenos, una persona lee cada mensaje.</p>
@@ -111,7 +123,7 @@
             </details>
             <details>
                 <summary>¿Taparán las luces mis menús, ventanas o la muesca de la cámara?</summary>
-                <p>Las luces cuelgan justo debajo de la barra de menús y lejos de la muesca. Los clics las atraviesan, así que sigues trabajando como siempre, y Mirabulb nunca le quita el foco a tu app. Las bombillas cercanas al puntero se vuelven transparentes (Settings ▸ Displays ▸ Near the pointer), y «Lights appear» puede ponerlas detrás de tus ventanas.</p>
+                <p>Las luces cuelgan justo debajo de la barra de menús y lejos de la muesca. Los clics las atraviesan, así que sigues trabajando como siempre, y Mirabulb nunca le quita el foco a tu app. Las bombillas cercanas al puntero se vuelven transparentes o, con el desbloqueo, se balancean o se deslizan para apartarse (Settings ▸ Displays ▸ Near the pointer), y «Lights appear» puede ponerlas detrás de tus ventanas.</p>
             </details>
             <details>
                 <summary>¿Respeta Mirabulb «Reducir movimiento»? ¿Parpadean las luces?</summary>
@@ -130,6 +142,23 @@
                 <p>Un Mac con macOS 15 o posterior. No necesita permisos especiales ni cuenta.</p>
             </details>
             <details>
+                <summary>¿Qué es gratis y qué añade el desbloqueo?</summary>
+                <p>Gratis: Classic Warm, Classic Multicolor y Classic Cool con bombillas de vela, los patrones Steady y Twinkle, y todos los ajustes de color, guirnalda y pantallas salvo Swing y Slide. El paquete de Halloween también es gratis todo octubre.</p>
+                <p>A partir de la versión 1.4, el desbloqueo añade todos los demás temas, formas de bombilla y patrones, Swing y Slide, cambiar el tema o el patrón desde Atajos, y el paquete de Halloween todo el año. Es una sola compra en <strong>Settings ▸ Mirabulb</strong>, sin suscripción. Para probar antes un estilo bloqueado, elígelo: se verá en tus luces durante un minuto.</p>
+            </details>
+            <details>
+                <summary>¿Cómo recupero el desbloqueo o lo uso en otro Mac?</summary>
+                <p>Inicia sesión en el App Store con la cuenta de Apple con la que lo compraste. Después abre Settings ▸ Mirabulb y elige <strong>Restore Purchases</strong>.</p>
+            </details>
+            <details>
+                <summary>¿Cómo canjeo un código?</summary>
+                <p>Abre Settings ▸ Mirabulb, elige <strong>Redeem Code…</strong> e introdúcelo. El botón desaparece cuando todo está desbloqueado.</p>
+            </details>
+            <details>
+                <summary>¿Funciona el desbloqueo con En familia?</summary>
+                <p>Sí. Una sola compra sirve para todo tu grupo de En familia, siempre que compartir compras esté activado. Si no aparece en el Mac de un familiar, elige allí <strong>Restore Purchases</strong>, en Settings ▸ Mirabulb.</p>
+            </details>
+            <details>
                 <summary>¿Cómo consigo un reembolso?</summary>
                 <p>Apple gestiona todas las compras y reembolsos. Solicítalo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
             </details>
@@ -140,7 +169,7 @@
         </div>
 
         <h2 id="your-data">Tus datos</h2>
-        <p>Mirabulb no recopila datos. La app no tiene cuenta ni seguimiento, y de forma predeterminada nada sale de tu Mac. Detalles: <a href="/es/privacy/">Privacidad</a>.</p>
+        <p>La app Mirabulb no recopila datos. No tiene cuenta ni seguimiento, y de forma predeterminada nada sale de tu Mac. Detalles: <a href="/es/privacy/">Privacidad</a>.</p>
 
         <h2 id="help-improve">Ayuda a mejorar Mirabulb</h2>
         <p>Si quieres, puedes enviarnos informes de fallos a través de macOS. Está desactivado hasta que lo actives: Ajustes del Sistema ▸ Privacidad y seguridad ▸ Análisis y mejoras ▸ <strong>Compartir con desarrolladores de apps</strong>. Apple envía los informes sin decir quién eres, y puedes desactivarlo cuando quieras.</p>
@@ -150,7 +179,7 @@
     </main>
     <footer class="site-footer">
         <p>Luces navideñas para la parte superior de la pantalla de tu Mac.</p>
-        <p><a href="/es/support/">Soporte</a> · <a href="/es/privacy/">Privacidad</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/es/support/">Soporte</a> · <a href="/es/privacy/">Privacidad</a> · <a href="/es/privacy/#visits">Recuento de visitas</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

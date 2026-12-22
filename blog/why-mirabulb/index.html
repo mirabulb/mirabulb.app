@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -45,6 +45,7 @@
         "@type": "BlogPosting",
         "headline": "Why I made Mirabulb",
         "description": "A string of holiday lights for the top of your Mac’s screen, calm enough to leave on while you work.",
+        "inLanguage": "en",
         "datePublished": "2026-12-21",
         "url": "https://mirabulb.app/blog/why-mirabulb/",
         "image": "https://mirabulb.app/media/share.png",
@@ -60,6 +61,7 @@
         }
     }
     </script>
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -90,6 +92,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">May we count your visit?</h2>
+                <p>If you accept, GoatCounter counts the pages you open, with details such as your country and screen size. No cookies, no ads. <a href="/privacy/#visits">What’s counted</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Accept</button><button type="button" data-answer="no">Decline</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Thank you. Your visits are counted from now on. <a href="/privacy/#visits">Change this</a></p>
+        <p data-reply="no" tabindex="-1">OK, your visits aren’t counted. <a href="/privacy/#visits">Change this</a></p>
+    </section>
     <main id="main" class="page">
         <article class="post">
         <p class="kind">Story</p>
@@ -101,7 +114,7 @@
         <h2>Calm enough for work</h2>
         <p>The lights are click-through, so you keep working as usual, and Mirabulb never takes focus from your app. Bulbs near the pointer turn see-through. Over a full-screen app the lights hold steady, or hide if you choose, and Reduce Motion keeps them still. No bulb flashes more than twice a second.</p>
         <h2>Private by design</h2>
-        <p>Mirabulb has no account and no tracking, and by default nothing leaves your Mac. Your settings stay on it. This website sets no cookies and runs no analytics either.</p>
+        <p>Mirabulb has no account and no tracking, and by default nothing leaves your Mac. Your settings stay on it. This website sets no cookies and counts visits only if you say yes.</p>
         <h2>From Halloween to New Year</h2>
         <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/holly-narrow.webp"><img src="/media/holly.webp" alt="Holly: red and green candle bulbs on a green string" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
         <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/gold-and-silver-narrow.webp"><img src="/media/gold-and-silver.webp" alt="Gold and Silver: gold and silver globe bulbs on a dark string" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
@@ -112,7 +125,7 @@
     </main>
     <footer class="site-footer">
         <p>Holiday lights for the top of your Mac’s screen.</p>
-        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/privacy/#visits">Visit counting</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
 </body>
 </html>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Luces festivas colgadas en la parte superior de la pantalla de un Mac">
     <meta property="og:locale" content="es_ES">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -41,6 +41,7 @@
     <script src="/js/patterns.js" defer></script>
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
+    <script src="/js/tour.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -49,12 +50,14 @@
             {
                 "@type": "SoftwareApplication",
                 "name": "Mirabulb",
-                "url": "https://mirabulb.app/",
-                "description": "Real-looking holiday lights that hang along the top of every Mac display. Click-through and private, with no permissions to grant.",
+                "url": "https://mirabulb.app/es/",
+                "description": "Luces festivas realistas en la parte superior de tu Mac. App de barra de menús que no bloquea tus clics. Muy pronto en el Mac App Store.",
                 "operatingSystem": "macOS 15 or later",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "image": "https://mirabulb.app/media/share.png",
-                "publisher": {"@id": "https://mirabulb.app/#organization"}
+                "publisher": {
+                    "@id": "https://mirabulb.app/#organization"
+                }
             },
             {
                 "@type": "Organization",
@@ -72,6 +75,7 @@
         ]
     }
     </script>
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Ir al contenido</a>
@@ -102,88 +106,133 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">¿Podemos contar tu visita?</h2>
+                <p>Si aceptas, GoatCounter cuenta las páginas que abres, con datos como tu país y el tamaño de tu pantalla. Sin cookies ni anuncios. <a href="/es/privacy/#visits">Qué se cuenta</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Aceptar</button><button type="button" data-answer="no">Rechazar</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Gracias. Tus visitas se cuentan a partir de ahora. <a href="/es/privacy/#visits">Cambiar</a></p>
+        <p data-reply="no" tabindex="-1">De acuerdo, tus visitas no se cuentan. <a href="/es/privacy/#visits">Cambiar</a></p>
+    </section>
     <main id="main" class="home">
         <section class="hero" data-lights="switch" aria-labelledby="hero-title">
-            <canvas class="hero-lights" data-lights-label role="img" aria-label="Una tira de bombillas de vela blanco cálido" data-label-halloween="Una tira de bombillas de calabaza naranjas" data-label-winter="Una tira de bombillas de vela blanco cálido" data-label-newyear="Una tira de bombillas de globo doradas y plateadas"></canvas>
+            <canvas class="hero-lights" data-lights-label role="img" aria-label="Una tira de bombillas de vela blanco cálido"></canvas>
             <div class="hero-inner">
                 <h1 id="hero-title">Un pequeño asombro en la parte superior de tu pantalla.</h1>
-                <p class="sub">Mirabulb cuelga luces navideñas realistas en la parte superior de cada pantalla del Mac, desde las calabazas de octubre hasta Nochevieja.</p>
-                <div class="cta"><a class="button" href="/es/beta/">Probar la beta</a><a class="more" href="#film">Así se ve en un Mac</a></div>
-                <p class="fine"><span>Muy pronto en el Mac App Store</span> <span>macOS 15 Sequoia o posterior</span></p>
-                <div class="controls" hidden>
-                    <fieldset class="seg">
-                        <legend>Temporada</legend>
-                        <label><input type="radio" name="season" value="halloween"><span>Halloween</span></label>
-                        <label><input type="radio" name="season" value="winter"><span>Invierno</span></label>
-                        <label><input type="radio" name="season" value="newyear"><span>Año Nuevo</span></label>
-                    </fieldset>
-                    <fieldset class="patterns" data-label-steady="Fijo"><legend>Patrón</legend></fieldset>
+                <p class="sub">Mirabulb es una app de barra de menús para macOS que cuelga luces navideñas realistas en la parte superior de cada pantalla del Mac.</p>
+                <div class="cta"><a class="button" href="/es/beta/">Probar la beta gratis</a><a class="more" href="#film">Así se ve en un Mac</a></div>
+                <p class="fine"><span>Con TestFlight de Apple</span> <span>macOS 15 Sequoia o posterior</span></p>
+                <div class="controls" data-label-pause="Pausa" data-label-play="Activar" data-label-steady="Fijo" hidden>
+                    <div class="choices">
+                        <button type="button" class="pause">Pausa</button>
+                        <button type="button" class="shuffle">Aleatorio</button>
+                        <fieldset class="picks"><legend>Elige un estilo</legend></fieldset>
+                    </div>
+                    <p class="now"></p>
+                    <span class="visually-hidden" role="status"></span>
                 </div>
-                <p class="hint">En un Mac, pasa el puntero sobre las luces: las bombillas cercanas se vuelven transparentes.</p>
             </div>
         </section>
         <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20 segundos</p><h2 id="film-title">Así se ve en un Mac</h2></div>
             <div class="story">
-                <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Un recorrido de 20 segundos por Mirabulb en un Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
+                <div class="tour-frame">
+                    <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Un recorrido de 20 segundos por Mirabulb en un Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
+                    <button type="button" class="play" hidden>Ver el recorrido</button>
+                </div>
                 <p class="fine">Con música y una voz de IA en inglés; los subtítulos están en el reproductor.</p>
             </div>
         </section>
         <section class="chapter" aria-labelledby="calm-title">
             <div class="side"><p class="when">Toda la temporada</p><h2 id="calm-title">Lo bastante tranquilo para trabajar</h2></div>
             <div class="story">
-                <img class="shot" src="/media/see-through.jpg" alt="Las bombillas cerca del puntero se vuelven transparentes sobre una ventana de trabajo" width="1920" height="1080" loading="lazy" decoding="async">
+                <img class="shot" src="/media/see-through-near.jpg" alt="Las bombillas cerca del puntero se vuelven transparentes sobre una ventana de trabajo" width="1920" height="1080" loading="lazy" decoding="async">
                 <ul class="calm">
                     <li><strong>Los clics las atraviesan</strong><span>Los clics van directos a la ventana de debajo.</span></li>
                     <li><strong>Nunca toma el foco</strong><span>Tu teclado se queda en la app que estás usando.</span></li>
                     <li><strong>Transparentes</strong><span>Las bombillas cerca del puntero se atenúan para que las barras de herramientas sigan a mano.</span></li>
-                    <li><strong>Fijas cuando quieras</strong><span>Quietas con Reducir movimiento; nunca más de dos destellos por segundo.</span></li>
+                    <li><strong>Quietas cuando quieras</strong><span>Steady detiene el titileo. Con Reducir movimiento, nada se mueve.</span></li>
                 </ul>
                 <p class="honest">Las luces se ven al compartir pantalla. Haz clic con Opción en la bombilla de la barra de menús para apagarlas antes de una llamada.</p>
-                <p class="private">Sin cuenta. Sin rastreo. Por omisión, nada sale de tu Mac. <a href="/es/privacy/">Política de privacidad</a></p>
+                <p class="private">Sin cuenta. Sin rastreo. Sin permisos especiales. Por omisión, nada sale de tu Mac. <a href="/es/privacy/">Política de privacidad</a></p>
             </div>
         </section>
-        <section class="chapter" aria-labelledby="december-title">
-            <div class="side"><p class="when">Diciembre</p><h2 id="december-title">Los clásicos</h2></div>
+        <section class="chapter" aria-labelledby="way-title">
+            <div class="side"><p class="when">Cerca del puntero</p><h2 id="way-title">O se apartan</h2></div>
             <div class="story">
-                <div class="looks-grid"><figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm: bombillas de vela en blanco cálido en un cable verde"></canvas><figcaption>Classic Warm</figcaption></figure><figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly: bombillas de vela rojas y verdes en un cable verde"></canvas><figcaption>Holly</figcaption></figure><figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane: bombillas globo rojas y blancas en un cable blanco"></canvas><figcaption>Candy Cane</figcaption></figure><figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue: bombillas de vela blanco frío y azules en un cable blanco"></canvas><figcaption>Icy Blue</figcaption></figure></div>
-                <p>Blanco cálido, Holly en rojo y verde, Candy Cane e Icy Blue, en bombillas de cristal que se inclinan como las de verdad. <a class="nowrap" href="/christmas/">Luces de Navidad</a></p>
+                <div class="pair">
+                    <figure><div class="tour-frame">
+                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Un clip sin sonido: las bombillas se separan a lo largo del cable cuando pasa el puntero"></video>
+                        <button type="button" class="play" hidden>Ver Slide</button>
+                    </div><figcaption>Slide: las bombillas se separan a lo largo del cable.</figcaption></figure>
+                    <figure><div class="tour-frame">
+                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Un clip sin sonido: las bombillas se balancean y se deslizan para dejar paso al puntero"></video>
+                        <button type="button" class="play" hidden>Ver Swing y Slide</button>
+                    </div><figcaption>Swing: las bombillas se inclinan y luego se asientan.</figcaption></figure>
+                </div>
+                <p class="fine">Desde la versión 1.4, Swing y Slide vienen con el desbloqueo de pago único. See Through es gratis.</p>
             </div>
         </section>
-        <section class="chapter" aria-labelledby="new-year-title">
-            <div class="side"><p class="when">Nochevieja</p><h2 id="new-year-title">Oro y plata</h2></div>
+        <section class="chapter" aria-labelledby="looks-title">
+            <div class="side"><p class="when">Ocho estilos</p><h2 id="looks-title">Estilos de Halloween a Año Nuevo</h2></div>
             <div class="story">
-                <canvas class="still wide" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver: bombillas de globo doradas y plateadas en un cable negro"></canvas>
-                <p>Despide el año con globos dorados y plateados en un cable negro.</p>
+                <div class="looks-grid seasons">
+                    <figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm: bombillas de vela en blanco cálido en un cable verde"></canvas><figcaption>Classic Warm</figcaption></figure>
+                    <figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly: bombillas de vela rojas y verdes en un cable verde"></canvas><figcaption>Holly</figcaption></figure>
+                    <figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane: bombillas globo rojas y blancas en un cable blanco"></canvas><figcaption>Candy Cane</figcaption></figure>
+                    <figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue: bombillas de vela blanco frío y azules en un cable blanco"></canvas><figcaption>Icy Blue</figcaption></figure>
+                    <figure><canvas class="still" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver: bombillas de globo doradas y plateadas en un cable negro"></canvas><figcaption>Gold and Silver</figcaption></figure>
+                    <figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: bombillas naranjas de calabaza en un cable verde"></canvas><figcaption>Pumpkin Patch</figcaption></figure>
+                    <figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: bombillas de murciélago moradas y naranjas en un cable negro"></canvas><figcaption>Bats</figcaption></figure>
+                    <figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: bombillas de fantasma lila y verde lima en un cable negro"></canvas><figcaption>Ghosts</figcaption></figure>
+                </div>
+                <p>Holly y Candy Cane para diciembre, oro y plata para Nochevieja, y calabazas, murciélagos y fantasmas para octubre. <a href="/christmas/">Luces de Navidad para tu Mac</a></p>
+                <p class="fine">En el Mac App Store, Classic Warm será gratis y los demás estilos vendrán con el desbloqueo de pago único. Los de Halloween son gratis todo octubre.</p>
             </div>
         </section>
-        <section class="chapter" aria-labelledby="october-title">
-            <div class="side"><p class="when">Octubre</p><h2 id="october-title">Calabazas, murciélagos y fantasmas</h2></div>
+        <section class="chapter" aria-labelledby="panel-title">
+            <div class="side"><p class="when">En tu barra de menús</p><h2 id="panel-title">Cámbialas con un clic</h2></div>
+            <div class="story quick">
+                <div class="panel-shot"><span class="for-light"><img src="/media/quick-panel-light.webp" alt="El panel de Mirabulb bajo la barra de menús: el interruptor de las luces, el brillo, seis temas, tres densidades y el patrón" width="340" height="544" loading="lazy" decoding="async"></span><span class="for-dark"><img src="/media/quick-panel-dark.webp" alt="El panel de Mirabulb bajo la barra de menús: el interruptor de las luces, el brillo, seis temas, tres densidades y el patrón" width="340" height="544" loading="lazy" decoding="async"></span></div>
+                <ul class="calm">
+                    <li><strong>Haz clic en la bombilla</strong><span>Elige un tema, cuántas bombillas cuelgan y cómo titilan.</span></li>
+                    <li><strong>Haz Opción-clic</strong><span>Las luces se apagan al instante, y con otro vuelven.</span></li>
+                    <li><strong>Abre los ajustes</strong><span>Da forma a la guirnalda, elige las pantallas y atenúa las noches.</span></li>
+                </ul>
+            </div>
+        </section>
+        <section class="chapter" aria-labelledby="yours-title">
+            <div class="side"><p class="when">En los ajustes</p><h2 id="yours-title">Cuélgalas a tu manera</h2></div>
             <div class="story">
-                <div class="looks-grid three"><figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: bombillas naranjas de calabaza en un cable verde"></canvas><figcaption>Pumpkin Patch</figcaption></figure><figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: bombillas de murciélago moradas y naranjas en un cable negro"></canvas><figcaption>Bats</figcaption></figure><figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: bombillas de fantasma lila y verde lima en un cable negro"></canvas><figcaption>Ghosts</figcaption></figure></div>
-                <p>Pumpkin Patch, Bats y Ghosts, con un patrón Haunted en el que algunas bombillas parpadean como si fallaran.</p>
+                <div class="pair">
+                    <figure><img class="shot" src="/media/colors.webp" alt="Tres guirnaldas de bombillas de vela: blanco cálido, azul y multicolor" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Un color, muchos o blanco cálido</figcaption></figure>
+                    <figure><img class="shot" src="/media/shapes.webp" alt="Cinco guirnaldas de bombillas distintas, entre ellas globos, velas y estrellas" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Globos, velas, estrellas y más, con el desbloqueo</figcaption></figure>
+                    <figure><img class="shot" src="/media/displays.webp" alt="Dos pantallas, una junto a otra, cada una con su guirnalda de luces blanco cálido" width="1280" height="640" loading="lazy" decoding="async"><figcaption>En cada pantalla que uses</figcaption></figure>
+                </div>
             </div>
         </section>
         <section class="chapter faq" aria-labelledby="faq-title">
             <div class="side"><h2 id="faq-title">Antes de colgarlas</h2></div>
             <div class="story">
+                <details open><summary>¿Cuánto cuesta?</summary><p>La beta es gratis. En el Mac App Store podrás probar Mirabulb gratis, y una sola compra desbloquea todos los estilos. Sin suscripción.</p></details>
                 <details><summary>¿Es un fondo de pantalla o un salvapantallas?</summary><p>Ninguno de los dos. Las luces cuelgan sobre tus ventanas en la parte superior de la pantalla mientras trabajas, y los clics las atraviesan.</p></details>
-                <details><summary>¿Se ven las luces cuando comparto pantalla?</summary><p>Sí. Las luces se ven al compartir pantalla y en las grabaciones. Haz clic con Opción en la bombilla de la barra de menús para apagarlas antes de una llamada, y otra vez para volver a encenderlas.</p></details>
                 <details><summary>Uso Reducir movimiento. ¿Se moverán las luces?</summary><p>No. Con Reducir movimiento activado, las luces se quedan fijas. Y ninguna bombilla destella nunca más de dos veces por segundo.</p></details>
                 <details><summary>¿Funciona con más de una pantalla?</summary><p>Sí. Las luces cuelgan en cada pantalla y en cada Space, justo debajo de la barra de menús, y tú eliges qué pantallas las tienen.</p></details>
-                <details><summary>¿Mirabulb recopila datos?</summary><p>Sin cuenta y sin rastreo. Por omisión nada sale de tu Mac; solo se envía un resumen de uso anónimo si lo activas.</p></details>
                 <details><summary>¿Cuándo podré tenerlo?</summary><p>Ya puedes <a href="/es/beta/">probar la beta</a> en tu Mac. Mirabulb llegará muy pronto al Mac App Store y la página de <a href="/es/updates/">novedades</a> dirá cuándo.</p></details>
             </div>
         </section>
         <section class="closing" aria-labelledby="closing-title">
             <h2 id="closing-title">Cuélgalas esta temporada.</h2>
-            <div class="cta"><a class="button" href="/es/beta/">Probar la beta</a></div>
+            <div class="cta"><a class="button" href="/es/beta/">Probar la beta gratis</a></div>
             <p class="soon">Muy pronto en el Mac App Store · <a href="/es/updates/">Sigue las novedades</a></p>
         </section>
     </main>
     <footer class="site-footer">
         <p>Luces navideñas para la parte superior de la pantalla de tu Mac.</p>
-        <p><a href="/es/support/">Soporte</a> · <a href="/es/privacy/">Privacidad</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/es/support/">Soporte</a> · <a href="/es/privacy/">Privacidad</a> · <a href="/es/privacy/#visits">Recuento de visitas</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

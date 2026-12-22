@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Luces festivas colgadas en la parte superior de la pantalla de un Mac">
     <meta property="og:locale" content="es_ES">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -38,6 +38,7 @@
     <link rel="alternate" type="application/rss+xml" title="Blog de Mirabulb" href="/blog/feed.xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Ir al contenido</a>
@@ -68,6 +69,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">¿Podemos contar tu visita?</h2>
+                <p>Si aceptas, GoatCounter cuenta las páginas que abres, con datos como tu país y el tamaño de tu pantalla. Sin cookies ni anuncios. <a href="/es/privacy/#visits">Qué se cuenta</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Aceptar</button><button type="button" data-answer="no">Rechazar</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Gracias. Tus visitas se cuentan a partir de ahora. <a href="/es/privacy/#visits">Cambiar</a></p>
+        <p data-reply="no" tabindex="-1">De acuerdo, tus visitas no se cuentan. <a href="/es/privacy/#visits">Cambiar</a></p>
+    </section>
     <main id="main" class="page">
         <h1>Sugerencias de funciones</h1>
         <p class="lede">Cuéntanos qué te gustaría que hiciera Mirabulb y vota por las ideas que más quieras.</p>
@@ -82,7 +94,7 @@
     </main>
     <footer class="site-footer">
         <p>Luces navideñas para la parte superior de la pantalla de tu Mac.</p>
-        <p><a href="/es/support/">Soporte</a> · <a href="/es/privacy/">Privacidad</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/es/support/">Soporte</a> · <a href="/es/privacy/">Privacidad</a> · <a href="/es/privacy/#visits">Recuento de visitas</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

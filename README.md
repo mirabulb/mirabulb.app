@@ -9,7 +9,7 @@ The website of **Mirabulb**, holiday lights for the top of your Mac's screen: [m
 | Pages | [Home](https://mirabulb.app/), [Blog](https://mirabulb.app/blog/), [Updates](https://mirabulb.app/updates/), [Ideas](https://mirabulb.app/ideas/), [Support](https://mirabulb.app/support/), [Privacy](https://mirabulb.app/privacy/) |
 | Languages | English, Čeština (`/cs/`), Deutsch (`/de/`), Español (`/es/`), Français (`/fr/`), 日本語 (`/ja/`), Українська (`/uk/`) |
 | Hosting | GitHub Pages, custom domain `mirabulb.app`; `mirabulb.com` redirects here |
-| Privacy | No cookies, no analytics, no trackers, no third-party requests. A strict Content Security Policy on every page |
+| Privacy | No cookies, nothing loaded from other sites. Visits are counted with [GoatCounter](https://www.goatcounter.com/) only after a visitor accepts, and that answer is the one thing stored in the browser. A strict Content Security Policy on every page |
 
 ## How it's built
 

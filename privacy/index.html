@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>Privacy: Mirabulb collects no data</title>
-    <meta name="description" content="Mirabulb collects no data. The app has no account and no tracking, and this site sets no cookies and runs no analytics.">
+    <title>Privacy: the Mirabulb app collects no data</title>
+    <meta name="description" content="The Mirabulb app collects no data and has no account and no tracking. This site sets no cookies and counts visits only if you say yes.">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/privacy/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/privacy/">
     <link rel="alternate" hreflang="de" href="https://mirabulb.app/de/privacy/">
@@ -18,8 +18,8 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/privacy/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="Privacy: Mirabulb collects no data">
-    <meta property="og:description" content="Mirabulb collects no data. The app has no account and no tracking, and this site sets no cookies and runs no analytics.">
+    <meta property="og:title" content="Privacy: the Mirabulb app collects no data">
+    <meta property="og:description" content="The Mirabulb app collects no data and has no account and no tracking. This site sets no cookies and counts visits only if you say yes.">
     <meta property="og:url" content="https://mirabulb.app/privacy/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -70,7 +71,7 @@
     <main id="main" class="page">
         <h1>Privacy</h1>
         <p class="updated">Last updated 22 December 2026</p>
-        <p class="lede"><strong>Mirabulb collects no data. This website sets no cookies, stores nothing in your browser, runs no analytics and loads nothing from other sites.</strong></p>
+        <p class="lede"><strong>The Mirabulb app collects no data. This website sets no cookies, loads nothing from other sites and counts your visits only if you say yes. It stores nothing in your browser but that answer.</strong></p>
 
         <h2>The app</h2>
         <p>Mirabulb has no account and no tracking. By default it never connects to the internet.</p>
@@ -80,11 +81,14 @@
             <li>Which Settings page you used last, and whether you have seen the welcome.</li>
             <li>Diagnostic messages in your Mac’s system log, which never leave it and hide their details.</li>
         </ul>
-        <p>For See through, Mirabulb reads where the pointer is, on your Mac, while the lights are on. It never stores the position or sends it anywhere.</p>
+        <p>For See Through, Swing and Slide, Mirabulb reads where the pointer is, on your Mac, while the lights are on. It never stores the position or sends it anywhere.</p>
         <p>To remove everything, quit Mirabulb, delete the app and delete its container folder in your Library.</p>
 
         <h2>Links in the app</h2>
         <p>About links to this site, to Mirabulb’s page on the App Store and to a mail message for feedback. A link opens in your browser, the App Store or your mail app. What they do is covered by their own policies. Send Feedback fills in Mirabulb’s version, your macOS version and your Mac’s model, and you see the message before you send it.</p>
+
+        <h2>Purchases</h2>
+        <p>Apple sells and delivers the unlock and handles payment and refunds, under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. We receive sales totals, never who bought.</p>
 
         <h2>Reports from Apple</h2>
         <p>If you choose to share analytics with app developers in your Mac’s settings, Apple gives us crash reports and statistics that don’t identify you.</p>
@@ -93,11 +97,27 @@
         <p>If you test Mirabulb through Apple’s TestFlight, Apple gives us crash reports and shows us when you installed it, which version you have and how often you open it. If you joined through the link on this site, we don’t see your name or email address, unless you send feedback with it. We use this only to fix and improve Mirabulb. <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple’s TestFlight privacy page</a> explains its part.</p>
 
         <h2>Writing to us</h2>
-        <p>If you write to <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, we get your email address and your message. We use them only to reply, and we delete them a year after our last reply. Your mail is handled by Apple’s iCloud Mail.</p>
+        <p>If you write to <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, we get your email address and your message. We use them to reply and to fix and improve Mirabulb, and we delete them a year after our last reply. Your mail is handled by Apple’s iCloud Mail.</p>
+        <p>We use Claude, an AI assistant from Anthropic, to help sort support mail and draft replies. A person reads and sends every reply. Bugs and ideas you report become notes in our private issue tracker on GitHub, with your name, address and other personal details removed.</p>
 
         <h2>This website</h2>
-        <p>No cookies, no local storage, no analytics, and no fonts, scripts or images from other sites.</p>
+        <p>No cookies, and no fonts, scripts or images from other sites. The one thing this site stores in your browser is your answer about counting visits, with its date. After a year it asks again.</p>
         <p>The site is hosted on GitHub Pages by GitHub, Inc. When you visit, GitHub logs your IP address and stores it for security purposes. We don’t receive these logs. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a> explains what GitHub does with them.</p>
+
+        <h3 id="visits">Counting your visits</h3>
+        <p>We count your visits only if you accept. Until then, and if you decline, your browser sends nothing for the count and the site works the same.</p>
+        <div class="visit-choice" role="group" aria-labelledby="visits">
+            <div role="status">
+                <p data-state="ask">You haven’t answered yet, so your visits aren’t counted.</p>
+                <p data-state="yes">You accepted, so your visits are counted.</p>
+                <p data-state="no">You declined, so your visits aren’t counted.</p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Accept</button><button type="button" data-answer="no">Decline</button></div>
+        </div>
+        <p>If you accept, we count visits with GoatCounter, a service run from Ireland that keeps its data in Germany and Finland. When you open a page, your browser sends it the page’s address, the name of the site you came from and whether your screen is the size of a phone, a tablet, a computer or a large display. When you follow a link to the App Store or TestFlight, it sends that, and which page the link was on. From the request, GoatCounter works out your country, your browser and your system.</p>
+        <p>GoatCounter also counts the language your browser asks for first.</p>
+        <p>To count unique visitors rather than every page load, GoatCounter holds your IP address and browser details for up to eight hours after your last page, tied to a random number, and then deletes them.</p>
+        <p>We use the counts only to improve this website and delete them after two years. The legal basis is your consent, which you can withdraw above at any time: nothing more is counted from then on. What was counted before is only totals that we can’t link to you, so we can’t take your visits out of them. <a href="https://www.goatcounter.com/help/privacy">GoatCounter’s privacy policy</a> explains its part.</p>
 
         <h2>Search data</h2>
         <p>Google Search Console and Bing Webmaster Tools give us totals on how the site shows up in search. Nothing runs in your browser for this.</p>
@@ -106,20 +126,20 @@
         <p>A link to the App Store takes you to Apple. Apple tells us how many downloads came from each link or site, never who you are.</p>
 
         <h2>Children</h2>
-        <p>Mirabulb collects no data from anyone, so it collects none from children.</p>
+        <p>The app collects no data from anyone. The visit count on this website doesn’t ask or learn anyone’s name or age.</p>
 
         <h2>Your rights</h2>
         <p>We hold no data about you from the app, apart from what Apple’s TestFlight shows us if you test the beta. If you have written to us or sent feedback on the beta, you can ask what we keep, ask us to correct or delete it, or complain to your data protection authority. Write to <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>.</p>
 
         <h2>Who is responsible</h2>
-        <p>Mirabulb’s developer, reachable at <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, is the controller for the mail you send us. The host keeps its visitor logs because keeping the site secure is a legitimate interest.</p>
+        <p>Mirabulb’s developer, reachable at <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, is the controller for the mail you send us and for the visit counts on this website. Apple and Anthropic process that mail for us. The host keeps its visitor logs because keeping the site secure is a legitimate interest.</p>
 
         <h2>Changes</h2>
         <p>If this ever changes, we update this page, and the App Store privacy label, before the new version ships.</p>
     </main>
     <footer class="site-footer">
         <p>Holiday lights for the top of your Mac’s screen.</p>
-        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/privacy/#visits">Visit counting</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
 </body>
 </html>

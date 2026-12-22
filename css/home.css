@@ -45,8 +45,6 @@
 /* Fraunces has no Greek, Cyrillic, Thai or CJK letters: those fall through to a serif that has them. */
 :lang(ja) .home { --display: "Hiragino Mincho ProN", "Yu Mincho", serif; }
 :lang(uk) .home { --display: Georgia, "Times New Roman", serif; }
-/* Japanese has no italic; a slanted face would be a synthetic oblique. */
-:lang(ja) .hero .sub { font-style: normal; }
 
 .home h1, .home h2 {
     font-family: var(--display);
@@ -66,15 +64,16 @@
 .hero-lights { position: absolute; left: 0; top: 0; width: 100%; height: 10rem; display: block; }
 .hero-inner { position: relative; max-width: 70rem; margin: 0 auto; padding: 10.25rem 1.25rem 2.5rem; display: grid; gap: 1rem; justify-items: center; text-align: center; }
 .hero h1 { font-size: clamp(2.4rem, 6.4vw, 5rem); max-width: 18ch; }
-.hero .sub { font-family: var(--display); font-style: italic; font-size: clamp(1.125rem, 2vw, 1.375rem); color: var(--on-stage-muted); max-width: 46ch; margin: 0; text-wrap: balance; }
+.hero .sub { font-family: var(--display); font-size: clamp(1.1875rem, 2vw, 1.5rem); line-height: 1.4; color: var(--on-stage); max-width: 44ch; margin: 0; text-wrap: balance; }
 .soon { font-weight: 600; margin: 0.5rem 0 0; }
 .hero .soon a, .closing .soon a { color: var(--candlelight); white-space: nowrap; }
+@media (max-width: 240px) { .hero .soon a, .closing .soon a { white-space: normal; } }
 /* The stage is Night in both appearances, so its button keeps the Night roles. */
 .cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem 1.25rem; margin-top: 0.75rem; }
 .home .cta .more { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--on-stage); font-weight: 600; text-underline-offset: 0.25em; }
 .home .cta .button { background: var(--candlelight); color: var(--stage); }
 .hero .fine { font-size: 0.875rem; color: var(--on-stage-muted); margin: 0; text-wrap: balance; }
-.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem 1.125rem; margin-top: 1.25rem; }
+.controls { display: grid; justify-items: center; gap: 0.875rem; margin-top: 1.25rem; }
 .hero .fine span { display: inline-block; }
 .hero .fine span + span::before { content: "· "; }
 @media (max-width: 600px) { .hero .fine span { display: block; } .hero .fine span + span::before { content: none; } }
@@ -85,22 +84,37 @@
 .seg input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
 .seg span { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1rem; border-radius: 999px; font: 600 0.875rem/1 system-ui, -apple-system, sans-serif; color: var(--on-stage); }
 .seg input:checked + span { background: var(--on-stage); color: var(--stage); }
-.seg input:focus-visible + span, .patterns input:focus-visible + span { outline: 3px solid var(--candlelight); outline-offset: 2px; }
-/* The patterns, as quiet words under the switcher: no player, no icons. Steady, the app's own pattern, is what holds the
-   lights still (WCAG 2.2.2). While the loop runs, the playing name's underline fills over its time; a pick stays. */
-.patterns { display: flex; flex-wrap: wrap; justify-content: center; margin: 0; padding: 0; border: 0; min-width: 0; }
-.patterns legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.patterns label { position: relative; }
-.patterns input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
-.patterns span { position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.75rem; font: 500 0.875rem/1 system-ui, -apple-system, sans-serif; color: var(--on-stage-muted); }
-.patterns label:hover span, .patterns input:checked + span { color: var(--on-stage); }
-.patterns input:checked + span::before, .patterns input:checked + span::after { content: ""; position: absolute; left: 0.75rem; right: 0.75rem; bottom: 0.5rem; height: 2px; border-radius: 2px; background: var(--on-stage); }
-.patterns input:checked + span::before { opacity: 0.3; }
-.patterns.looping input:checked + span::after { transform-origin: left; animation: pattern-time var(--seconds, 12s) linear both; }
-@keyframes pattern-time { from { transform: scaleX(0); } }
+.seg input:focus-visible + span { outline: 3px solid var(--candlelight); outline-offset: 2px; }
+/* Pause, shuffle and one bulb per look: the same round button for all, with a hairline between the actions and the looks. */
+.choices { --round: 3rem; --space: 0.625rem; display: grid; grid-template-columns: var(--round) var(--round) auto; gap: var(--space); }
+.picks { display: grid; grid-template-columns: repeat(8, var(--round)); gap: var(--space); margin: 0; padding: 0 0 0 var(--space); border: 0; border-left: 1px solid var(--stage-frost-hover); min-width: 0; }
+.few .picks { grid-template-columns: repeat(4, var(--round)); }
+.picks legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.picks label { position: relative; }
+.picks input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.choices button, .picks canvas { display: flex; align-items: center; justify-content: center; width: var(--round); height: var(--round); margin: 0; padding: 0; border: 0; border-radius: 50%; background: var(--stage-frost); color: var(--on-stage); }
+/* The word stays for screen readers and the tooltip; only the icon shows. */
+.choices button { font-size: 0; cursor: pointer; }
+.choices button:hover, .picks label:hover canvas { background: var(--stage-frost-hover); }
+.picks input:checked + canvas { box-shadow: 0 0 0 2px var(--on-stage); }
+.choices button:focus-visible, .picks input:focus-visible + canvas { outline: 3px solid var(--candlelight); outline-offset: 4px; }
+.shuffle::before { content: ""; width: calc(var(--round) * 0.42); height: calc(var(--round) * 0.42); background: currentColor; mask: url("/media/shuffle.svg") center / contain no-repeat; }
+.pause::before { content: ""; width: calc(var(--round) * 0.29); height: calc(var(--round) * 0.33); background: currentColor; clip-path: polygon(0 0, 34% 0, 34% 100%, 0 100%, 0 0, 66% 0, 100% 0, 100% 100%, 66% 100%, 66% 0); }
+.pause.paused::before { translate: 0.0625rem 0; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.now { margin: 0; font-size: 0.875rem; font-weight: 500; }
 .hint { font-size: 0.8125rem; color: var(--on-stage-muted); margin: 0; }
 @media (hover: none) { .hint { display: none; } }
-@media (prefers-contrast: more) { .hero .sub, .hero .fine, .hint { color: var(--on-stage); } .seg { border-color: var(--on-stage); } .patterns span { color: var(--on-stage); } }
+@media (prefers-contrast: more) { .hero .sub, .hero .fine, .hint { color: var(--on-stage); } .seg { border-color: var(--on-stage); } }
+/* Narrow: the actions stack at the left, level with the two rows of looks. */
+@media (max-width: 640px) {
+    .choices:not(.few) { grid-template-columns: var(--round) auto; }
+    .choices:not(.few) .pause { grid-area: 1 / 1; }
+    .choices:not(.few) .shuffle { grid-area: 2 / 1; }
+    .choices:not(.few) .picks { grid-area: 1 / 2 / span 2; grid-template-columns: repeat(4, var(--round)); }
+    .few { --round: 2.75rem; --space: 0.375rem; }
+}
+@media (max-width: 340px) { .choices { --round: 2.5rem; --space: 0.375rem; } }
+@media (max-width: 240px) { .choices { --round: 1.875rem; --space: 0.25rem; } .few { --round: 1.5rem; --space: 0.125rem; } }
 @media (max-width: 600px) { .hero-inner { padding-top: 7rem; padding-bottom: 2.5rem; } }
 
 /* Chapters: the date and title beside the story on wide screens, above it on narrow ones. */
@@ -154,13 +168,28 @@
     .seg span { white-space: nowrap; }
 }
 /* The looks, drawn by bulbs.js with the app's own shapes and shading on the Night of its renders. */
-.looks-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+.looks-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+@media (min-width: 700px) { .looks-grid.seasons { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 1rem; } }
+/* The app's own panel beside what it does. */
+.quick { grid-template-columns: 18rem minmax(0, 1fr); gap: 2rem; align-items: center; }
+.quick .calm { grid-template-columns: minmax(0, 1fr); }
+.panel-shot img { display: block; width: 100%; height: auto; border-radius: 0.875rem; }
+.panel-shot .for-light { display: var(--show-sun); }
+.panel-shot .for-dark { display: var(--show-moon); }
+@media (max-width: 600px) { .quick { grid-template-columns: minmax(0, 1fr); } .panel-shot { width: min(18rem, 100%); margin: 0 auto; } }
 .looks-grid figure { margin: 0; display: grid; gap: 0.4rem; }
 .looks-grid figcaption { font-size: 0.8125rem; color: var(--muted); }
 .still { display: block; width: 100%; aspect-ratio: 2 / 1; border-radius: 0.875rem; background-color: var(--stage-top); background-image: linear-gradient(var(--stage-top), var(--stage)); }
 .still.wide { aspect-ratio: 4 / 1; }
 .tour { display: block; width: 100%; height: auto; border-radius: 0.875rem; background: var(--stage); }
-.film .fine { margin: 0; font-size: 0.875rem; color: var(--muted); }
+.tour-frame { position: relative; }
+.play { position: absolute; inset: 0; margin: auto; width: fit-content; height: 3.5rem; display: inline-flex; align-items: center; gap: 0.75rem; padding: 0 1.5rem 0 1.25rem; border: 0; border-radius: 999px; background: var(--on-stage); color: var(--stage); font: 600 1.0625rem/1 system-ui, -apple-system, sans-serif; cursor: pointer; box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.45); }
+.play[hidden] { display: none; }
+.play::before { content: ""; width: 0.9375rem; height: 1.125rem; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+@media (max-width: 600px) { .play { margin: auto auto 0.75rem; height: 2.75rem; padding: 0 1.125rem 0 1rem; font-size: 0.9375rem; } }
+.play:hover { background: #FFFFFF; }
+.play:focus-visible { outline: 3px solid var(--candlelight); outline-offset: 4px; }
+.story .fine { margin: 0; font-size: 0.875rem; color: var(--muted); }
 .looks-grid.three { grid-template-columns: repeat(3, 1fr); }
 .looks-grid.three .still { aspect-ratio: 4 / 3; }
 .shot { display: block; width: 100%; height: auto; border-radius: 0.875rem; }
@@ -169,3 +198,10 @@
     .looks-grid.three .still { aspect-ratio: 3 / 1; }
     .still.wide { aspect-ratio: 2.4 / 1; }
 }
+/* Clips and store pictures, two to a row; an odd last one takes the whole row. */
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 1rem; }
+.pair figure { margin: 0; display: grid; gap: 0.5rem; align-content: start; }
+.pair figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.pair figcaption { font-size: 0.875rem; color: var(--muted); }
+.pair .play { margin: auto auto 0.75rem; height: 2.75rem; padding: 0 1.125rem 0 1rem; font-size: 0.9375rem; }
+@media (max-width: 700px) { .pair { grid-template-columns: minmax(0, 1fr); } }

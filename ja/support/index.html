@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Macの画面上端にかかるホリデーライト">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">本文へスキップ</a>
@@ -67,6 +68,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">訪問を数えてもよいですか？</h2>
+                <p>同意すると、GoatCounterが、開いたページを国や画面の大きさなどの情報とともに数えます。Cookieも広告もありません。 <a href="/ja/privacy/#visits">集計の内容</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">同意する</button><button type="button" data-answer="no">拒否する</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">ありがとうございます。これから訪問を数えます。 <a href="/ja/privacy/#visits">変更する</a></p>
+        <p data-reply="no" tabindex="-1">わかりました。訪問は数えません。 <a href="/ja/privacy/#visits">変更する</a></p>
+    </section>
     <main id="main" class="page">
         <h1>サポート</h1>
         <p class="lede">質問、問題、アイデアをお寄せください。すべてのメッセージを人が読んでいます。</p>
@@ -111,7 +123,7 @@
             </details>
             <details>
                 <summary>ライトがメニュー、ウインドウ、カメラのノッチを覆いませんか？</summary>
-                <p>ライトはメニューバーのすぐ下、ノッチを避けて下がります。クリックは通り抜けるので、いつも通り作業でき、MirabulbがAppのフォーカスを奪うこともありません。ポインタ近くの電球は透け（Settings ▸ Displays ▸ Near the pointer）、「Lights appear」でウインドウの後ろに置くこともできます。</p>
+                <p>ライトはメニューバーのすぐ下、ノッチを避けて下がります。クリックは通り抜けるので、いつも通り作業でき、MirabulbがAppのフォーカスを奪うこともありません。ポインタ近くの電球は透けるか、ロック解除後は揺れたり滑ったりしてよけます（Settings ▸ Displays ▸ Near the pointer）、「Lights appear」でウインドウの後ろに置くこともできます。</p>
             </details>
             <details>
                 <summary>Mirabulbは「視差効果を減らす」に対応していますか？ライトは点滅しますか？</summary>
@@ -130,6 +142,23 @@
                 <p>macOS 15以降のMac。特別な権限もアカウントも必要ありません。</p>
             </details>
             <details>
+                <summary>無料で使えるものと、ロック解除で増えるものは？</summary>
+                <p>無料：キャンドル形の電球のClassic Warm、Classic Multicolor、Classic Cool、パターンのSteadyとTwinkle、そしてSwingとSlideを除く、色、ストリング、ディスプレイのすべての設定。ハロウィンパックも10月中は無料です。</p>
+                <p>バージョン1.4からは、ロックを解除すると、ほかのすべてのテーマ、電球の形、パターン、SwingとSlide、ショートカットからのテーマやパターンの設定、そして一年中使えるハロウィンパックが加わります。<strong>Settings ▸ Mirabulb</strong>での一度きりの購入で、サブスクリプションはありません。ロック中のルックは、選ぶと1分間ライトに表示して試せます。</p>
+            </details>
+            <details>
+                <summary>ロック解除を復元したり、別のMacで使ったりするには？</summary>
+                <p>購入時のApple AccountでApp Storeにサインインします。次にSettings ▸ Mirabulbを開き、<strong>Restore Purchases</strong>を選びます。</p>
+            </details>
+            <details>
+                <summary>コードを使うには？</summary>
+                <p>Settings ▸ Mirabulbを開き、<strong>Redeem Code…</strong>を選んでコードを入力します。すべてのロックが解除されると、このボタンは消えます。</p>
+            </details>
+            <details>
+                <summary>ロック解除はファミリー共有に対応していますか？</summary>
+                <p>はい。購入アイテムの共有がオンなら、一度の購入でファミリー共有グループ全員が使えます。ご家族のMacに反映されないときは、そのMacのSettings ▸ Mirabulbで<strong>Restore Purchases</strong>を選んでください。</p>
+            </details>
+            <details>
                 <summary>返金を受けるには？</summary>
                 <p>購入と返金はすべてAppleが扱います。<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>からお申し込みください。</p>
             </details>
@@ -140,7 +169,7 @@
         </div>
 
         <h2 id="your-data">あなたのデータ</h2>
-        <p>Mirabulbはデータを収集しません。Appにはアカウントもトラッキングもなく、初期設定ではMacの外に何も送りません。詳しくは<a href="/ja/privacy/">プライバシー</a>をご覧ください。</p>
+        <p>MirabulbのAppはデータを収集しません。アカウントもトラッキングもなく、初期設定ではMacの外に何も送りません。詳しくは<a href="/ja/privacy/">プライバシー</a>をご覧ください。</p>
 
         <h2 id="help-improve">Mirabulbの改善にご協力ください</h2>
         <p>希望すれば、macOSを通じてクラッシュレポートを送れます。オンにしない限りオフです：システム設定 ▸ プライバシーとセキュリティ ▸ 解析と改善 ▸ <strong>App デベロッパと共有</strong>。Appleはあなたが誰かを伝えずにレポートを渡し、いつでもオフに戻せます。</p>
@@ -150,7 +179,7 @@
     </main>
     <footer class="site-footer">
         <p>Macの画面上端にかかるホリデーライト。</p>
-        <p><a href="/ja/support/">サポート</a> · <a href="/ja/privacy/">プライバシー</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/ja/support/">サポート</a> · <a href="/ja/privacy/">プライバシー</a> · <a href="/ja/privacy/#visits">訪問数の集計</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

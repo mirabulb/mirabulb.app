@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -26,6 +26,7 @@
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
     <script src="/js/signup-closed.js" defer></script>
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -56,6 +57,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">May we count your visit?</h2>
+                <p>If you accept, GoatCounter counts the pages you open, with details such as your country and screen size. No cookies, no ads. <a href="/privacy/#visits">What’s counted</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Accept</button><button type="button" data-answer="no">Decline</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Thank you. Your visits are counted from now on. <a href="/privacy/#visits">Change this</a></p>
+        <p data-reply="no" tabindex="-1">OK, your visits aren’t counted. <a href="/privacy/#visits">Change this</a></p>
+    </section>
     <main id="main" class="page">
         <picture class="signup-lights">
             <source media="(max-width: 600px)" srcset="/media/classic-warm-narrow.webp">
@@ -75,7 +87,7 @@
     </main>
     <footer class="site-footer">
         <p>Holiday lights for the top of your Mac’s screen.</p>
-        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/privacy/#visits">Visit counting</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
 </body>
 </html>

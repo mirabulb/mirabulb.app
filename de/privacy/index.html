@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>Datenschutz: Mirabulb sammelt keine Daten</title>
-    <meta name="description" content="Mirabulb sammelt keine Daten. Die App hat kein Konto und kein Tracking, und diese Website setzt keine Cookies und nutzt keine Analyse.">
+    <title>Datenschutz: Die App Mirabulb sammelt keine Daten</title>
+    <meta name="description" content="Die App Mirabulb sammelt keine Daten und hat kein Konto und kein Tracking. Diese Website setzt keine Cookies und zählt Besuche nur, wenn du zustimmst.">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/privacy/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/privacy/">
     <link rel="alternate" hreflang="de" href="https://mirabulb.app/de/privacy/">
@@ -18,13 +18,13 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/privacy/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="Datenschutz: Mirabulb sammelt keine Daten">
-    <meta property="og:description" content="Mirabulb sammelt keine Daten. Die App hat kein Konto und kein Tracking, und diese Website setzt keine Cookies und nutzt keine Analyse.">
+    <meta property="og:title" content="Datenschutz: Die App Mirabulb sammelt keine Daten">
+    <meta property="og:description" content="Die App Mirabulb sammelt keine Daten und hat kein Konto und kein Tracking. Diese Website setzt keine Cookies und zählt Besuche nur, wenn du zustimmst.">
     <meta property="og:url" content="https://mirabulb.app/de/privacy/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Lichterketten hängen am oberen Rand eines Mac-Bildschirms">
     <meta property="og:locale" content="de_DE">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -70,7 +71,7 @@
     <main id="main" class="page">
         <h1>Datenschutz</h1>
         <p class="updated">Zuletzt aktualisiert am 22. Dezember 2026</p>
-        <p class="lede"><strong>Mirabulb sammelt keine Daten. Diese Website setzt keine Cookies, speichert nichts in deinem Browser, nutzt keine Analyse und lädt nichts von anderen Websites.</strong></p>
+        <p class="lede"><strong>Die App Mirabulb sammelt keine Daten. Diese Website setzt keine Cookies, lädt nichts von anderen Websites und zählt deine Besuche nur, wenn du zustimmst. Außer dieser Antwort speichert sie nichts in deinem Browser.</strong></p>
 
         <h2>Die App</h2>
         <p>Mirabulb hat kein Konto und kein Tracking. Standardmäßig verbindet es sich nie mit dem Internet.</p>
@@ -80,11 +81,14 @@
             <li>Welche Einstellungsseite du zuletzt benutzt hast und ob du die Begrüßung gesehen hast.</li>
             <li>Diagnosemeldungen im Systemprotokoll deines Macs, die ihn nie verlassen und ihre Details verbergen.</li>
         </ul>
-        <p>Für See Through liest Mirabulb auf deinem Mac, wo der Zeiger ist, solange die Lichter an sind. Es speichert die Position nie und sendet sie nirgendwohin.</p>
+        <p>Für See Through, Swing und Slide liest Mirabulb auf deinem Mac, wo der Zeiger ist, solange die Lichter an sind. Es speichert die Position nie und sendet sie nirgendwohin.</p>
         <p>Um alles zu entfernen, beende Mirabulb, lösche die App und lösche ihren Container-Ordner in deiner Library.</p>
 
         <h2>Links in der App</h2>
         <p>„About“ verlinkt auf diese Website, auf die Seite von Mirabulb im App Store und auf eine E-Mail für Feedback. Ein Link öffnet sich in deinem Browser, im App Store oder in deiner Mail-App. Was diese tun, regeln ihre eigenen Richtlinien. „Send Feedback“ trägt die Version von Mirabulb, deine macOS-Version und dein Mac-Modell ein, und du siehst die Nachricht, bevor du sie sendest.</p>
+
+        <h2>Käufe</h2>
+        <p>Apple verkauft und liefert die Freischaltung und wickelt Zahlung und Rückerstattungen ab, gemäß <a href="https://www.apple.com/legal/privacy/">Apples Datenschutzrichtlinie</a>. Wir erhalten nur Verkaufssummen und erfahren nie, wer gekauft hat.</p>
 
         <h2>Berichte von Apple</h2>
         <p>Wenn du in den Einstellungen deines Macs Analysedaten mit App-Entwicklern teilst, gibt Apple uns Absturzberichte und Statistiken, die dich nicht identifizieren.</p>
@@ -93,11 +97,27 @@
         <p>Wenn du Mirabulb über Apples TestFlight testest, gibt Apple uns Absturzberichte und zeigt uns, wann du es installiert hast, welche Version du hast und wie oft du es öffnest. Wenn du über den Link auf dieser Website mitmachst, sehen wir weder deinen Namen noch deine E-Mail-Adresse, außer du sendest damit Feedback. Wir nutzen das nur, um Mirabulb zu reparieren und zu verbessern. <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apples Datenschutzseite zu TestFlight</a> erklärt Apples Teil.</p>
 
         <h2>Wenn du uns schreibst</h2>
-        <p>Wenn du an <a href="mailto:support@mirabulb.app">support@mirabulb.app</a> schreibst, erhalten wir deine E-Mail-Adresse und deine Nachricht. Wir nutzen sie nur, um zu antworten, und löschen sie ein Jahr nach unserer letzten Antwort. Deine E-Mails werden von Apples iCloud Mail verarbeitet.</p>
+        <p>Wenn du an <a href="mailto:support@mirabulb.app">support@mirabulb.app</a> schreibst, erhalten wir deine E-Mail-Adresse und deine Nachricht. Wir nutzen sie, um zu antworten und Mirabulb zu reparieren und zu verbessern, und löschen sie ein Jahr nach unserer letzten Antwort. Deine E-Mails werden von Apples iCloud Mail verarbeitet.</p>
+        <p>Wir nutzen Claude, einen KI-Assistenten von Anthropic, um Support-Mails zu sortieren und Antworten zu entwerfen. Jede Antwort liest und sendet ein Mensch. Fehler und Ideen, die du meldest, werden zu Notizen in unserem privaten Issue-Tracker auf GitHub, ohne deinen Namen, deine Adresse und andere persönliche Angaben.</p>
 
         <h2>Diese Website</h2>
-        <p>Keine Cookies, kein lokaler Speicher, keine Analyse und keine Schriften, Skripte oder Bilder von anderen Websites.</p>
+        <p>Keine Cookies und keine Schriften, Skripte oder Bilder von anderen Websites. Das Einzige, was diese Website in deinem Browser speichert, ist deine Antwort zur Besuchszählung mit ihrem Datum. Nach einem Jahr fragt sie erneut.</p>
         <p>Die Website wird von GitHub, Inc. auf GitHub Pages gehostet. Wenn du sie besuchst, protokolliert GitHub deine IP-Adresse und speichert sie aus Sicherheitsgründen. Wir erhalten diese Protokolle nicht. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Die Datenschutzerklärung von GitHub</a> erklärt, was GitHub damit macht.</p>
+
+        <h3 id="visits">Zählung deiner Besuche</h3>
+        <p>Wir zählen deine Besuche nur, wenn du zustimmst. Bis dahin, und wenn du ablehnst, sendet dein Browser nichts für die Zählung, und die Website funktioniert genauso.</p>
+        <div class="visit-choice" role="group" aria-labelledby="visits">
+            <div role="status">
+                <p data-state="ask">Du hast noch nicht geantwortet, deine Besuche werden also nicht gezählt.</p>
+                <p data-state="yes">Du hast zugestimmt, deine Besuche werden also gezählt.</p>
+                <p data-state="no">Du hast abgelehnt, deine Besuche werden also nicht gezählt.</p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Zustimmen</button><button type="button" data-answer="no">Ablehnen</button></div>
+        </div>
+        <p>Wenn du zustimmst, zählen wir Besuche mit GoatCounter, einem Dienst, der von Irland aus betrieben wird und seine Daten in Deutschland und Finnland speichert. Wenn du eine Seite öffnest, sendet dein Browser ihm die Adresse der Seite, den Namen der Website, von der du kommst, und ob dein Bildschirm so groß ist wie der eines Smartphones, eines Tablets, eines Computers oder ein großes Display. Wenn du einem Link zum App Store oder zu TestFlight folgst, sendet er auch das und auf welcher Seite der Link war. Aus der Anfrage ermittelt GoatCounter dein Land, deinen Browser und dein System.</p>
+        <p>GoatCounter zählt auch die Sprache, die dein Browser zuerst anfragt.</p>
+        <p>Um einzelne Besucher statt jedes Laden einer Seite zu zählen, hält GoatCounter deine IP-Adresse und Angaben zu deinem Browser bis zu acht Stunden nach deiner letzten Seite vor, verknüpft mit einer Zufallszahl, und löscht sie danach.</p>
+        <p>Wir nutzen diese Zahlen nur, um diese Website zu verbessern, und löschen sie nach zwei Jahren. Rechtsgrundlage ist deine Einwilligung, die du oben jederzeit widerrufen kannst: Ab dann wird nichts mehr gezählt. Was vorher gezählt wurde, sind nur Summen, die wir dir nicht zuordnen können, deshalb können wir deine Besuche nicht herausnehmen. <a href="https://www.goatcounter.com/help/privacy">Die Datenschutzerklärung von GoatCounter</a> erklärt seinen Teil.</p>
 
         <h2>Suchdaten</h2>
         <p>Google Search Console und Bing Webmaster Tools geben uns Gesamtzahlen dazu, wie die Website in der Suche erscheint. Dafür läuft nichts in deinem Browser.</p>
@@ -106,20 +126,20 @@
         <p>Ein Link zum App Store führt dich zu Apple. Apple sagt uns, wie viele Downloads von welchem Link oder welcher Website kamen, aber nie, wer du bist.</p>
 
         <h2>Kinder</h2>
-        <p>Mirabulb sammelt von niemandem Daten, also auch nicht von Kindern.</p>
+        <p>Die App sammelt von niemandem Daten. Die Besuchszählung auf dieser Website erfährt weder Namen noch Alter.</p>
 
         <h2>Deine Rechte</h2>
         <p>Aus der App haben wir keine Daten über dich, außer dem, was Apples TestFlight uns zeigt, wenn du die Beta testest. Wenn du uns geschrieben oder Feedback zur Beta gesendet hast, kannst du fragen, was wir speichern, uns bitten, es zu berichtigen oder zu löschen, oder dich bei deiner Datenschutzbehörde beschweren. Schreib an <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>.</p>
 
         <h2>Wer verantwortlich ist</h2>
-        <p>Der Entwickler von Mirabulb, erreichbar unter <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, ist der Verantwortliche für die E-Mails, die du uns sendest. Der Host speichert seine Besucherprotokolle, weil die Sicherheit der Website ein berechtigtes Interesse ist.</p>
+        <p>Der Entwickler von Mirabulb, erreichbar unter <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, ist der Verantwortliche für die E-Mails, die du uns sendest, und für die Besuchszahlen dieser Website. Apple und Anthropic verarbeiten diese Mails für uns. Der Host speichert seine Besucherprotokolle, weil die Sicherheit der Website ein berechtigtes Interesse ist.</p>
 
         <h2>Änderungen</h2>
         <p>Falls sich daran je etwas ändert, aktualisieren wir diese Seite und das Datenschutzetikett im App Store, bevor die neue Version erscheint.</p>
     </main>
     <footer class="site-footer">
         <p>Lichterketten für den oberen Rand deines Mac-Bildschirms.</p>
-        <p><a href="/de/support/">Support</a> · <a href="/de/privacy/">Datenschutz</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/de/support/">Support</a> · <a href="/de/privacy/">Datenschutz</a> · <a href="/de/privacy/#visits">Besuchszählung</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

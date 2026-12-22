@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Святкові вогники вгорі екрана Mac">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Перейти до вмісту</a>
@@ -67,6 +68,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">Чи можна порахувати ваше відвідування?</h2>
+                <p>Якщо ви погодитеся, GoatCounter рахуватиме сторінки, які ви відкриваєте, разом із такими даними, як країна та розмір екрана. Без cookie та реклами. <a href="/uk/privacy/#visits">Що рахується</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Погодитися</button><button type="button" data-answer="no">Відмовитися</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Дякуємо. Відтепер ваші відвідування рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
+        <p data-reply="no" tabindex="-1">Гаразд, ваші відвідування не рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
+    </section>
     <main id="main" class="page">
         <h1>Підтримка</h1>
         <p class="lede">Запитання, проблеми чи ідеї: напишіть нам, кожне повідомлення читає людина.</p>
@@ -111,7 +123,7 @@
             </details>
             <details>
                 <summary>Чи закриватимуть вогники мої меню, вікна чи виріз камери?</summary>
-                <p>Вогники висять просто під рядком меню й оминають виріз камери. Клацання проходять крізь них, тож ви працюєте як завжди, а Mirabulb ніколи не забирає фокус у вашої програми. Лампочки біля вказівника стають прозорими (Settings ▸ Displays ▸ Near the pointer), а «Lights appear» може розмістити їх за вікнами.</p>
+                <p>Вогники висять просто під рядком меню й оминають виріз камери. Клацання проходять крізь них, тож ви працюєте як завжди, а Mirabulb ніколи не забирає фокус у вашої програми. Лампочки біля вказівника стають прозорими або, з розблокуванням, відхиляються чи відсуваються вбік (Settings ▸ Displays ▸ Near the pointer), а «Lights appear» може розмістити їх за вікнами.</p>
             </details>
             <details>
                 <summary>Чи враховує Mirabulb «Зменшення руху»? Чи блимають вогники?</summary>
@@ -130,6 +142,23 @@
                 <p>Mac із macOS 15 або новішою. Жодних особливих дозволів і облікового запису не потрібно.</p>
             </details>
             <details>
+                <summary>Що безкоштовно, а що додає розблокування?</summary>
+                <p>Безкоштовно: Classic Warm, Classic Multicolor і Classic Cool на лампочках-свічках, візерунки Steady і Twinkle та всі налаштування кольору, гірлянди й дисплеїв, крім Swing і Slide. Увесь жовтень безкоштовний і гелловінський набір.</p>
+                <p>Від версії 1.4 розблокування додає всі інші теми, форми лампочок і візерунки, Swing і Slide, вибір теми чи візерунка зі Швидких команд та гелловінський набір на цілий рік. Це одна покупка в <strong>Settings ▸ Mirabulb</strong>, без підписки. Щоб спершу спробувати заблокований вигляд, виберіть його: він з’явиться на ваших вогниках на хвилину.</p>
+            </details>
+            <details>
+                <summary>Як відновити розблокування або користуватися ним на іншому Mac?</summary>
+                <p>Увійдіть в App Store з обліковим записом Apple, з якого ви купували. Потім відкрийте Settings ▸ Mirabulb і виберіть <strong>Restore Purchases</strong>.</p>
+            </details>
+            <details>
+                <summary>Як активувати код?</summary>
+                <p>Відкрийте Settings ▸ Mirabulb, виберіть <strong>Redeem Code…</strong> і введіть його. Коли все розблоковано, кнопка зникає.</p>
+            </details>
+            <details>
+                <summary>Чи працює розблокування із Сімейним доступом?</summary>
+                <p>Так. Одна покупка діє для всієї групи Сімейного доступу, якщо ввімкнено спільний доступ до покупок. Якщо вона не з’явилася на Mac когось із родини, виберіть там <strong>Restore Purchases</strong> у Settings ▸ Mirabulb.</p>
+            </details>
+            <details>
                 <summary>Як отримати повернення коштів?</summary>
                 <p>Усіма покупками й поверненнями займається Apple. Подайте запит на <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
             </details>
@@ -140,7 +169,7 @@
         </div>
 
         <h2 id="your-data">Ваші дані</h2>
-        <p>Mirabulb не збирає даних. Програма не має облікового запису та стеження, і за замовчуванням ніщо не залишає ваш Mac. Докладніше: <a href="/uk/privacy/">Приватність</a>.</p>
+        <p>Програма Mirabulb не збирає даних. Вона не має облікового запису та стеження, і за замовчуванням ніщо не залишає ваш Mac. Докладніше: <a href="/uk/privacy/">Приватність</a>.</p>
 
         <h2 id="help-improve">Допоможіть покращити Mirabulb</h2>
         <p>За бажанням ви можете надсилати нам звіти про збої через macOS. Це вимкнено, доки ви не ввімкнете: Системні параметри ▸ Приватність і безпека ▸ Аналітика та покращення ▸ <strong>Ділитися з розробниками програм</strong>. Apple передає звіти, не кажучи, хто ви, і ви можете вимкнути це будь-коли.</p>
@@ -150,7 +179,7 @@
     </main>
     <footer class="site-footer">
         <p>Святкові вогники вгорі екрана вашого Mac.</p>
-        <p><a href="/uk/support/">Підтримка</a> · <a href="/uk/privacy/">Приватність</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/uk/support/">Підтримка</a> · <a href="/uk/privacy/">Приватність</a> · <a href="/uk/privacy/#visits">Підрахунок відвідувань</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>Soukromí: Mirabulb nesbírá žádná data</title>
-    <meta name="description" content="Mirabulb nesbírá žádná data. Aplikace nemá účet ani sledování a tento web nepoužívá cookies ani analytiku.">
+    <title>Soukromí: aplikace Mirabulb nesbírá žádná data</title>
+    <meta name="description" content="Aplikace Mirabulb nesbírá žádná data a nemá účet ani sledování. Tento web nepoužívá cookies a návštěvy počítá, jen když souhlasíte.">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/privacy/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/privacy/">
     <link rel="alternate" hreflang="de" href="https://mirabulb.app/de/privacy/">
@@ -18,13 +18,13 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/privacy/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="Soukromí: Mirabulb nesbírá žádná data">
-    <meta property="og:description" content="Mirabulb nesbírá žádná data. Aplikace nemá účet ani sledování a tento web nepoužívá cookies ani analytiku.">
+    <meta property="og:title" content="Soukromí: aplikace Mirabulb nesbírá žádná data">
+    <meta property="og:description" content="Aplikace Mirabulb nesbírá žádná data a nemá účet ani sledování. Tento web nepoužívá cookies a návštěvy počítá, jen když souhlasíte.">
     <meta property="og:url" content="https://mirabulb.app/cs/privacy/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Sváteční světýlka visí na horním okraji obrazovky Macu">
     <meta property="og:locale" content="cs_CZ">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="de_DE">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Přejít na obsah</a>
@@ -70,7 +71,7 @@
     <main id="main" class="page">
         <h1>Soukromí</h1>
         <p class="updated">Naposledy aktualizováno 22. prosince 2026</p>
-        <p class="lede"><strong>Mirabulb nesbírá žádná data. Tento web nepoužívá cookies, nic neukládá do vašeho prohlížeče, nepoužívá analytiku a nic nenačítá z jiných webů.</strong></p>
+        <p class="lede"><strong>Aplikace Mirabulb nesbírá žádná data. Tento web nepoužívá cookies, nic nenačítá z jiných webů a vaše návštěvy počítá, jen když souhlasíte. Kromě této odpovědi do vašeho prohlížeče nic neukládá.</strong></p>
 
         <h2>Aplikace</h2>
         <p>Mirabulb nemá účet ani sledování. Ve výchozím stavu se nikdy nepřipojuje k internetu.</p>
@@ -80,11 +81,14 @@
             <li>Kterou stránku nastavení jste použili naposledy a zda jste viděli uvítání.</li>
             <li>Diagnostické zprávy v systémovém protokolu Macu, které ho nikdy neopouštějí a skrývají podrobnosti.</li>
         </ul>
-        <p>Pro See Through čte Mirabulb na vašem Macu polohu ukazatele, dokud světla svítí. Polohu nikdy neukládá ani nikam neposílá.</p>
+        <p>Pro See Through, Swing a Slide čte Mirabulb na vašem Macu polohu ukazatele, dokud světla svítí. Polohu nikdy neukládá ani nikam neposílá.</p>
         <p>Chcete-li odstranit vše, ukončete Mirabulb, smažte aplikaci a smažte její složku kontejneru v Knihovně.</p>
 
         <h2>Odkazy v aplikaci</h2>
         <p>„About“ odkazuje na tento web, na stránku Mirabulb v App Storu a na e-mail se zpětnou vazbou. Odkaz se otevře v prohlížeči, App Storu nebo poštovní aplikaci, které se řídí vlastními zásadami. „Send Feedback“ vyplní verzi Mirabulb, verzi macOS a model vašeho Macu a zprávu uvidíte před odesláním.</p>
+
+        <h2>Nákupy</h2>
+        <p>Odemčení prodává a doručuje Apple, který vyřizuje i platby a vrácení peněz podle <a href="https://www.apple.com/legal/privacy/">zásad ochrany soukromí Applu</a>. My dostáváme jen souhrny prodejů, nikdy to, kdo nakoupil.</p>
 
         <h2>Hlášení od Applu</h2>
         <p>Pokud v nastavení Macu zvolíte sdílení analytiky s vývojáři aplikací, Apple nám předá hlášení o pádech a statistiky, které vás neidentifikují.</p>
@@ -93,11 +97,27 @@
         <p>Pokud Mirabulb testujete přes TestFlight od Applu, Apple nám dává hlášení o pádech a ukazuje, kdy jste ho nainstalovali, jakou máte verzi a jak často ho otevíráte. Pokud jste se přidali přes odkaz na tomto webu, nevidíme vaše jméno ani e-mailovou adresu, ledaže s ní pošlete zpětnou vazbu. Používáme to jen k opravám a vylepšování Mirabulb. Svou část vysvětluje <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">stránka Applu o soukromí v TestFlightu</a>.</p>
 
         <h2>Když nám napíšete</h2>
-        <p>Pokud napíšete na <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, dostaneme vaši e-mailovou adresu a zprávu. Použijeme je jen k odpovědi a smažeme je rok po naší poslední odpovědi. Vaši poštu zpracovává iCloud Mail od Applu.</p>
+        <p>Pokud napíšete na <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, dostaneme vaši e-mailovou adresu a zprávu. Použijeme je k odpovědi a k opravám a vylepšování Mirabulb a smažeme je rok po naší poslední odpovědi. Vaši poštu zpracovává iCloud Mail od Applu.</p>
+        <p>K třídění mailů podpory a přípravě odpovědí používáme Claude, asistenta s umělou inteligencí od společnosti Anthropic. Každou odpověď přečte a odešle člověk. Chyby a nápady, které nahlásíte, si zapisujeme do našeho soukromého seznamu úkolů na GitHubu, bez vašeho jména, adresy a dalších osobních údajů.</p>
 
         <h2>Tento web</h2>
-        <p>Žádné cookies, žádné místní úložiště, žádná analytika a žádná písma, skripty ani obrázky z jiných webů.</p>
+        <p>Žádné cookies a žádná písma, skripty ani obrázky z jiných webů. Jediné, co tento web ukládá do vašeho prohlížeče, je vaše odpověď ohledně počítání návštěv a její datum. Po roce se zeptá znovu.</p>
         <p>Web hostuje GitHub, Inc. na GitHub Pages. Při návštěvě GitHub zaznamená vaši IP adresu a uloží ji z bezpečnostních důvodů. Tyto záznamy nedostáváme. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Prohlášení GitHubu o ochraně soukromí</a> vysvětluje, co s nimi GitHub dělá.</p>
+
+        <h3 id="visits">Počítání vašich návštěv</h3>
+        <p>Vaše návštěvy počítáme, jen když souhlasíte. Do té doby, a také když odmítnete, váš prohlížeč pro počítání nic neposílá a web funguje stejně.</p>
+        <div class="visit-choice" role="group" aria-labelledby="visits">
+            <div role="status">
+                <p data-state="ask">Zatím jste neodpověděli, takže se vaše návštěvy nepočítají.</p>
+                <p data-state="yes">Souhlasili jste, takže se vaše návštěvy počítají.</p>
+                <p data-state="no">Odmítli jste, takže se vaše návštěvy nepočítají.</p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Přijmout</button><button type="button" data-answer="no">Odmítnout</button></div>
+        </div>
+        <p>Pokud souhlasíte, počítáme návštěvy pomocí služby GoatCounter, která je provozována z Irska a data uchovává v Německu a Finsku. Když otevřete stránku, váš prohlížeč jí pošle adresu stránky, název webu, ze kterého jste přišli, a zda má vaše obrazovka velikost telefonu, tabletu, počítače nebo velkého displeje. Když přejdete na odkaz do App Storu nebo na TestFlight, pošle i to a na které stránce odkaz byl. Z požadavku GoatCounter určí vaši zemi, prohlížeč a systém.</p>
+        <p>GoatCounter počítá také jazyk, o který váš prohlížeč žádá nejdříve.</p>
+        <p>Aby se počítali jedineční návštěvníci, a ne každé načtení stránky, uchovává GoatCounter vaši IP adresu a údaje o prohlížeči nejvýše osm hodin od poslední stránky, spojené s náhodným číslem, a poté je smaže.</p>
+        <p>Tyto údaje používáme pouze ke zlepšování tohoto webu a po dvou letech je mažeme. Právním základem je váš souhlas, který můžete výše kdykoli odvolat: od té chvíle už se nic nepočítá. To, co se započítalo dříve, jsou jen součty, které s vámi nemůžeme spojit, takže z nich vaše návštěvy nemůžeme odebrat. <a href="https://www.goatcounter.com/help/privacy">Zásady ochrany soukromí GoatCounteru</a> vysvětlují jeho roli.</p>
 
         <h2>Data z vyhledávání</h2>
         <p>Google Search Console a Bing Webmaster Tools nám dávají souhrnná čísla o tom, jak se web zobrazuje ve vyhledávání. Ve vašem prohlížeči kvůli tomu nic neběží.</p>
@@ -106,20 +126,20 @@
         <p>Odkaz do App Storu vás zavede k Applu. Apple nám sděluje, kolik stažení přišlo z jakého odkazu nebo webu, nikdy však, kdo jste.</p>
 
         <h2>Děti</h2>
-        <p>Mirabulb nesbírá data od nikoho, tedy ani od dětí.</p>
+        <p>Aplikace nesbírá data od nikoho. Počítání návštěv na tomto webu nezjišťuje ničí jméno ani věk.</p>
 
         <h2>Vaše práva</h2>
         <p>Z aplikace o vás žádná data nemáme, kromě toho, co nám ukazuje TestFlight od Applu, pokud testujete betu. Pokud jste nám napsali nebo poslali zpětnou vazbu k betě, můžete se zeptat, co uchováváme, požádat o opravu nebo výmaz, nebo si stěžovat u svého úřadu pro ochranu osobních údajů. Pište na <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>.</p>
 
         <h2>Kdo odpovídá</h2>
-        <p>Vývojář Mirabulb, dostupný na <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, je správcem e-mailů, které nám pošlete. Hosting uchovává protokoly návštěv, protože zabezpečení webu je oprávněný zájem.</p>
+        <p>Vývojář Mirabulb, dostupný na <a href="mailto:support@mirabulb.app">support@mirabulb.app</a>, je správcem e-mailů, které nám pošlete, a počtů návštěv na tomto webu. Tuto poštu pro nás zpracovávají Apple a Anthropic. Hosting uchovává protokoly návštěv, protože zabezpečení webu je oprávněný zájem.</p>
 
         <h2>Změny</h2>
         <p>Pokud se to někdy změní, aktualizujeme tuto stránku a štítek soukromí v App Storu ještě před vydáním nové verze.</p>
     </main>
     <footer class="site-footer">
         <p>Vánoční světýlka na horním okraji obrazovky vašeho Macu.</p>
-        <p><a href="/cs/support/">Podpora</a> · <a href="/cs/privacy/">Soukromí</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/cs/support/">Podpora</a> · <a href="/cs/privacy/">Soukromí</a> · <a href="/cs/privacy/#visits">Počítání návštěv</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

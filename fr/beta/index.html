@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Des lumières de fête suspendues en haut de l’écran d’un Mac">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Aller au contenu</a>
@@ -67,6 +68,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">Pouvons-nous compter votre visite ?</h2>
+                <p>Si vous acceptez, GoatCounter compte les pages que vous ouvrez, avec des informations comme votre pays et la taille de votre écran. Ni cookies, ni publicité. <a href="/fr/privacy/#visits">Ce qui est compté</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Accepter</button><button type="button" data-answer="no">Refuser</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Merci. Vos visites sont comptées à partir de maintenant. <a href="/fr/privacy/#visits">Modifier</a></p>
+        <p data-reply="no" tabindex="-1">D’accord, vos visites ne sont pas comptées. <a href="/fr/privacy/#visits">Modifier</a></p>
+    </section>
     <main id="main" class="page">
         <h1>Essayez Mirabulb avant sa sortie</h1>
         <p class="lede">La bêta est gratuite et ouverte à toute personne ayant un Mac avec macOS 15 Sequoia ou version ultérieure. Elle passe par TestFlight, l’app d’Apple pour essayer des apps en avant-première.</p>
@@ -100,7 +112,7 @@
     </main>
     <footer class="site-footer">
         <p>Des guirlandes lumineuses en haut de l’écran de votre Mac.</p>
-        <p><a href="/fr/support/">Assistance</a> · <a href="/fr/privacy/">Confidentialité</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/fr/support/">Assistance</a> · <a href="/fr/privacy/">Confidentialité</a> · <a href="/fr/privacy/#visits">Comptage des visites</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

@@ -3,7 +3,7 @@
   "use strict";
   const B = window.MirabulbBulbs, P = window.MirabulbPatterns;
   if (!B || !P || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const PATTERN = { "classic-warm": "twinkle", "holly": "alternate", "candy-cane": "chase", "icy-blue": "sparkle",
+  const PATTERN = { "classic-warm": "twinkle", "holly": "alternate", "candy-cane": "glow", "icy-blue": "sparkle",
     "gold-and-silver": "sparkle", "pumpkin-patch": "haunted", "bats": "flicker", "ghosts": "glow" };
   const tiles = new Map();
 

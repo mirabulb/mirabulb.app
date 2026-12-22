@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Святкові вогники вгорі екрана Mac">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -43,10 +43,11 @@
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "Why I made Mirabulb",
-        "description": "A string of holiday lights for the top of your Mac’s screen, calm enough to leave on while you work.",
+        "headline": "Чому з’явився Mirabulb",
+        "description": "Гірлянда святкових вогників угорі екрана Mac, досить спокійна, щоб не вимикати її під час роботи.",
+        "inLanguage": "uk",
         "datePublished": "2026-12-21",
-        "url": "https://mirabulb.app/blog/why-mirabulb/",
+        "url": "https://mirabulb.app/uk/blog/why-mirabulb/",
         "image": "https://mirabulb.app/media/share.png",
         "author": {
             "@type": "Organization",
@@ -60,6 +61,7 @@
         }
     }
     </script>
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Перейти до вмісту</a>
@@ -90,6 +92,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">Чи можна порахувати ваше відвідування?</h2>
+                <p>Якщо ви погодитеся, GoatCounter рахуватиме сторінки, які ви відкриваєте, разом із такими даними, як країна та розмір екрана. Без cookie та реклами. <a href="/uk/privacy/#visits">Що рахується</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Погодитися</button><button type="button" data-answer="no">Відмовитися</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Дякуємо. Відтепер ваші відвідування рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
+        <p data-reply="no" tabindex="-1">Гаразд, ваші відвідування не рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
+    </section>
     <main id="main" class="page">
         <article class="post">
         <p class="kind">Історія</p>
@@ -101,7 +114,7 @@
         <h2>Досить спокійно для роботи</h2>
         <p>Клацання проходять крізь вогники, тож ви працюєте як завжди, а Mirabulb ніколи не забирає фокус у вашої програми. Лампочки біля вказівника стають прозорими. Над програмою на весь екран вогники світять нерухомо або ховаються, якщо ви так вирішите, а «Зменшення руху» зупиняє їх. Жодна лампочка не блимає частіше двох разів на секунду.</p>
         <h2>Приватний за задумом</h2>
-        <p>Mirabulb не має облікового запису та стеження, і за замовчуванням ніщо не залишає ваш Mac. Ваші налаштування залишаються на ньому. Цей сайт також не використовує cookie та аналітику.</p>
+        <p>Mirabulb не має облікового запису та стеження, і за замовчуванням ніщо не залишає ваш Mac. Ваші налаштування залишаються на ньому. Цей сайт не використовує cookie й рахує відвідування, лише якщо ви погодитеся.</p>
         <h2>Від Гелловіну до Нового року</h2>
         <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/holly-narrow.webp"><img src="/media/holly.webp" alt="Holly: червоні й зелені лампочки-свічки на зеленому дроті" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
         <figure class="media"><picture><source media="(max-width: 760px)" srcset="/media/gold-and-silver-narrow.webp"><img src="/media/gold-and-silver.webp" alt="Gold and Silver: золоті й срібні кулясті лампочки на темному дроті" width="1440" height="300" loading="lazy" decoding="async"></picture></figure>
@@ -112,7 +125,7 @@
     </main>
     <footer class="site-footer">
         <p>Святкові вогники вгорі екрана вашого Mac.</p>
-        <p><a href="/uk/support/">Підтримка</a> · <a href="/uk/privacy/">Приватність</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/uk/support/">Підтримка</a> · <a href="/uk/privacy/">Приватність</a> · <a href="/uk/privacy/#visits">Підрахунок відвідувань</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

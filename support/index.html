@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -67,6 +68,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">May we count your visit?</h2>
+                <p>If you accept, GoatCounter counts the pages you open, with details such as your country and screen size. No cookies, no ads. <a href="/privacy/#visits">What’s counted</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Accept</button><button type="button" data-answer="no">Decline</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Thank you. Your visits are counted from now on. <a href="/privacy/#visits">Change this</a></p>
+        <p data-reply="no" tabindex="-1">OK, your visits aren’t counted. <a href="/privacy/#visits">Change this</a></p>
+    </section>
     <main id="main" class="page">
         <h1>Support</h1>
         <p class="lede">Questions, problems or ideas: write to us, and a person reads every message.</p>
@@ -111,7 +123,7 @@
             </details>
             <details>
                 <summary>Will the lights cover my menus, windows or the camera notch?</summary>
-                <p>The lights hang just below the menu bar and clear of the camera notch. They’re click-through, so you keep working as usual, and Mirabulb never takes focus from your app. Bulbs near the pointer turn see-through (Settings ▸ Displays ▸ Near the pointer), and Lights appear can put them behind your windows instead.</p>
+                <p>The lights hang just below the menu bar and clear of the camera notch. They’re click-through, so you keep working as usual, and Mirabulb never takes focus from your app. Bulbs near the pointer turn see-through or, with the unlock, swing or slide out of its way (Settings ▸ Displays ▸ Near the pointer), and Lights appear can put them behind your windows instead.</p>
             </details>
             <details>
                 <summary>Does Mirabulb respect Reduce Motion? Do the lights flash?</summary>
@@ -130,6 +142,23 @@
                 <p>A Mac with macOS 15 or later. It needs no special permissions and no account.</p>
             </details>
             <details>
+                <summary>What’s free, and what does the unlock add?</summary>
+                <p>Free: Classic Warm, Classic Multicolor and Classic Cool on candle bulbs, the Steady and Twinkle patterns, and every color, string and display setting except Swing and Slide. The Halloween pack is free too, all October.</p>
+                <p>From version 1.4, the unlock adds every other theme, bulb shape and pattern, Swing and Slide, setting a theme or pattern from Shortcuts, and the Halloween pack all year. It’s one purchase in <strong>Settings ▸ Mirabulb</strong>, with no subscription. To try a locked look first, pick it: it shows on your lights for a minute.</p>
+            </details>
+            <details>
+                <summary>How do I get the unlock back, or use it on another Mac?</summary>
+                <p>Sign in to the App Store with the Apple Account you bought it with. Then open Settings ▸ Mirabulb and choose <strong>Restore Purchases</strong>.</p>
+            </details>
+            <details>
+                <summary>How do I redeem a code?</summary>
+                <p>Open Settings ▸ Mirabulb, choose <strong>Redeem Code…</strong> and enter it. The button goes away once everything is unlocked.</p>
+            </details>
+            <details>
+                <summary>Does the unlock work with Family Sharing?</summary>
+                <p>Yes. One purchase covers your Family Sharing group, as long as purchase sharing is on. If it doesn’t show up on a family member’s Mac, choose <strong>Restore Purchases</strong> there, in Settings ▸ Mirabulb.</p>
+            </details>
+            <details>
                 <summary>How do I get a refund?</summary>
                 <p>Apple handles every purchase and refund. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
             </details>
@@ -140,7 +169,7 @@
         </div>
 
         <h2 id="your-data">Your data</h2>
-        <p>Mirabulb collects no data. The app has no account and no tracking, and by default nothing leaves your Mac. Details: <a href="/privacy/">Privacy</a>.</p>
+        <p>The Mirabulb app collects no data. It has no account and no tracking, and by default nothing leaves your Mac. Details: <a href="/privacy/">Privacy</a>.</p>
 
         <h2 id="help-improve">Help improve Mirabulb</h2>
         <p>If you’d like to, you can send us crash reports through macOS. It’s off unless you turn it on: System Settings ▸ Privacy &amp; Security ▸ Analytics &amp; Improvements ▸ <strong>Share with app developers</strong>. Apple passes on the reports without saying who you are, and you can turn it off again at any time.</p>
@@ -150,7 +179,7 @@
     </main>
     <footer class="site-footer">
         <p>Holiday lights for the top of your Mac’s screen.</p>
-        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/privacy/#visits">Visit counting</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
 </body>
 </html>

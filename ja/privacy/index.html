@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>プライバシー：Mirabulbはデータを収集しません</title>
-    <meta name="description" content="Mirabulbはデータを収集しません。Appにはアカウントもトラッキングもなく、このサイトもCookieを使わず、アクセス解析もしません。">
+    <title>プライバシー：MirabulbのAppはデータを収集しません</title>
+    <meta name="description" content="MirabulbのAppはデータを収集せず、アカウントもトラッキングもありません。このサイトはCookieを使わず、同意があるときだけ訪問数を数えます。">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/privacy/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/privacy/">
     <link rel="alternate" hreflang="de" href="https://mirabulb.app/de/privacy/">
@@ -18,13 +18,13 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/privacy/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="プライバシー：Mirabulbはデータを収集しません">
-    <meta property="og:description" content="Mirabulbはデータを収集しません。Appにはアカウントもトラッキングもなく、このサイトもCookieを使わず、アクセス解析もしません。">
+    <meta property="og:title" content="プライバシー：MirabulbのAppはデータを収集しません">
+    <meta property="og:description" content="MirabulbのAppはデータを収集せず、アカウントもトラッキングもありません。このサイトはCookieを使わず、同意があるときだけ訪問数を数えます。">
     <meta property="og:url" content="https://mirabulb.app/ja/privacy/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Macの画面上端にかかるホリデーライト">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="cs_CZ">
@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">本文へスキップ</a>
@@ -70,7 +71,7 @@
     <main id="main" class="page">
         <h1>プライバシー</h1>
         <p class="updated">最終更新日：2026年12月22日</p>
-        <p class="lede"><strong>Mirabulbはデータを収集しません。このWebサイトはCookieを使わず、ブラウザに何も保存せず、アクセス解析もせず、ほかのサイトから何も読み込みません。</strong></p>
+        <p class="lede"><strong>MirabulbのAppはデータを収集しません。このWebサイトはCookieを使わず、ほかのサイトから何も読み込まず、同意があるときだけ訪問を数えます。その回答のほかには、ブラウザに何も保存しません。</strong></p>
 
         <h2>App</h2>
         <p>Mirabulbにはアカウントもトラッキングもありません。初期設定ではインターネットに接続しません。</p>
@@ -80,11 +81,14 @@
             <li>最後に使った設定ページと、ようこそ画面を見たかどうか。</li>
             <li>Macのシステムログ内の診断メッセージ。Macの外に出ることはなく、詳細は伏せられます。</li>
         </ul>
-        <p>See Throughのために、Mirabulbはライトがオンの間、Mac上でポインタの位置を読み取ります。位置を保存したり、どこかへ送ったりすることはありません。</p>
+        <p>See Through、Swing、Slideのために、Mirabulbはライトがオンの間、Mac上でポインタの位置を読み取ります。位置を保存したり、どこかへ送ったりすることはありません。</p>
         <p>すべてを削除するには、Mirabulbを終了してAppを削除し、ライブラリ内のコンテナフォルダを削除します。</p>
 
         <h2>App内のリンク</h2>
         <p>「About」には、このサイト、App StoreのMirabulbのページ、フィードバック用メールへのリンクがあります。リンクはブラウザ、App Store、メールAppで開き、その扱いはそれぞれのポリシーに従います。「Send Feedback」はMirabulbのバージョン、macOSのバージョン、Macの機種を入力し、送信前にメッセージを確認できます。</p>
+
+        <h2>購入</h2>
+        <p>ロック解除の販売と提供、支払いと返金は、<a href="https://www.apple.com/legal/privacy/">Appleのプライバシーポリシー</a>に基づいてAppleが行います。当方に届くのは売上の合計だけで、購入者が誰かはわかりません。</p>
 
         <h2>Appleからのレポート</h2>
         <p>Macの設定でApp デベロッパと解析データを共有することを選んだ場合、Appleから、あなたを特定しないクラッシュレポートと統計が届きます。</p>
@@ -93,11 +97,27 @@
         <p>AppleのTestFlightでMirabulbをテストすると、Appleからクラッシュレポートが提供され、インストールした日、お使いのバージョン、開いた回数が表示されます。このサイトのリンクから参加した場合、メールアドレスを添えてフィードバックを送らない限り、お名前やメールアドレスは表示されません。これらはMirabulbの修正と改善にのみ使います。Appleの取り扱いについては<a href="https://www.apple.com/legal/privacy/data/en/test-flight/">AppleのTestFlightのプライバシーページ</a>をご覧ください。</p>
 
         <h2>お問い合わせについて</h2>
-        <p><a href="mailto:support@mirabulb.app">support@mirabulb.app</a>にメールをいただくと、メールアドレスとメッセージを受け取ります。返信のためだけに使い、最後の返信から1年後に削除します。メールはAppleのiCloudメールで処理されます。</p>
+        <p><a href="mailto:support@mirabulb.app">support@mirabulb.app</a>にメールをいただくと、メールアドレスとメッセージを受け取ります。返信と、Mirabulbの修正や改善のために使い、最後の返信から1年後に削除します。メールはAppleのiCloudメールで処理されます。</p>
+        <p>サポートメールの整理と返信の下書きには、AnthropicのAIアシスタントClaudeを使っています。返信はすべて人が目を通して送ります。ご報告いただいた不具合やアイデアは、お名前、メールアドレス、その他の個人情報を取り除いたうえで、GitHub上の非公開の課題管理に記録します。</p>
 
         <h2>このWebサイト</h2>
-        <p>Cookieなし、ローカルストレージなし、アクセス解析なし。ほかのサイトのフォント、スクリプト、画像も使いません。</p>
+        <p>Cookieなし。ほかのサイトのフォント、スクリプト、画像も使いません。このサイトがブラウザに保存するのは、訪問数の集計についての回答とその日付だけです。1年たつと、もう一度お尋ねします。</p>
         <p>このサイトはGitHub, Inc.のGitHub Pagesでホストされています。訪問時、GitHubはセキュリティのためにIPアドレスを記録して保存します。私たちはこのログを受け取りません。GitHubによる扱いは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーステートメント</a>をご覧ください。</p>
+
+        <h3 id="visits">訪問数の集計</h3>
+        <p>訪問を数えるのは、同意があるときだけです。回答するまでと、拒否した場合は、集計のためにブラウザから何も送られず、サイトの動作も変わりません。</p>
+        <div class="visit-choice" role="group" aria-labelledby="visits">
+            <div role="status">
+                <p data-state="ask">まだ回答がないため、訪問は数えていません。</p>
+                <p data-state="yes">同意いただいたため、訪問を数えています。</p>
+                <p data-state="no">拒否されたため、訪問は数えていません。</p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">同意する</button><button type="button" data-answer="no">拒否する</button></div>
+        </div>
+        <p>同意があるときは、訪問数をGoatCounterで数えます。アイルランドから運営され、データをドイツとフィンランドに保管するサービスです。ページを開くと、ブラウザがそのページのアドレス、直前に見ていたサイトの名前、画面の大きさの区分（スマートフォン、タブレット、コンピュータ、大型ディスプレイ）を送ります。App StoreやTestFlightへのリンクを開いたときは、そのことと、リンクがあったページも送ります。GoatCounterはリクエストから国、ブラウザ、システムを割り出します。</p>
+        <p>GoatCounterは、ブラウザが最初に求める言語も数えます。</p>
+        <p>ページの読み込みごとではなくユニーク訪問者を数えるため、GoatCounterはIPアドレスとブラウザの情報を、ランダムな番号と結び付けて、最後のページから最長8時間保持し、その後削除します。</p>
+        <p>これらの数は、このWebサイトを改善するためだけに使い、2年後に削除します。法的根拠は同意であり、上のボタンからいつでも撤回できます。撤回した時点から何も数えません。それまでに数えたものは、個人と結び付けられない合計だけなので、そこから訪問分を取り除くことはできません。GoatCounterによる扱いは<a href="https://www.goatcounter.com/help/privacy">GoatCounterのプライバシーポリシー</a>をご覧ください。</p>
 
         <h2>検索データ</h2>
         <p>Google Search ConsoleとBing Webmaster Toolsから、検索でのサイトの表示状況の合計値を受け取ります。そのためにブラウザで何かが動くことはありません。</p>
@@ -106,20 +126,20 @@
         <p>App StoreへのリンクはAppleのページを開きます。Appleからは、どのリンクやサイトから何件ダウンロードされたかが届きますが、あなたが誰かは届きません。</p>
 
         <h2>お子さま</h2>
-        <p>Mirabulbは誰からもデータを収集しないため、お子さまからも収集しません。</p>
+        <p>Appは誰からもデータを収集しません。このWebサイトの訪問数の集計で、名前や年齢を知ることはありません。</p>
 
         <h2>あなたの権利</h2>
         <p>ベータ版のテスト中にAppleのTestFlightで表示される情報を除き、App経由であなたのデータを保有することはありません。メールやベータ版へのフィードバックをいただいた場合は、保存している内容の確認、訂正や削除の依頼、データ保護当局への苦情申し立てができます。<a href="mailto:support@mirabulb.app">support@mirabulb.app</a>までご連絡ください。</p>
 
         <h2>責任者</h2>
-        <p><a href="mailto:support@mirabulb.app">support@mirabulb.app</a>で連絡できるMirabulbの開発者が、いただいたメールの管理者です。ホスティング事業者は、サイトの安全を保つという正当な利益のために訪問ログを保存します。</p>
+        <p><a href="mailto:support@mirabulb.app">support@mirabulb.app</a>で連絡できるMirabulbの開発者が、いただいたメールと、このWebサイトの訪問数の管理者です。これらのメールは、AppleとAnthropicが当方に代わって処理します。ホスティング事業者は、サイトの安全を保つという正当な利益のために訪問ログを保存します。</p>
 
         <h2>変更について</h2>
         <p>この内容が変わる場合は、新しいバージョンの公開前に、このページとApp Storeのプライバシーラベルを更新します。</p>
     </main>
     <footer class="site-footer">
         <p>Macの画面上端にかかるホリデーライト。</p>
-        <p><a href="/ja/support/">サポート</a> · <a href="/ja/privacy/">プライバシー</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/ja/support/">サポート</a> · <a href="/ja/privacy/">プライバシー</a> · <a href="/ja/privacy/#visits">訪問数の集計</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>

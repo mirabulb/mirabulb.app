@@ -6,22 +6,29 @@
   if (!hero) return;
   const canvas = hero.querySelector(".hero-lights");
   const ctx = canvas.getContext("2d");
-  const seasonInputs = hero.querySelectorAll("input[name='season']");
   const controls = hero.querySelector(".controls");
   const label = hero.querySelector("[data-lights-label]");
-  const patterns = hero.querySelector(".patterns");
+  const picks = controls.querySelector(".picks");
+  const pauseButton = controls.querySelector(".pause");
+  const nowPlaying = controls.querySelector(".now");
+  const shuffleButton = controls.querySelector(".shuffle");
+  const shuffled = controls.querySelector("[role='status']");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
 
-  // Each season's theme from Presets.swift, drawn by bulbs.js.
+  // The looks a page can hang, by season; their colours and shapes are in bulbs.js.
   const LOOKS = {
-    halloween: { theme: "pumpkin-patch", label: "A string of orange pumpkin bulbs" },
-    winter: { theme: "classic-warm", label: "A string of warm-white candle bulbs" },
-    newyear: { theme: "gold-and-silver", label: "A string of gold and silver globe bulbs" }
+    winter: ["classic-warm", "holly", "candy-cane", "icy-blue"],
+    newyear: ["gold-and-silver"],
+    halloween: ["pumpkin-patch", "bats", "ghosts"]
+  };
+  // The app's own theme and pattern names, kept in English on every page like its other labels.
+  const LOOK_NAMES = {
+    "classic-warm": "Classic Warm", "holly": "Holly", "candy-cane": "Candy Cane", "icy-blue": "Icy Blue",
+    "gold-and-silver": "Gold and Silver", "pumpkin-patch": "Pumpkin Patch", "bats": "Bats", "ghosts": "Ghosts"
   };
   const FRAME_MS = 1000 / 30;          // The app's frame cap.
   const EASE_S = 1;                    // Start steady and ease in, as the app does (branding.md, Motion), and back out.
-  const STEADY = "steady";
   // The hero plays by itself, so each season loops three of the app's calmer patterns. Scored for the hero on
   // 21 Dec 2026: Sparkle, Drift and Twinkle lead; Chase and Fade are too busy or too dark beside the headline.
   const PLAYLISTS = {
@@ -29,20 +36,17 @@
     newyear: [["sparkle", 14], ["drift", 16], ["wave", 12]],
     halloween: [["haunted", 16], ["drift", 14], ["sparkle", 12]]
   };
-  // The app's own pattern names, kept in English on every page like its other labels.
   const PATTERN_NAMES = { twinkle: "Twinkle", drift: "Drift", sparkle: "Sparkle", wave: "Wave", glow: "Glow", haunted: "Haunted" };
   const CROSS_FADE_S = 1.5;
+  const LOOK_FADE_S = 0.6;
   const SEE_THROUGH_RADIUS = 80;
   const SEE_THROUGH_FLOOR = 0.15;
 
-  // Translated pages carry their own words in attributes; English is the fallback.
-  function lookLabel(name) {
-    const key = "label" + name.charAt(0).toUpperCase() + name.slice(1);
-    return (label && label.dataset[key]) || LOOKS[name].label;
-  }
-
-  let season = hero.dataset.lights === "switch" ? seasonOn(new Date()) : hero.dataset.lights;
-  let paused = reduceMotion.matches, looping = !paused;
+  const looks = hero.dataset.lights === "switch" ? [].concat(LOOKS.winter, LOOKS.newyear, LOOKS.halloween) : LOOKS[hero.dataset.lights];
+  let look = LOOKS[hero.dataset.lights === "switch" ? seasonOn(new Date()) : hero.dataset.lights][0];
+  let deck = [];         // The looks Shuffle has left, so it shows every one before any comes back.
+  let outgoing = null;   // { picture, since }: the look before, fading out over the new one
+  let paused = reduceMotion.matches;
   let width = 0, height = 0, scale = 1;
   let cord = null, bulbs = [], motion = 0, lastDraw = null;
   let curves = {}, lengthScale = 1;
@@ -70,7 +74,7 @@
     const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1;
     const size = (width < 600 ? 28 : Math.max(32, Math.min(44, width / 34))) * rem;
     const cordWidth = size / 7;
-    const theme = window.MirabulbBulbs.THEMES[LOOKS[season].theme];
+    const theme = window.MirabulbBulbs.THEMES[look];
     const string = window.MirabulbBulbs.layout({ width: width, swagWidth: size * 7.2, sag: 0.13, top: 5, perSwag: 3, seed: 20271006 });
 
     cord = document.createElement("canvas");
@@ -103,42 +107,56 @@
     showPattern();
   }
 
-  // The season's patterns by name, with the app's Steady first: it holds every string on the page still.
-  function buildPatterns() {
-    if (!patterns) return;
-    patterns.querySelectorAll("label").forEach(function (option) { option.remove(); });
-    const steady = [STEADY, patterns.dataset.labelSteady || "Steady"];
-    [steady].concat(PLAYLISTS[season].map(function (entry) { return [entry[0], PATTERN_NAMES[entry[0]]]; })).forEach(function (entry) {
-      const option = document.createElement("label"), input = document.createElement("input"), name = document.createElement("span");
-      input.type = "radio";
-      input.name = "pattern";
-      input.value = entry[0];
-      name.textContent = entry[1];
-      option.append(input, name);
-      patterns.appendChild(option);
-    });
-    showPattern();
-  }
-  function showPattern() {
-    if (!patterns) return;
-    const current = paused || !playing ? STEADY : playing.pattern;
-    patterns.classList.toggle("looping", looping && !paused);
-    if (playing) patterns.style.setProperty("--seconds", playing.seconds + "s");
-    patterns.querySelectorAll("input").forEach(function (input) { input.checked = input.value === current; });
+  function playlist() {
+    return PLAYLISTS[Object.keys(LOOKS).find(function (season) { return LOOKS[season].includes(look); })];
   }
 
-  // A choice stays: the loop only runs until the visitor picks something.
-  function choose(name) {
-    looping = false;
-    const entry = PLAYLISTS[season].find(function (item) { return item[0] === name; });
-    if (entry && (!playing || playing.pattern !== name)) play(entry[0], entry[1], performance.now() / 1000);
-    setPaused(!entry);
+  // Under the string: which look hangs there, and the pattern it plays. Steady is the app's name for a string held still.
+  function showPattern() {
+    const pattern = paused || !playing ? controls.dataset.labelSteady : PATTERN_NAMES[playing.pattern];
+    nowPlaying.textContent = LOOK_NAMES[look];
+    const detail = document.createElement("span");
+    detail.textContent = " · " + pattern;
+    nowPlaying.append(detail);
+  }
+
+  // One bulb per look, drawn as the hero draws it, to pick from.
+  // Icy Blue starts with a white bulb, so it shows its second colour to earn its name.
+  function pickColor(name, theme) { return theme.colors[name === "icy-blue" ? 1 : 0]; }
+  function buildPicks() {
+    const bulbsJs = window.MirabulbBulbs;
+    looks.forEach(function (name) {
+      const option = document.createElement("label"), input = document.createElement("input"), swatch = document.createElement("canvas");
+      input.type = "radio";
+      input.name = "look";
+      input.value = name;
+      input.setAttribute("aria-label", LOOK_NAMES[name]);
+      option.title = LOOK_NAMES[name];
+      option.append(input, swatch);
+      picks.appendChild(option);
+    });
+    controls.hidden = false;
+    picks.querySelectorAll("canvas").forEach(function (swatch, i) {
+      const theme = bulbsJs.THEMES[looks[i]], box = swatch.getBoundingClientRect(), dots = 2;
+      const size = box.height * 0.52, cordWidth = size / 8;
+      swatch.width = box.width * dots;
+      swatch.height = box.height * dots;
+      const context = swatch.getContext("2d");
+      context.setTransform(dots, 0, 0, dots, 0, 0);
+      const string = bulbsJs.layout({ width: box.width, swagWidth: box.width, sag: 0.1, top: box.height * 0.16, perSwag: 1, seed: 7 });
+      bulbsJs.drawCord(context, string.path, cordWidth, theme.cable, dots);
+      bulbsJs.drawBulbs(context, string.points.map(function (point) {
+        return { x: point.x, y: point.y, level: 1, presence: 1, sprite: bulbsJs.prepare({
+          shape: theme.shape, size: size, scale: dots, color: pickColor(looks[i], theme), cable: theme.cable,
+          angle: 0, cordAngle: 0, cordWidth: cordWidth }) };
+      }));
+    });
   }
 
   // Moves on to the next pattern in the season's loop once the current one has had its time.
   function advance(at) {
-    if (playing && (!looping || at - playing.since < playing.seconds)) return;
-    const list = PLAYLISTS[season];
+    if (playing && at - playing.since < playing.seconds) return;
+    const list = playlist();
     const here = playing ? list.findIndex(function (entry) { return entry[0] === playing.pattern; }) : -1;
     const next = list[(here + 1) % list.length];
     play(next[0], next[1], at);
@@ -182,6 +200,16 @@
       bulb.level = !playing || motion === 0 ? 1 : 1 + (levelOf(bulb, seconds) - 1) * swing;
     });
     window.MirabulbBulbs.drawBulbs(ctx, bulbs);
+    if (outgoing) {
+      const left = 1 - (seconds - outgoing.since) / LOOK_FADE_S;
+      if (left > 0) {
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.globalAlpha = Math.min(1, left);
+        ctx.drawImage(outgoing.picture, 0, 0);
+        ctx.globalAlpha = 1;
+        settling = true;
+      } else outgoing = null;
+    }
     return settling;
   }
 
@@ -205,22 +233,41 @@
     });
   }
 
-  function setSeason(name) {
-    season = name;
-    seasonInputs.forEach(function (input) { input.checked = input.value === name; });
-    // A page with one fixed look keeps its own (possibly translated) label.
-    if (label && hero.dataset.lights === "switch") label.setAttribute("aria-label", lookLabel(name));
-    hangString();
-    const kept = !looping && playing && PLAYLISTS[name].some(function (entry) { return entry[0] === playing.pattern; });
-    if (!kept) {
-      playing = null;
-      looping = !paused;
+  function setLook(name) {
+    if (cord && name !== look && !reduceMotion.matches) {
+      const picture = document.createElement("canvas");
+      picture.width = canvas.width;
+      picture.height = canvas.height;
+      picture.getContext("2d").drawImage(canvas, 0, 0);
+      outgoing = { picture: picture, since: performance.now() / 1000 };
     }
-    buildPatterns();
+    look = name;
+    picks.querySelectorAll("input").forEach(function (input) { input.checked = input.value === name; });
+    // The looks further down the page describe themselves in the page's language; a page without them gives the name.
+    const described = document.querySelector("canvas.still[data-theme='" + name + "']");
+    if (label && (described || cord)) label.setAttribute("aria-label", described ? described.getAttribute("aria-label") : LOOK_NAMES[name]);
+    hangString();
+    playing = null;
+    showPattern();
     redraw();
   }
+
+  // Hangs a look not seen yet, on one of its patterns. Paused stays paused: only Play starts the lights again.
+  function shuffle() {
+    if (!deck.length) deck = looks.slice();
+    deck = deck.filter(function (name) { return name !== look; });
+    setLook(deck.splice(Math.floor(Math.random() * deck.length), 1)[0]);
+    const list = playlist(), entry = list[Math.floor(Math.random() * list.length)];
+    if (!paused) play(entry[0], entry[1], performance.now() / 1000);
+    shuffled.textContent = LOOK_NAMES[look];
+  }
+
+  // Pause and Play share one button, as on Apple's pages: two bars while the lights move, a triangle while they're still.
   function setPaused(value) {
     paused = value;
+    pauseButton.textContent = paused ? controls.dataset.labelPlay : controls.dataset.labelPause;
+    pauseButton.title = pauseButton.textContent;
+    pauseButton.classList.toggle("paused", paused);
     showPattern();
     // The looks further down the page hold still with the string (stills.js).
     document.documentElement.classList.toggle("lights-steady", paused);
@@ -235,18 +282,10 @@
     redraw();
   });
   hero.addEventListener("pointerleave", function () { pointer = null; redraw(); });
-  seasonInputs.forEach(function (input) {
-    input.addEventListener("change", function () { if (input.checked) setSeason(input.value); });
-  });
-  if (patterns) {
-    patterns.addEventListener("change", function (event) { choose(event.target.value); });
-    // Picking the name that is already playing sends no change event, but it is a choice too.
-    patterns.addEventListener("click", function (event) { if (looping && event.target.name === "pattern") choose(event.target.value); });
-    // The loop never moves the selection from under a keyboard.
-    patterns.addEventListener("focusin", function (event) {
-      if (looping && event.target.matches(":focus-visible")) { looping = false; showPattern(); }
-    });
-  }
+  picks.addEventListener("change", function (event) { setLook(event.target.value); });
+  pauseButton.addEventListener("click", function () { setPaused(!paused); });
+  shuffleButton.title = shuffleButton.textContent;
+  shuffleButton.addEventListener("click", shuffle);
   document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
 
   if ("ResizeObserver" in window) {
@@ -259,7 +298,7 @@
     }).observe(hero);
   }
 
-  controls.hidden = false;
-  setSeason(season);
+  buildPicks();
+  setLook(look);
   setPaused(paused);
 })();

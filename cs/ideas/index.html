@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src https://mirabulb.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Holiday lights hanging along the top of a Mac screen">
+    <meta property="og:image:alt" content="Sváteční světýlka visí na horním okraji obrazovky Macu">
     <meta property="og:locale" content="cs_CZ">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="de_DE">
@@ -38,6 +38,7 @@
     <link rel="alternate" type="application/rss+xml" title="Blog Mirabulb" href="/blog/feed.xml">
     <link rel="stylesheet" href="/css/site.css">
     <meta name="theme-color" content="#0E1626">
+    <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Přejít na obsah</a>
@@ -68,6 +69,17 @@
             </details>
         </div>
     </header>
+    <section class="visit-question" aria-labelledby="visit-question-title">
+        <div class="ask">
+            <div>
+                <h2 id="visit-question-title">Smíme počítat vaši návštěvu?</h2>
+                <p>Pokud souhlasíte, GoatCounter počítá stránky, které otevřete, s údaji, jako je vaše země a velikost obrazovky. Žádné cookies, žádné reklamy. <a href="/cs/privacy/#visits">Co se počítá</a></p>
+            </div>
+            <div class="answers"><button type="button" data-answer="yes">Přijmout</button><button type="button" data-answer="no">Odmítnout</button></div>
+        </div>
+        <p data-reply="yes" tabindex="-1">Děkujeme. Vaše návštěvy se od teď počítají. <a href="/cs/privacy/#visits">Změnit</a></p>
+        <p data-reply="no" tabindex="-1">Dobře, vaše návštěvy se nepočítají. <a href="/cs/privacy/#visits">Změnit</a></p>
+    </section>
     <main id="main" class="page">
         <h1>Návrhy funkcí</h1>
         <p class="lede">Napište nám, co by měl Mirabulb umět, a hlasujte pro nápady, které chcete nejvíc.</p>
@@ -82,7 +94,7 @@
     </main>
     <footer class="site-footer">
         <p>Vánoční světýlka na horním okraji obrazovky vašeho Macu.</p>
-        <p><a href="/cs/support/">Podpora</a> · <a href="/cs/privacy/">Soukromí</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
+        <p><a href="/cs/support/">Podpora</a> · <a href="/cs/privacy/">Soukromí</a> · <a href="/cs/privacy/#visits">Počítání návštěv</a> · <a href="mailto:support@mirabulb.app">support@mirabulb.app</a></p>
     </footer>
     
 </body>
