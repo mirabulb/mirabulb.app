@@ -65,7 +65,9 @@
     canvas.height = Math.round(height * scale);
 
     // The app's default bulb (28 pt) and cord (4 pt), a little smaller on a phone.
-    const size = width < 600 ? 22 : Math.max(26, Math.min(32, width / 48));
+    // Grows with the root font size, which the TV steps raise, so the string keeps its weight beside the headline.
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1;
+    const size = (width < 600 ? 22 : Math.max(26, Math.min(32, width / 48))) * rem;
     const cordWidth = size / 7;
     const theme = window.MirabulbBulbs.THEMES[LOOKS[season].theme];
     const string = window.MirabulbBulbs.layout({ width: width, swagWidth: size * 7.2, sag: 0.13, top: 5, perSwag: 3, seed: 20271006 });
