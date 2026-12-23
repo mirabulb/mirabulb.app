@@ -13,7 +13,9 @@
   const themes = screen.dataset.swing.split(" ");
 
   const FRAME_MS = 1000 / 30;             // The app's frame cap.
+  const EARLY_MS = 1;                     // Refreshes can come a hair early; without this most frames wait for one more.
   const THEME_S = 6, FADE_S = 1;
+  const EASE_S = 1;                       // Start steady and ease in, as the app does (branding.md, Motion), and back out.
   const WIDEST = 16 * Math.PI / 180;      // The app's bulbs swing up to 42°.
   const REACH = 240;                      // How near the pointer has to come, in CSS pixels.
   const FULL_PUSH = 40;                   // Nearer than this it pushes as hard as it can.
@@ -21,11 +23,15 @@
   const PUSH_PACE = 12, PUSH_DAMPING = 0.6;
   const PACE = 7, DAMPING = 0.16;         // A free pendulum: about 0.9 s a swing, keeping a third of each one.
   const CORD_PACE = 5, CORD_DAMPING = 0.2;
+  const SETTLING = 1;                     // The damping while Pause brings the string to rest: upright in about EASE_S, with no swing past it.
   const FLOOR = 0.6;                      // The pattern stays bright, so the first look at the lights is of lit ones.
   const STEP_S = 1 / 120;
-  const STILL_ANGLE = 0.001, STILL_SPEED = 0.01;
+  const STILL_ANGLE = 0.001, STILL_SPEED = 0.01, STILL_SHIFT = 0.05;
 
-  let held = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const layer = document.createElement("canvas"), layerContext = layer.getContext("2d");
+  let held = reduceMotion.matches;
+  let motion = 0;                         // From 0, lit and still, to 1, the pattern in full.
   let onScreen = true, running = false, lastFrame = 0, clock = 0;
   let width = 0, height = 0, scale = 1, size = 0, step = 0, top = 0;
   let current = 0, shownFor = 0, levels = [];
@@ -39,8 +45,8 @@
     if (!rect.width) return;
     width = rect.width; height = rect.height;
     scale = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.round(width * scale);
-    canvas.height = Math.round(height * scale);
+    canvas.width = layer.width = Math.round(width * scale);
+    canvas.height = layer.height = Math.round(height * scale);
     top = parseFloat(getComputedStyle(screen).getPropertyValue("--bar")) * parseFloat(getComputedStyle(document.documentElement).fontSize);
     size = Math.max(44, Math.min(width / 17, height * 0.17));
     const string = drawing.layout({ width: width, swagWidth: size * 7.6, sag: 0.13, top: top, perSwag: 3, seed: 20271006 });
@@ -77,30 +83,47 @@
     return path;
   }
 
-  function drawTheme(name, path, alpha) {
+  function eased(share) { return share * share * (3 - 2 * share); }
+
+  function fading() { return shownFor > THEME_S - FADE_S; }
+
+  function drawTheme(context, name, path) {
     const theme = spritesOf(name);
-    bulbs.forEach(function (bulb, i) { bulb.sprite = theme[i]; bulb.presence = alpha; });
-    ctx.globalAlpha = alpha;
-    drawing.drawCord(ctx, path, size / 7, drawing.THEMES[name].cable, scale);
-    ctx.globalAlpha = 1;
-    drawing.drawBulbs(ctx, bulbs);
+    bulbs.forEach(function (bulb, i) { bulb.sprite = theme[i]; });
+    context.setTransform(scale, 0, 0, scale, 0, 0);
+    context.clearRect(0, 0, width, height);
+    drawing.drawCord(context, path, size / 7, drawing.THEMES[name].cable, scale);
+    drawing.drawBulbs(context, bulbs);
+  }
+
+  // Adds a share of a whole theme. The two shares of a fade add up to one, so the cord and glass stay solid through it.
+  function addTheme(name, path, share) {
+    drawTheme(layerContext, name, path);
+    ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalCompositeOperation = "lighter";
+    ctx.globalAlpha = share;
+    ctx.drawImage(layer, 0, 0);
+    ctx.restore();
   }
 
   function draw() {
-    ctx.setTransform(scale, 0, 0, scale, 0, 0);
-    ctx.clearRect(0, 0, width, height);
-    const path = cordPath(), into = Math.max(0, (shownFor - (THEME_S - FADE_S)) / FADE_S);
+    const path = cordPath(), depth = eased(motion);
     bulbs.forEach(function (bulb) {
       bulb.x = bulb.restX + bulb.follow * swags[bulb.swag].shift;
-      bulb.level = FLOOR + (1 - FLOOR) * levels[bulb.index](clock);
+      bulb.level = 1 - depth * (1 - FLOOR) * (1 - levels[bulb.index](clock));
     });
-    drawTheme(themes[current], path, 1 - into);
-    if (into > 0) drawTheme(themes[(current + 1) % themes.length], path, into);
+    if (!fading()) return drawTheme(ctx, themes[current], path);
+    const into = eased((shownFor - (THEME_S - FADE_S)) / FADE_S);
+    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+    addTheme(themes[current], path, 1 - into);
+    addTheme(themes[(current + 1) % themes.length], path, into);
   }
 
   // From 0 to 1, how hard the pointer pushes a bulb; it also picks the side the bulb leans to, as PointerSwing does.
   function pushOn(bulb) {
-    if (!pointer) { bulb.side = 0; return 0; }
+    if (!pointer || held) { bulb.side = 0; return 0; }
     const away = bulb.x - pointer.x, distance = Math.hypot(away, bulb.y + size * 0.75 - pointer.y);
     const near = 1 - Math.min(1, Math.max(0, (distance - FULL_PUSH) / (REACH - FULL_PUSH)));
     if (!near) bulb.side = 0;
@@ -110,17 +133,18 @@
   }
 
   function swingOn(seconds) {
+    const freeDamping = held ? SETTLING : DAMPING, cordDamping = held ? SETTLING : CORD_DAMPING;
     for (let left = seconds; left > 0; left -= STEP_S) {
       const dt = Math.min(left, STEP_S), tug = swags.map(function () { return 0; });
       bulbs.forEach(function (bulb) {
-        const push = pushOn(bulb), pace = PACE + (PUSH_PACE - PACE) * push, damping = DAMPING + (PUSH_DAMPING - DAMPING) * push;
+        const push = pushOn(bulb), pace = PACE + (PUSH_PACE - PACE) * push, damping = freeDamping + (PUSH_DAMPING - freeDamping) * push;
         // Clockwise is positive here, so a bulb pushed to the right turns the other way.
         bulb.speed += dt * (pace * pace * (-WIDEST * push * bulb.side - bulb.swing) - 2 * damping * pace * bulb.speed);
         bulb.swing = clamp(bulb.swing + dt * bulb.speed, WIDEST);
         tug[bulb.swag] -= bulb.swing * size * 0.6;
       });
       swags.forEach(function (swag, i) {
-        swag.speed += dt * (CORD_PACE * CORD_PACE * (tug[i] - swag.shift) - 2 * CORD_DAMPING * CORD_PACE * swag.speed);
+        swag.speed += dt * (CORD_PACE * CORD_PACE * (tug[i] - swag.shift) - 2 * cordDamping * CORD_PACE * swag.speed);
         swag.shift = clamp(swag.shift + dt * swag.speed, step * 0.05);
       });
     }
@@ -131,22 +155,33 @@
 
   // Scrolling or a tap shakes the string as a knock on its hooks would: neighbours swing a little out of step.
   function knock(strength) {
-    if (running) bulbs.forEach(function (bulb) { bulb.speed += strength * Math.sin(bulb.index * 1.9 + 1); });
+    if (running && !held) bulbs.forEach(function (bulb) { bulb.speed += strength * Math.sin(bulb.index * 1.9 + 1); });
   }
+
+  function hangsStill() {
+    return bulbs.every(function (bulb) { return !bulb.swing && !bulb.speed; })
+      && swags.every(function (swag) { return Math.abs(swag.shift) < STILL_SHIFT; });
+  }
+
+  // Pause lets a change of theme finish, so the string never stops as a mix of two.
+  function settled() { return held && motion === 0 && !fading() && hangsStill(); }
 
   function frame(now) {
     if (!running) return;
-    if (now - lastFrame >= FRAME_MS) {
+    if (now - lastFrame >= FRAME_MS - EARLY_MS) {
       const elapsed = Math.min(0.1, (now - lastFrame) / 1000);
       lastFrame = now;
       clock += elapsed;
-      shownFor += elapsed;
+      const change = held && reduceMotion.matches ? 1 : elapsed / EASE_S;
+      motion = held ? Math.max(0, motion - change) : Math.min(1, motion + change);
+      if (!held || fading()) shownFor += elapsed;
       if (shownFor >= THEME_S) {
         shownFor -= THEME_S;
         current = (current + 1) % themes.length;
       }
       swingOn(elapsed);
       draw();
+      if (settled()) { running = false; return; }
     }
     requestAnimationFrame(frame);
   }
@@ -155,7 +190,7 @@
     button.textContent = held ? button.dataset.labelPlay : button.dataset.labelPause;
     button.title = button.textContent;
     button.classList.toggle("paused", held);
-    const moves = !held && onScreen && !document.hidden;
+    const moves = !settled() && onScreen && !document.hidden;
     if (moves && !running) {
       running = true;
       lastFrame = performance.now();

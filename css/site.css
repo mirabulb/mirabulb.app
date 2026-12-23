@@ -317,16 +317,19 @@ a:hover {
     content: "";
     width: 0.4rem;
     height: 0.4rem;
-    margin: -0.2rem 0.1rem 0 0.1rem;
+    margin: 0 0.1rem;
     border-right: 1.5px solid currentColor;
     border-bottom: 1.5px solid currentColor;
-    transform: rotate(45deg);
+    transform: translateY(-0.1rem) rotate(45deg);
     transition: transform 0.2s;
 }
 
 .language[open] summary::after {
-    margin-top: 0.2rem;
-    transform: rotate(-135deg);
+    transform: translateY(0.1rem) rotate(-135deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .language summary::after { transition: none; }
 }
 
 .language summary svg {

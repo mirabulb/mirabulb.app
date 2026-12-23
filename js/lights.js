@@ -28,6 +28,7 @@
     "gold-and-silver": "Gold and Silver", "pumpkin-patch": "Pumpkin Patch", "bats": "Bats", "ghosts": "Ghosts"
   };
   const FRAME_MS = 1000 / 30;          // The app's frame cap.
+  const EARLY_MS = 1;                  // Refreshes can come a hair early; without this most frames wait for one more.
   const EASE_S = 1;                    // Start steady and ease in, as the app does (branding.md, Motion), and back out.
   // The hero plays by itself, so each season loops three of the app's calmer patterns. Scored for the hero on
   // 21 Dec 2026: Sparkle, Drift and Twinkle lead; Chase and Fade are too busy or too dark beside the headline.
@@ -218,7 +219,7 @@
 
   function frame(now) {
     if (!running) return;
-    if (now - lastFrame >= FRAME_MS) {
+    if (now - lastFrame >= FRAME_MS - EARLY_MS) {
       const elapsed = Math.min(0.1, (now - lastFrame) / 1000);
       lastFrame = now;
       draw(now);
