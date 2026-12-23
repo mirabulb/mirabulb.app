@@ -1187,7 +1187,8 @@ kbd {
     background: var(--surface);
 }
 
-.media video {
+.media video,
+.media video + img {
     width: 100%;
 }
 
@@ -1199,3 +1200,16 @@ kbd {
 :lang(ja) :is(h1, h2, h3) {
     word-break: auto-phrase;
 }
+
+/* Videos that play by themselves (videos.js): a round Pause under each video or pair, and sound where there is any. */
+/* !important: each page gives its videos their own display, which would keep a frozen copy above the moving picture. */
+video[hidden] { display: none !important; }
+.media .clips-pause { margin-top: 0.6rem; }
+.video-buttons { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+.pause::before { content: ""; width: calc(var(--round) * 0.29); height: calc(var(--round) * 0.33); background: currentColor; clip-path: polygon(0 0, 34% 0, 34% 100%, 0 100%, 0 0, 66% 0, 100% 0, 100% 100%, 66% 100%, 66% 0); }
+.pause.paused::before { translate: 0.0625rem 0; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.clips-pause { --round: 2.75rem; display: flex; align-items: center; justify-content: center; width: var(--round); height: var(--round); padding: 0; border: 1px solid var(--line); border-radius: 50%; background: none; color: inherit; font-size: 0; cursor: pointer; }
+.with-sound { min-height: 2.75rem; padding: 0 1.125rem; border: 1px solid var(--line); border-radius: 999px; background: none; color: inherit; font: 600 0.9375rem/1 system-ui, -apple-system, sans-serif; cursor: pointer; }
+.clips-pause[hidden], .with-sound[hidden] { display: none; }
+.clips-pause:hover, .with-sound:hover { border-color: currentColor; }
+.clips-pause:focus-visible, .with-sound:focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; }

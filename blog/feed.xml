@@ -7,6 +7,14 @@
     <description>Notes on making Mirabulb, holiday lights for the Mac.</description>
     <language>en</language>
     <item>
+      <title>Why I made Mirabulb</title>
+      <link>https://mirabulb.app/blog/why-mirabulb/</link>
+      <guid>https://mirabulb.app/blog/why-mirabulb/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Story</category>
+      <description>A string of holiday lights for the top of your Mac’s screen, calm enough to leave on while you work.</description>
+    </item>
+    <item>
       <title>Get started with Mirabulb in a minute</title>
       <link>https://mirabulb.app/blog/get-started/</link>
       <guid>https://mirabulb.app/blog/get-started/</guid>
@@ -21,14 +29,6 @@
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
       <category>Tutorial</category>
       <description>See-through bulbs near the pointer, a quieter evening, and steady lights over full-screen apps.</description>
-    </item>
-    <item>
-      <title>Why I made Mirabulb</title>
-      <link>https://mirabulb.app/blog/why-mirabulb/</link>
-      <guid>https://mirabulb.app/blog/why-mirabulb/</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Story</category>
-      <description>A string of holiday lights for the top of your Mac’s screen, calm enough to leave on while you work.</description>
     </item>
   </channel>
 </rss>

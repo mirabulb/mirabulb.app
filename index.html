@@ -41,8 +41,7 @@
     <script src="/js/patterns.js" defer></script>
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
-    <script src="/js/tour.js" defer></script>
-    <script src="/js/clips.js" defer></script>
+    <script src="/js/videos.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -170,11 +169,11 @@
         </section>
         <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20 seconds</p><h2 id="film-title">See it on a Mac</h2></div>
-            <div class="story">
+            <div class="story" data-plays>
                 <div class="tour-frame">
-                    <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="A 20-second tour of Mirabulb on a Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
-                    <button type="button" class="play" hidden>Play the tour</button>
+                    <video class="tour" src="/media/tour.mp4" data-silent="/media/tour-silent.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="A 20-second tour of Mirabulb on a Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 </div>
+                <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Pause the tour" data-label-play="Play the tour" hidden>Pause the tour</button><button type="button" class="with-sound" hidden>Play with sound</button></div>
                 <p class="fine">With music and an English AI voice; captions are in the player.</p>
             </div>
         </section>
@@ -194,7 +193,7 @@
         </section>
         <section class="chapter" aria-labelledby="way-title">
             <div class="side"><p class="when">Near the pointer</p><h2 id="way-title">Or they make way</h2></div>
-            <div class="story">
+            <div class="story" data-plays>
                 <div class="pair">
                     <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="A silent clip: bulbs slide apart along the string as the pointer passes"></video><figcaption>Slide: the bulbs part along the string.</figcaption></figure>
                     <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="A silent clip: bulbs swing out of the pointer’s way"></video><figcaption>Swing: the bulbs lean away, then settle.</figcaption></figure>

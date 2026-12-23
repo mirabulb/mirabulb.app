@@ -107,8 +107,6 @@
 .picks input:checked + canvas { box-shadow: 0 0 0 2px var(--on-stage); }
 .choices button:focus-visible, .picks input:focus-visible + canvas { outline: 3px solid var(--candlelight); outline-offset: 4px; }
 .shuffle::before { content: ""; width: calc(var(--round) * 0.42); height: calc(var(--round) * 0.42); background: currentColor; mask: url("/media/shuffle.svg") center / contain no-repeat; }
-.pause::before { content: ""; width: calc(var(--round) * 0.29); height: calc(var(--round) * 0.33); background: currentColor; clip-path: polygon(0 0, 34% 0, 34% 100%, 0 100%, 0 0, 66% 0, 100% 0, 100% 100%, 66% 100%, 66% 0); }
-.pause.paused::before { translate: 0.0625rem 0; clip-path: polygon(0 0, 100% 50%, 0 100%); }
 /* The ring around Pause: how far the hanging look is through its turn (lights.js). */
 .choices .pause { position: relative; }
 .pause.counting::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(var(--candlelight) calc(var(--turn, 0) * 1turn), transparent 0); mask: radial-gradient(farthest-side, transparent calc(100% - 0.1875rem), #000 calc(100% - 0.125rem)); }
@@ -193,14 +191,8 @@
 .looks-grid figcaption { font-size: 0.8125rem; color: var(--muted); }
 .still { display: block; width: 100%; aspect-ratio: 2 / 1; border-radius: 0.875rem; background-color: var(--stage-top); background-image: linear-gradient(var(--stage-top), var(--stage)); }
 .still.wide { aspect-ratio: 4 / 1; }
-.tour { display: block; width: 100%; height: auto; border-radius: 0.875rem; background: var(--stage); }
+.tour, .clip { display: block; width: 100%; height: auto; border-radius: 0.875rem; background: var(--stage); }
 .tour-frame { position: relative; }
-.play { position: absolute; inset: 0; margin: auto; width: fit-content; height: 3.5rem; display: inline-flex; align-items: center; gap: 0.75rem; padding: 0 1.5rem 0 1.25rem; border: 0; border-radius: 999px; background: var(--on-stage); color: var(--stage); font: 600 1.0625rem/1 system-ui, -apple-system, sans-serif; cursor: pointer; box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.45); }
-.play[hidden] { display: none; }
-.play::before { content: ""; width: 0.9375rem; height: 1.125rem; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
-@media (max-width: 600px) { .play { margin: auto auto 0.75rem; height: 2.75rem; padding: 0 1.125rem 0 1rem; font-size: 0.9375rem; } }
-.play:hover { background: #FFFFFF; }
-.play:focus-visible { outline: 3px solid var(--candlelight); outline-offset: 4px; }
 .story .fine { margin: 0; font-size: 0.875rem; color: var(--muted); }
 .looks-grid.three { grid-template-columns: repeat(3, 1fr); }
 .looks-grid.three .still { aspect-ratio: 4 / 3; }
@@ -215,9 +207,4 @@
 .pair figure { margin: 0; display: grid; gap: 0.5rem; align-content: start; }
 .pair figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .pair figcaption { font-size: 0.875rem; color: var(--muted); }
-/* One button for both clips: the hero's round Pause, on the page's own background. */
-.clips-pause { --round: 2.75rem; display: flex; align-items: center; justify-content: center; width: var(--round); height: var(--round); padding: 0; border: 1px solid var(--line); border-radius: 50%; background: none; color: inherit; font-size: 0; cursor: pointer; }
-.clips-pause[hidden] { display: none; }
-.clips-pause:hover { border-color: currentColor; }
-.clips-pause:focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; }
 @media (max-width: 700px) { .pair { grid-template-columns: minmax(0, 1fr); } }

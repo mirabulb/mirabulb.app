@@ -41,8 +41,7 @@
     <script src="/js/patterns.js" defer></script>
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
-    <script src="/js/tour.js" defer></script>
-    <script src="/js/clips.js" defer></script>
+    <script src="/js/videos.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -141,11 +140,11 @@
         </section>
         <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20秒</p><h2 id="film-title">Macで見てみる</h2></div>
-            <div class="story">
+            <div class="story" data-plays>
                 <div class="tour-frame">
-                    <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="MacでのMirabulbを20秒で紹介"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
-                    <button type="button" class="play" hidden>ツアーを再生</button>
+                    <video class="tour" src="/media/tour.mp4" data-silent="/media/tour-silent.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="MacでのMirabulbを20秒で紹介"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 </div>
+                <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="ツアーを一時停止" data-label-play="ツアーを再生" hidden>ツアーを一時停止</button><button type="button" class="with-sound" hidden>音声付きで再生</button></div>
                 <p class="fine">音楽と英語のAI音声付き。字幕はプレーヤーで表示できます。</p>
             </div>
         </section>
@@ -165,7 +164,7 @@
         </section>
         <section class="chapter" aria-labelledby="way-title">
             <div class="side"><p class="when">ポインタのそばで</p><h2 id="way-title">よけることもできます</h2></div>
-            <div class="story">
+            <div class="story" data-plays>
                 <div class="pair">
                     <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="音声なしのクリップ：ポインタが通ると、電球がコードに沿って左右に分かれます"></video><figcaption>Slide：電球がコードに沿って分かれます。</figcaption></figure>
                     <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="音声なしのクリップ：電球が揺れてポインタをよけます"></video><figcaption>Swing：電球が傾いてよけ、また落ち着きます。</figcaption></figure>

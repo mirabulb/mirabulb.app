@@ -41,8 +41,7 @@
     <script src="/js/patterns.js" defer></script>
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
-    <script src="/js/tour.js" defer></script>
-    <script src="/js/clips.js" defer></script>
+    <script src="/js/videos.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -141,11 +140,11 @@
         </section>
         <section id="film" class="chapter film" aria-labelledby="film-title">
             <div class="side"><p class="when">20 secondes</p><h2 id="film-title">Voyez-le sur un Mac</h2></div>
-            <div class="story">
+            <div class="story" data-plays>
                 <div class="tour-frame">
-                    <video class="tour" src="/media/tour.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Une visite de Mirabulb sur Mac en 20 secondes"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
-                    <button type="button" class="play" hidden>Voir la visite</button>
+                    <video class="tour" src="/media/tour.mp4" data-silent="/media/tour-silent.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Une visite de Mirabulb sur Mac en 20 secondes"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
                 </div>
+                <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Mettre la visite en pause" data-label-play="Voir la visite" hidden>Mettre la visite en pause</button><button type="button" class="with-sound" hidden>Lire avec le son</button></div>
                 <p class="fine">Avec musique et une voix d’IA en anglais ; les sous-titres sont dans le lecteur.</p>
             </div>
         </section>
@@ -165,7 +164,7 @@
         </section>
         <section class="chapter" aria-labelledby="way-title">
             <div class="side"><p class="when">Près du pointeur</p><h2 id="way-title">Ou elles s’écartent</h2></div>
-            <div class="story">
+            <div class="story" data-plays>
                 <div class="pair">
                     <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Un clip sans son : les ampoules s’écartent le long du fil au passage du pointeur"></video><figcaption>Slide : les ampoules s’écartent le long du fil.</figcaption></figure>
                     <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Un clip sans son : les ampoules se balancent pour laisser passer le pointeur"></video><figcaption>Swing : les ampoules s’inclinent, puis se posent.</figcaption></figure>
