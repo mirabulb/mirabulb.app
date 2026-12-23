@@ -1,83 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://mirabulb.app/beta/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/beta/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/beta/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/beta/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/beta/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/beta/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/beta/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/beta/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/beta/"/>
-  </url>
-  <url>
-    <loc>https://mirabulb.app/cs/beta/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/beta/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/beta/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/beta/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/beta/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/beta/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/beta/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/beta/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/beta/"/>
-  </url>
-  <url>
-    <loc>https://mirabulb.app/de/beta/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/beta/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/beta/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/beta/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/beta/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/beta/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/beta/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/beta/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/beta/"/>
-  </url>
-  <url>
-    <loc>https://mirabulb.app/es/beta/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/beta/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/beta/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/beta/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/beta/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/beta/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/beta/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/beta/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/beta/"/>
-  </url>
-  <url>
-    <loc>https://mirabulb.app/fr/beta/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/beta/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/beta/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/beta/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/beta/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/beta/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/beta/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/beta/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/beta/"/>
-  </url>
-  <url>
-    <loc>https://mirabulb.app/ja/beta/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/beta/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/beta/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/beta/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/beta/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/beta/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/beta/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/beta/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/beta/"/>
-  </url>
-  <url>
-    <loc>https://mirabulb.app/uk/beta/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/beta/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/beta/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/beta/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/beta/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/beta/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/beta/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/beta/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/beta/"/>
-  </url>
-  <url>
     <loc>https://mirabulb.app/blog/calm-while-you-work/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/blog/calm-while-you-work/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/blog/calm-while-you-work/"/>
@@ -620,11 +543,6 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/privacy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/privacy/"/>
-  </url>
-  <url>
-    <loc>https://mirabulb.app/signup/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/signup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/signup/"/>
   </url>
   <url>
     <loc>https://mirabulb.app/support/</loc>

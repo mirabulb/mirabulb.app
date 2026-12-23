@@ -28,7 +28,8 @@
 
 .day p { margin: 0; }
 .day .fine { color: var(--muted); font-size: 0.9375rem; }
-.day .screen .fine { color: #C5CBD8; }
+/* Narrow enough to stay clear of the Pause button in the corner. */
+.day .screen .fine { max-width: calc(100% - 6rem); margin-inline: auto; color: #C5CBD8; }
 .day img { display: block; max-width: 100%; height: auto; }
 
 .day .button {
@@ -144,7 +145,6 @@
 .season p,
 .end p { max-width: 38rem; }
 /* Says that a feature isn't out yet; hold.py takes it off once testers have the version. */
-.day .coming { padding: 0.3rem 0.9rem; border: 1px solid var(--brand); border-radius: 1.5rem; color: var(--brand); font-size: 0.9375rem; font-weight: 600; text-align: center; }
 .menu { margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 74rem; }
 .menu ul { display: grid; gap: clamp(1.75rem, 4vw, 3rem) clamp(1rem, 2.5vw, 2rem); margin: clamp(1.5rem, 4vw, 3rem) 0 0; padding: 0; list-style: none; }
 .menu h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }

@@ -1,4 +1,4 @@
-// Asks whether visits may be counted and, only after a yes, counts page views and clicks on App Store and TestFlight
+// Asks whether visits may be counted and, only after a yes, counts page views and clicks on App Store
 // links with GoatCounter. Before a yes, and after a no, it sends nothing and reads nothing about the visitor. The answer
 // is the one thing the site stores in the browser. The build adds this and the question to a page only once
 // website/_data/counter.json names the counter's host (docs/marketing/website.md, Ask before counting).
@@ -86,7 +86,7 @@
         }
     };
 
-    const events = { "apps.apple.com": "app-store", "testflight.apple.com": "testflight" };
+    const events = { "apps.apple.com": "app-store" };
     const countClick = event => {
         const link = event.target.closest("a[href]");
         const name = link && events[link.hostname];
