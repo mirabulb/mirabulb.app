@@ -36,12 +36,8 @@
     <link rel="canonical" href="https://mirabulb.app/de/">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
-    <link rel="stylesheet" href="/css/home.css">
-    <script src="/js/bulbs.js" defer></script>
-    <script src="/js/patterns.js" defer></script>
-    <script src="/js/lights.js" defer></script>
-    <script src="/js/stills.js" defer></script>
-    <script src="/js/videos.js" defer></script>
+    <link rel="stylesheet" href="/css/design.css">
+    <link rel="stylesheet" href="/css/one-day.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -75,6 +71,7 @@
         ]
     }
     </script>
+    <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
@@ -117,114 +114,51 @@
         <p data-reply="yes" tabindex="-1">Danke. Deine Besuche werden ab jetzt gezählt. <a href="/de/privacy/#visits">Ändern</a></p>
         <p data-reply="no" tabindex="-1">Okay, deine Besuche werden nicht gezählt. <a href="/de/privacy/#visits">Ändern</a></p>
     </section>
-    <main id="main" class="home">
-        <section class="hero" data-lights="switch" aria-labelledby="hero-title">
-            <canvas class="hero-lights" data-lights-label role="img" aria-label="Eine Lichterkette mit warmweißen Kerzenbirnen"></canvas>
-            <div class="hero-inner">
-                <div class="pitch" data-part="pitch">
-                    <h1 id="hero-title">Ein kleines Wunder am oberen Rand deines Bildschirms.</h1>
-                    <p class="sub">Mirabulb ist eine Menüleisten-App für macOS, die echt wirkende Festtagslichter oben an jedes Mac-Display hängt.</p>
-                    <details class="cta start"><summary class="button">Mirabulb testen</summary><div class="ways"><a class="button" href="/de/beta/">Kostenlose Beta testen</a><a class="button quiet" href="#film">So sieht es auf dem Mac aus</a></div></details>
-                    <p class="fine"><span>Über TestFlight von Apple</span> <span>macOS 15 Sequoia oder neuer</span></p>
-                </div>
-                <div class="controls" data-label-pause="Pause" data-label-play="Start" data-label-steady="Ruhig" hidden>
-                    <div class="choices">
-                        <button type="button" class="pause">Pause</button>
-                        <button type="button" class="shuffle">Zufällig</button>
-                        <fieldset class="picks"><legend>Look wählen</legend></fieldset>
-                    </div>
-                    <p class="now"></p>
-                    <span class="visually-hidden" role="status"></span>
-                </div>
+    <main id="main" class="day">
+        <section class="screen" aria-labelledby="title" data-plays>
+            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Video: Lichter am oberen Rand eines Mac-Bildschirms wechseln von Warmweiß zu Holly, Candy Cane und dann Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+            <div class="words">
+                <h1 id="title">Eine Lichterkette für den oberen Rand deines Mac-Bildschirms</h1>
+                <p class="lede">Sie hängen da, während du arbeitest, und deine Klicks gehen einfach hindurch.</p>
+                <a class="button" href="/de/beta/">Kostenlose Beta testen</a>
+                <p class="fine">Über TestFlight von Apple</p>
             </div>
+            <button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button>
         </section>
-        <section id="film" class="chapter film" aria-labelledby="film-title">
-            <div class="side"><p class="when">20 Sekunden</p><h2 id="film-title">So sieht es auf dem Mac aus</h2></div>
-            <div class="story" data-plays>
-                <div class="tour-frame">
-                    <video class="tour" src="/media/tour.mp4" data-silent="/media/tour-silent.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="Eine 20-sekündige Tour durch Mirabulb auf dem Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
-                </div>
-                <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Tour anhalten" data-label-play="Tour abspielen" hidden>Tour anhalten</button><button type="button" class="with-sound" hidden>Mit Ton abspielen</button></div>
-                <p class="fine">Mit Musik und einer englischen KI-Stimme; Untertitel findest du im Player.</p>
+        <h2 class="heading">Ein Tag unter den Lichtern</h2>
+        <ol class="hours">
+            <li><p class="time"><time datetime="09:00">9 Uhr</time></p> <div class="hour"> <h3>Öffnen, und sie hängen</h3> <p>Die Lichter hängen, sobald Mirabulb geöffnet ist. Klicke auf die kleine Birne in der Menüleiste, um ein anderes Thema zu wählen. Kein Account, keine besonderen Berechtigungen.</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="Das schnelle Menü: Lights und Brightness, sechs Themen, drei Dichten, Bulb size und Pattern" width="680" height="1088" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="Das schnelle Menü: Lights und Brightness, sechs Themen, drei Dichten, Bulb size und Pattern" width="680" height="1088" loading="lazy" decoding="async"></div> </div></li>
+            <li><p class="time"><time datetime="11:30">11:30 Uhr</time></p> <div class="hour"> <h3>Arbeite einfach weiter</h3> <p>Klicks landen im Fenster darunter, und die Lichter nehmen deiner App nie den Fokus. Birnen nahe dem Zeiger werden durchsichtig, damit du an die Symbolleiste dahinter kommst.</p> <img class="wide" src="/media/see-through-near.jpg" alt="Lichter über einem Arbeitsfenster; die Birnen nahe dem Zeiger sind durchsichtig" width="1920" height="1080" loading="lazy" decoding="async"> </div></li>
+            <li><p class="time"><time datetime="14:00">14 Uhr</time></p> <div class="hour"> <h3>Für einen Anruf ausschalten</h3> <p>Beim Teilen des Bildschirms sind die Lichter zu sehen. Klicke bei gedrückter Wahltaste auf die Birne, und sie sind aus; noch einmal, und sie sind wieder da.</p> </div></li>
+            <li><p class="time"><time datetime="16:00">16 Uhr</time></p> <div class="hour"> <h3>Schließ ein zweites Display an</h3> <p>Die Lichter hängen auf jedem Display und in jedem Space. Willst du sie nur auf einem Bildschirm, wähle ihn in Settings.</p> <img class="wide" src="/media/displays.webp" alt="Zwei Displays nebeneinander, jedes mit einer warmweißen Lichterkette am oberen Rand" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
+            <li><p class="time"><time datetime="20:00">20 Uhr</time></p> <div class="hour"> <h3>Schau einen Film</h3> <p>Über einer Vollbild-App bleiben die Lichter ruhig. Wähle <strong>Hide</strong>, und sie verschwinden, bis du fertig bist.</p> </div></li>
+            <li><p class="time"><time datetime="21:00">21 Uhr</time></p> <div class="hour"> <h3>Lass sie am Abend dunkler werden</h3> <p>Schalte <strong>Dim in the evening</strong> ein, und die Lichter werden um 21 Uhr dunkler und um 7 Uhr wieder heller, oder zu den Zeiten, die du festlegst.</p> </div></li>
+        </ol>
+        <section class="moves" id="film" aria-labelledby="moves-title" data-plays>
+            <h2 id="moves-title" class="heading">Und dann spiel mit ihnen</h2>
+            <div class="clips">
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/twinkle-steady.mp4" poster="/media/twinkle-steady.jpg" width="1280" height="720" aria-label="Video: Warmweiße Lichter leuchten ruhig an einem Mac-Bildschirm und beginnen dann zu funkeln"></video></div><figcaption><h3>Elf Muster</h3><p>Von Steady, das sich nie bewegt, bis Twinkle und Chase. Keine Birne blinkt öfter als zweimal pro Sekunde.</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" aria-label="Video: Warmweiße Birnen gleiten an der Kette auseinander, wenn der Zeiger vorbeikommt"></video></div><figcaption><h3>Slide</h3><p>Birnen rücken an der Kette auseinander und lassen um den Zeiger eine Lücke.</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" aria-label="Video: Rote und grüne Birnen schwingen dem Zeiger aus dem Weg und kommen dann zur Ruhe"></video></div><figcaption><h3>Swing</h3><p>Birnen weichen dem Zeiger aus, die Kette schwingt mit, und alles kommt wieder zur Ruhe.</p></figcaption></figure>
             </div>
+            <button type="button" class="clips-pause pause" data-label-pause="Videos anhalten" data-label-play="Videos abspielen" hidden>Videos anhalten</button>
+            <p class="fine">Swing, Slide und die meisten Muster gehören zur einmaligen Freischaltung. Eine Minute lang kann sie jeder ausprobieren.</p>
         </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">Die ganze Saison</p><h2 id="calm-title">Ruhig genug zum Arbeiten</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through-near.jpg" alt="Birnen nahe dem Zeiger werden über einem Arbeitsfenster durchsichtig" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Klicks gehen hindurch</strong><span>Klicks landen direkt im Fenster darunter.</span></li>
-                    <li><strong>Nimmt nie den Fokus</strong><span>Deine Tastatur bleibt in der App, die du gerade nutzt.</span></li>
-                    <li><strong>Durchsichtig</strong><span>Birnen nahe dem Zeiger werden blasser, damit Symbolleisten gut erreichbar bleiben.</span></li>
-                    <li><strong>Ruhig, wenn du willst</strong><span>Steady stoppt das Funkeln. Mit „Bewegung reduzieren“ bewegt sich nichts.</span></li>
-                </ul>
-                <p class="honest">Die Lichter sind bei der Bildschirmfreigabe zu sehen. Klicke mit gedrückter Wahltaste auf die Birne in der Menüleiste, um sie vor einem Anruf auszuschalten.</p>
-                <p class="private">Kein Konto. Kein Tracking. Keine besonderen Berechtigungen. Standardmäßig verlässt nichts deinen Mac. <a href="/de/privacy/">Datenschutzerklärung</a></p>
-            </div>
+        <section class="season" aria-labelledby="season-title">
+            <h2 id="season-title" class="heading">Eine Kette für jede Zeit der Saison</h2>
+            <p>Kürbisse, Fledermäuse und Geister für den Oktober. Warmweiß, Holly und Candy Cane für den Winter. Gold and Silver für Neujahr. Insgesamt zwölf Themen, acht Birnenformen und elf Muster.</p>
+            <ul class="strings">
+                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Orange Kürbislaternen-Birnen an einer grünen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
+                <li><img src="/media/shelf-holly.webp" alt="Rote und grüne Kerzenbirnen an einer grünen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
+                <li><img src="/media/shelf-candy-cane.webp" alt="Rote und weiße Kugelbirnen an einer weißen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
+                <li><img src="/media/shelf-gold-and-silver.webp" alt="Goldene und silberne Kugelbirnen an einer schwarzen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
+            </ul>
         </section>
-        <section class="chapter" aria-labelledby="way-title">
-            <div class="side"><p class="when">Nahe am Zeiger</p><h2 id="way-title">Oder sie machen Platz</h2></div>
-            <div class="story" data-plays>
-                <div class="pair">
-                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Ein Clip ohne Ton: Birnen gleiten an der Kette auseinander, wenn der Zeiger vorbeikommt"></video><figcaption>Slide: Die Birnen rücken an der Kette auseinander.</figcaption></figure>
-                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Ein Clip ohne Ton: Birnen schwingen dem Zeiger aus dem Weg"></video><figcaption>Swing: Die Birnen weichen aus und pendeln sich wieder ein.</figcaption></figure>
-                </div>
-                <button type="button" class="clips-pause pause" data-label-pause="Clips anhalten" data-label-play="Clips abspielen" hidden>Clips anhalten</button>
-                <p class="fine">Ab Version 1.4 kommen Swing und Slide mit der einmaligen Freischaltung. See Through ist kostenlos.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="looks-title">
-            <div class="side"><p class="when">Acht Looks</p><h2 id="looks-title">Looks von Halloween bis Silvester</h2></div>
-            <div class="story">
-                <div class="looks-grid seasons">
-                    <figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm: warmweiße Kerzenbirnen an einer grünen Kette"></canvas><figcaption>Classic Warm</figcaption></figure>
-                    <figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly: rote und grüne Kerzenbirnen an einer grünen Kette"></canvas><figcaption>Holly</figcaption></figure>
-                    <figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane: rote und weiße Kugelbirnen an einer weißen Kette"></canvas><figcaption>Candy Cane</figcaption></figure>
-                    <figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue: kaltweiße und blaue Kerzenbirnen an einer weißen Lichterkette"></canvas><figcaption>Icy Blue</figcaption></figure>
-                    <figure><canvas class="still" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver: goldene und silberne Kugelbirnen an einer schwarzen Lichterkette"></canvas><figcaption>Gold and Silver</figcaption></figure>
-                    <figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: orange Kürbislaternen-Birnen an einer grünen Lichterkette"></canvas><figcaption>Pumpkin Patch</figcaption></figure>
-                    <figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: lila und orange Fledermausbirnen an einer schwarzen Lichterkette"></canvas><figcaption>Bats</figcaption></figure>
-                    <figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: fliederfarbene und limettengrüne Geisterbirnen an einer schwarzen Lichterkette"></canvas><figcaption>Ghosts</figcaption></figure>
-                </div>
-                <p>Holly und Candy Cane für Dezember, Gold und Silber für Silvester und Kürbisse, Fledermäuse und Geister für Oktober. <a href="/christmas/">Weihnachtslichter für deinen Mac</a></p>
-                <p class="fine">Im Mac App Store wird Classic Warm kostenlos sein, die anderen Looks kommen mit der einmaligen Freischaltung. Die Halloween-Looks sind den ganzen Oktober kostenlos.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="panel-title">
-            <div class="side"><p class="when">In deiner Menüleiste</p><h2 id="panel-title">Mit einem Klick geändert</h2></div>
-            <div class="story quick">
-                <div class="panel-shot"><span class="for-light"><img src="/media/quick-panel-light.webp" alt="Das Mirabulb-Menü unter der Menüleiste: Schalter für die Lichter, Helligkeit, sechs Designs, drei Dichten und das Muster" width="340" height="544" loading="lazy" decoding="async"></span><span class="for-dark"><img src="/media/quick-panel-dark.webp" alt="Das Mirabulb-Menü unter der Menüleiste: Schalter für die Lichter, Helligkeit, sechs Designs, drei Dichten und das Muster" width="340" height="544" loading="lazy" decoding="async"></span></div>
-                <ul class="calm">
-                    <li><strong>Auf die Birne klicken</strong><span>Wähle ein Design, wie viele Birnen hängen und wie sie funkeln.</span></li>
-                    <li><strong>Mit gedrückter Wahltaste klicken</strong><span>Die Lichter gehen sofort aus und beim nächsten Mal wieder an.</span></li>
-                    <li><strong>Einstellungen öffnen</strong><span>Forme die Lichterkette, wähle die Displays und dimme die Abende.</span></li>
-                </ul>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="yours-title">
-            <div class="side"><p class="when">In den Einstellungen</p><h2 id="yours-title">Häng sie auf deine Art auf</h2></div>
-            <div class="story">
-                <div class="pair">
-                    <figure><img class="shot" src="/media/colors.webp" alt="Drei Ketten mit Kerzenbirnen: Warmweiß, Blau und bunt" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Eine Farbe, viele oder Warmweiß</figcaption></figure>
-                    <figure><img class="shot" src="/media/shapes.webp" alt="Fünf Ketten mit verschiedenen Birnen, darunter Kugeln, Kerzen und Sterne" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Kugeln, Kerzen, Sterne und mehr, mit der Freischaltung</figcaption></figure>
-                    <figure><img class="shot" src="/media/displays.webp" alt="Zwei Displays nebeneinander, jedes mit eigener warmweißer Lichterkette" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Auf jedem Display, das du nutzt</figcaption></figure>
-                </div>
-            </div>
-        </section>
-        <section class="chapter faq" aria-labelledby="faq-title">
-            <div class="side"><h2 id="faq-title">Bevor du sie aufhängst</h2></div>
-            <div class="story">
-                <details open><summary>Was kostet es?</summary><p>Die Beta ist kostenlos. Im Mac App Store kannst du Mirabulb kostenlos ausprobieren, und ein einziger Kauf schaltet alle Looks frei. Kein Abo.</p></details>
-                <details><summary>Ist das ein Hintergrundbild oder ein Bildschirmschoner?</summary><p>Weder noch. Die Lichter hängen über deinen Fenstern am oberen Bildschirmrand, während du arbeitest, und Klicks gehen einfach hindurch.</p></details>
-                <details><summary>Ich nutze „Bewegung reduzieren“. Bewegen sich die Lichter?</summary><p>Nein. Mit „Bewegung reduzieren“ bleiben die Lichter ruhig. Und keine Birne blinkt je öfter als zweimal pro Sekunde.</p></details>
-                <details><summary>Funktioniert es mit mehreren Displays?</summary><p>Ja. Die Lichter hängen auf jedem Display und in jedem Space, direkt unter der Menüleiste, und du wählst, welche Displays sie bekommen.</p></details>
-                <details><summary>Wann kann ich es bekommen?</summary><p>Du kannst jetzt schon <a href="/de/beta/">die Beta testen</a>. Mirabulb kommt bald in den Mac App Store, und auf der Seite <a href="/de/updates/">Neuigkeiten</a> steht, wann es so weit ist.</p></details>
-            </div>
-        </section>
-        <section class="closing" aria-labelledby="closing-title">
-            <h2 id="closing-title">Häng sie diese Saison auf.</h2>
-            <div class="cta"><a class="button" href="/de/beta/">Kostenlose Beta testen</a></div>
-            <p class="soon">Bald im Mac App Store · <a href="/de/updates/">Neuigkeiten verfolgen</a></p>
+        <section class="end" aria-labelledby="end-title">
+            <h2 id="end-title" class="heading">Häng deine noch heute auf</h2>
+            <p>Die Beta ist kostenlos und braucht macOS 15 Sequoia oder neuer. Im Mac App Store, bald verfügbar, kannst du Mirabulb kostenlos ausprobieren; ein einziger Kauf schaltet den Rest frei. Kein Abo.</p>
+            <a class="button" href="/de/beta/">Kostenlose Beta testen</a>
+            <p class="fine">Kein Account, kein Tracking. Standardmäßig verlässt nichts deinen Mac. <a href="/de/privacy/">Datenschutz</a></p>
         </section>
     </main>
     <footer class="site-footer">

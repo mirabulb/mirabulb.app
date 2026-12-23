@@ -109,11 +109,12 @@
 .shuffle::before { content: ""; width: calc(var(--round) * 0.42); height: calc(var(--round) * 0.42); background: currentColor; mask: url("/media/shuffle.svg") center / contain no-repeat; }
 /* The ring around Pause: how far the hanging look is through its turn (lights.js). */
 .choices .pause { position: relative; }
-.pause.counting::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(var(--candlelight) calc(var(--turn, 0) * 1turn), transparent 0); mask: radial-gradient(farthest-side, transparent calc(100% - 0.1875rem), #000 calc(100% - 0.125rem)); }
+.pause.counting::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(var(--candlelight) calc(var(--turn, 0) * 1turn), transparent 0); mask: radial-gradient(farthest-side, transparent calc(100% - 0.125rem), #000 calc(100% - 0.0625rem)); opacity: 0.4; transition: opacity 0.3s; }
+.choices .pause:hover::after, .choices .pause:focus-visible::after { opacity: 1; }
 .now { margin: 0; font-size: 0.875rem; font-weight: 500; }
 .hint { font-size: 0.8125rem; color: var(--on-stage-muted); margin: 0; }
 @media (hover: none) { .hint { display: none; } }
-@media (prefers-contrast: more) { .hero .sub, .hero .fine, .hint { color: var(--on-stage); } .seg { border-color: var(--on-stage); } }
+@media (prefers-contrast: more) { .hero .sub, .hero .fine, .hint { color: var(--on-stage); } .seg { border-color: var(--on-stage); } .pause.counting::after { opacity: 1; } }
 /* Narrow: the actions stack at the left, level with the two rows of looks. */
 @media (max-width: 640px) {
     .choices:not(.few) { grid-template-columns: var(--round) auto; }

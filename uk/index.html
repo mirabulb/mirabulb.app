@@ -36,12 +36,8 @@
     <link rel="canonical" href="https://mirabulb.app/uk/">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
-    <link rel="stylesheet" href="/css/home.css">
-    <script src="/js/bulbs.js" defer></script>
-    <script src="/js/patterns.js" defer></script>
-    <script src="/js/lights.js" defer></script>
-    <script src="/js/stills.js" defer></script>
-    <script src="/js/videos.js" defer></script>
+    <link rel="stylesheet" href="/css/design.css">
+    <link rel="stylesheet" href="/css/one-day.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -75,6 +71,7 @@
         ]
     }
     </script>
+    <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
@@ -117,114 +114,51 @@
         <p data-reply="yes" tabindex="-1">Дякуємо. Відтепер ваші відвідування рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
         <p data-reply="no" tabindex="-1">Гаразд, ваші відвідування не рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
     </section>
-    <main id="main" class="home">
-        <section class="hero" data-lights="switch" aria-labelledby="hero-title">
-            <canvas class="hero-lights" data-lights-label role="img" aria-label="Гірлянда з теплих білих лампочок-свічок"></canvas>
-            <div class="hero-inner">
-                <div class="pitch" data-part="pitch">
-                    <h1 id="hero-title">Маленьке диво вгорі вашого екрана.</h1>
-                    <p class="sub">Mirabulb — це програма для рядка меню macOS, що вішає реалістичні святкові вогники вгорі кожного дисплея Mac.</p>
-                    <details class="cta start"><summary class="button">Спробувати Mirabulb</summary><div class="ways"><a class="button" href="/uk/beta/">Спробувати безкоштовну бету</a><a class="button quiet" href="#film">Як це виглядає на Mac</a></div></details>
-                    <p class="fine"><span>Через TestFlight від Apple</span> <span>macOS 15 Sequoia або новішої</span></p>
-                </div>
-                <div class="controls" data-label-pause="Пауза" data-label-play="Пуск" data-label-steady="Рівний" hidden>
-                    <div class="choices">
-                        <button type="button" class="pause">Пауза</button>
-                        <button type="button" class="shuffle">Навмання</button>
-                        <fieldset class="picks"><legend>Виберіть вигляд</legend></fieldset>
-                    </div>
-                    <p class="now"></p>
-                    <span class="visually-hidden" role="status"></span>
-                </div>
+    <main id="main" class="day">
+        <section class="screen" aria-labelledby="title" data-plays>
+            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Відео: святкові вогники вгорі екрана Mac змінюються з теплих білих на Holly, Candy Cane, а потім Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+            <div class="words">
+                <h1 id="title">Святкові вогники вгорі екрана вашого Mac</h1>
+                <p class="lede">Вони висять, поки ви працюєте, а ваші кліки проходять крізь них.</p>
+                <a class="button" href="/uk/beta/">Спробувати безкоштовну бету</a>
+                <p class="fine">Через TestFlight від Apple</p>
             </div>
+            <button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button>
         </section>
-        <section id="film" class="chapter film" aria-labelledby="film-title">
-            <div class="side"><p class="when">20 секунд</p><h2 id="film-title">Як це виглядає на Mac</h2></div>
-            <div class="story" data-plays>
-                <div class="tour-frame">
-                    <video class="tour" src="/media/tour.mp4" data-silent="/media/tour-silent.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="20-секундний огляд Mirabulb на Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
-                </div>
-                <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Призупинити огляд" data-label-play="Переглянути огляд" hidden>Призупинити огляд</button><button type="button" class="with-sound" hidden>Відтворити зі звуком</button></div>
-                <p class="fine">З музикою та англійським голосом ШІ; субтитри є в програвачі.</p>
+        <h2 class="heading">Один день під вогниками</h2>
+        <ol class="hours">
+            <li><p class="time"><time datetime="09:00">9:00</time></p> <div class="hour"> <h3>Відкрийте, і вони вже висять</h3> <p>Вогники з’являються, щойно відкриється Mirabulb. Клацніть маленьку лампочку в рядку меню, щоб вибрати іншу тему. Без облікового запису й особливих дозволів.</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="Швидка панель: Lights і Brightness, шість тем, три варіанти густоти, Bulb size і Pattern" width="680" height="1088" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="Швидка панель: Lights і Brightness, шість тем, три варіанти густоти, Bulb size і Pattern" width="680" height="1088" loading="lazy" decoding="async"></div> </div></li>
+            <li><p class="time"><time datetime="11:30">11:30</time></p> <div class="hour"> <h3>Працюйте просто крізь них</h3> <p>Кліки потрапляють у вікно під вогниками, і вони ніколи не забирають фокус у вашої програми. Лампочки біля вказівника стають прозорими, тож ви дістанетеся до панелі інструментів за ними.</p> <img class="wide" src="/media/see-through-near.jpg" alt="Вогники над робочим вікном; лампочки біля вказівника стали прозорими" width="1920" height="1080" loading="lazy" decoding="async"> </div></li>
+            <li><p class="time"><time datetime="14:00">14:00</time></p> <div class="hour"> <h3>Вимкніть їх на час дзвінка</h3> <p>Під час демонстрації екрана вогники видно. Клацніть лампочку з Option, і вони згаснуть; клацніть так ще раз, і вони повернуться.</p> </div></li>
+            <li><p class="time"><time datetime="16:00">16:00</time></p> <div class="hour"> <h3>Під’єднайте другий дисплей</h3> <p>Вогники висять на кожному дисплеї та в кожному просторі. Якщо вони потрібні лише на одному екрані, виберіть його в Settings.</p> <img class="wide" src="/media/displays.webp" alt="Два дисплеї поруч, угорі кожного гірлянда теплих білих вогників" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
+            <li><p class="time"><time datetime="20:00">20:00</time></p> <div class="hour"> <h3>Подивіться фільм</h3> <p>Над програмою на весь екран вогники не рухаються. Виберіть <strong>Hide</strong>, і вони зникнуть, доки ви не закінчите.</p> </div></li>
+            <li><p class="time"><time datetime="21:00">21:00</time></p> <div class="hour"> <h3>Хай увечері вони тьмяніють</h3> <p>Увімкніть <strong>Dim in the evening</strong>, і о 21:00 вогники потьмяніють, а о 7:00 знову стануть яскравими, або в той час, який ви задасте.</p> </div></li>
+        </ol>
+        <section class="moves" id="film" aria-labelledby="moves-title" data-plays>
+            <h2 id="moves-title" class="heading">А потім пограйтеся з ними</h2>
+            <div class="clips">
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/twinkle-steady.mp4" poster="/media/twinkle-steady.jpg" width="1280" height="720" aria-label="Відео: теплі білі вогники рівно світять на екрані Mac, а потім починають мерехтіти"></video></div><figcaption><h3>Одинадцять візерунків</h3><p>Від Steady, який ніколи не рухається, до Twinkle і Chase. Жодна лампочка не блимає частіше ніж двічі на секунду.</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" aria-label="Відео: теплі білі лампочки розсуваються вздовж гірлянди, коли повз проходить вказівник"></video></div><figcaption><h3>Slide</h3><p>Лампочки розсуваються вздовж гірлянди й лишають проміжок навколо вказівника.</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" aria-label="Відео: червоні й зелені лампочки відхитуються від вказівника, а потім заспокоюються"></video></div><figcaption><h3>Swing</h3><p>Лампочки відхиляються від вказівника, гірлянда гойдається з ними, і все знову заспокоюється.</p></figcaption></figure>
             </div>
+            <button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button>
+            <p class="fine">Swing, Slide і більшість візерунків входять до одноразового розблокування. Будь-хто може спробувати їх протягом хвилини.</p>
         </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">Увесь сезон</p><h2 id="calm-title">Досить спокійно для роботи</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through-near.jpg" alt="Лампочки біля вказівника стають прозорими над робочим вікном" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Кліки проходять крізь</strong><span>Кліки йдуть просто у вікно під вогниками.</span></li>
-                    <li><strong>Ніколи не забирає фокус</strong><span>Клавіатура лишається в програмі, якою ви користуєтеся.</span></li>
-                    <li><strong>Прозорість</strong><span>Лампочки біля вказівника тьмяніють, тож панелі інструментів легко досягти.</span></li>
-                    <li><strong>Нерухомі, коли треба</strong><span>Steady зупиняє мерехтіння. Зі «Зменшенням руху» не рухається ніщо.</span></li>
-                </ul>
-                <p class="honest">Вогники видно під час спільного доступу до екрана. Перед дзвінком клацніть лампочку на смузі меню, утримуючи Option, щоб їх вимкнути.</p>
-                <p class="private">Без облікового запису. Без стеження. Без особливих дозволів. За замовчуванням ніщо не залишає ваш Mac. <a href="/uk/privacy/">Політика конфіденційності</a></p>
-            </div>
+        <section class="season" aria-labelledby="season-title">
+            <h2 id="season-title" class="heading">Гірлянда для кожної пори свят</h2>
+            <p>Гарбузи, кажани й привиди на жовтень. Тепле біле світло, Holly і Candy Cane на зиму. Gold and Silver на Новий рік. Загалом дванадцять тем, вісім форм лампочок і одинадцять візерунків.</p>
+            <ul class="strings">
+                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Помаранчеві лампочки-гарбузи на зеленому дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
+                <li><img src="/media/shelf-holly.webp" alt="Червоні й зелені лампочки-свічки на зеленому дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
+                <li><img src="/media/shelf-candy-cane.webp" alt="Червоні й білі круглі лампочки на білому дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
+                <li><img src="/media/shelf-gold-and-silver.webp" alt="Золоті й срібні круглі лампочки на чорному дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
+            </ul>
         </section>
-        <section class="chapter" aria-labelledby="way-title">
-            <div class="side"><p class="when">Біля вказівника</p><h2 id="way-title">Або розступаються</h2></div>
-            <div class="story" data-plays>
-                <div class="pair">
-                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Кліп без звуку: лампочки розсуваються вздовж гірлянди, коли повз проходить вказівник"></video><figcaption>Slide: лампочки розсуваються вздовж гірлянди.</figcaption></figure>
-                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Кліп без звуку: лампочки відхиляються, даючи дорогу вказівнику"></video><figcaption>Swing: лампочки відхиляються, а потім заспокоюються.</figcaption></figure>
-                </div>
-                <button type="button" class="clips-pause pause" data-label-pause="Призупинити кліпи" data-label-play="Відтворити кліпи" hidden>Призупинити кліпи</button>
-                <p class="fine">Від версії 1.4 Swing і Slide відкриває одноразова покупка. See Through безкоштовний.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="looks-title">
-            <div class="side"><p class="when">Вісім виглядів</p><h2 id="looks-title">Вигляди від Гелловіну до Нового року</h2></div>
-            <div class="story">
-                <div class="looks-grid seasons">
-                    <figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm: теплі білі лампочки-свічки на зеленому дроті"></canvas><figcaption>Classic Warm</figcaption></figure>
-                    <figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly: червоні й зелені лампочки-свічки на зеленому дроті"></canvas><figcaption>Holly</figcaption></figure>
-                    <figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane: червоні й білі кулясті лампочки на білому дроті"></canvas><figcaption>Candy Cane</figcaption></figure>
-                    <figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue: холодно-білі й сині лампочки-свічки на білому дроті"></canvas><figcaption>Icy Blue</figcaption></figure>
-                    <figure><canvas class="still" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver: золоті й срібні кулясті лампочки на чорному дроті"></canvas><figcaption>Gold and Silver</figcaption></figure>
-                    <figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: помаранчеві лампочки-гарбузи на зеленому дроті"></canvas><figcaption>Pumpkin Patch</figcaption></figure>
-                    <figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: фіолетові й помаранчеві лампочки-кажани на чорному дроті"></canvas><figcaption>Bats</figcaption></figure>
-                    <figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: бузкові й салатові лампочки-привиди на чорному дроті"></canvas><figcaption>Ghosts</figcaption></figure>
-                </div>
-                <p>Holly і Candy Cane для грудня, золото й срібло для новорічної ночі, а гарбузи, кажани й привиди для жовтня. <a href="/christmas/">Різдвяні вогники для вашого Mac</a></p>
-                <p class="fine">У Mac App Store вигляд Classic Warm буде безкоштовним, а решту відкриє одноразова покупка. Гелловінські вигляди безкоштовні весь жовтень.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="panel-title">
-            <div class="side"><p class="when">У рядку меню</p><h2 id="panel-title">Зміна одним клацанням</h2></div>
-            <div class="story quick">
-                <div class="panel-shot"><span class="for-light"><img src="/media/quick-panel-light.webp" alt="Панель Mirabulb під рядком меню: перемикач вогників, яскравість, шість тем, три щільності та візерунок" width="340" height="544" loading="lazy" decoding="async"></span><span class="for-dark"><img src="/media/quick-panel-dark.webp" alt="Панель Mirabulb під рядком меню: перемикач вогників, яскравість, шість тем, три щільності та візерунок" width="340" height="544" loading="lazy" decoding="async"></span></div>
-                <ul class="calm">
-                    <li><strong>Клацніть лампочку</strong><span>Виберіть тему, кількість лампочок і те, як вони мерехтять.</span></li>
-                    <li><strong>Клацніть з Option</strong><span>Вогники одразу вимкнуться, а наступного разу ввімкнуться.</span></li>
-                    <li><strong>Відкрийте параметри</strong><span>Змініть форму гірлянди, виберіть дисплеї та приглушіть вечори.</span></li>
-                </ul>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="yours-title">
-            <div class="side"><p class="when">У параметрах</p><h2 id="yours-title">Розвісьте їх по-своєму</h2></div>
-            <div class="story">
-                <div class="pair">
-                    <figure><img class="shot" src="/media/colors.webp" alt="Три гірлянди з лампочками-свічками: тепла біла, синя й різнобарвна" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Один колір, багато або тепле біле світло</figcaption></figure>
-                    <figure><img class="shot" src="/media/shapes.webp" alt="П’ять гірлянд із різними лампочками, серед них кулі, свічки й зірки" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Кулі, свічки, зірки та інші, з розблокуванням</figcaption></figure>
-                    <figure><img class="shot" src="/media/displays.webp" alt="Два дисплеї поруч, на кожному своя гірлянда теплого білого світла" width="1280" height="640" loading="lazy" decoding="async"><figcaption>На кожному вашому дисплеї</figcaption></figure>
-                </div>
-            </div>
-        </section>
-        <section class="chapter faq" aria-labelledby="faq-title">
-            <div class="side"><h2 id="faq-title">Перш ніж їх повісити</h2></div>
-            <div class="story">
-                <details open><summary>Скільки це коштує?</summary><p>Бета безкоштовна. У Mac App Store Mirabulb можна буде спробувати безкоштовно, а одна покупка відкриє всі вигляди. Без підписки.</p></details>
-                <details><summary>Це шпалери чи заставка?</summary><p>Ні те, ні інше. Вогники висять над вашими вікнами вгорі екрана, поки ви працюєте, а кліки проходять крізь них.</p></details>
-                <details><summary>Я користуюся «Зменшенням руху». Вогники рухатимуться?</summary><p>Ні. Коли «Зменшення руху» ввімкнено, вогники світять нерухомо. І жодна лампочка ніколи не блимає частіше ніж двічі на секунду.</p></details>
-                <details><summary>Чи працює він із кількома дисплеями?</summary><p>Так. Вогники висять на кожному дисплеї й у кожному Space, одразу під смугою меню, а ви обираєте, на яких дисплеях вони будуть.</p></details>
-                <details><summary>Коли я зможу його отримати?</summary><p>Уже зараз можна <a href="/uk/beta/">спробувати бету</a> на Mac. Mirabulb незабаром з’явиться в Mac App Store, а сторінка <a href="/uk/updates/">Оновлення</a> повідомить, коли саме.</p></details>
-            </div>
-        </section>
-        <section class="closing" aria-labelledby="closing-title">
-            <h2 id="closing-title">Повісьте їх цього сезону.</h2>
-            <div class="cta"><a class="button" href="/uk/beta/">Спробувати безкоштовну бету</a></div>
-            <p class="soon">Незабаром у Mac App Store · <a href="/uk/updates/">Стежити за оновленнями</a></p>
+        <section class="end" aria-labelledby="end-title">
+            <h2 id="end-title" class="heading">Повісьте свої вже сьогодні</h2>
+            <p>Бета безкоштовна й потребує macOS 15 Sequoia або новішої версії. У Mac App Store, куди Mirabulb незабаром потрапить, його можна буде спробувати безкоштовно, а одна покупка відкриє решту. Без підписки.</p>
+            <a class="button" href="/uk/beta/">Спробувати безкоштовну бету</a>
+            <p class="fine">Без облікового запису й без відстеження. За замовчуванням ніщо не залишає ваш Mac. <a href="/uk/privacy/">Політика приватності</a></p>
         </section>
     </main>
     <footer class="site-footer">

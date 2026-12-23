@@ -1,0 +1,9 @@
+/* What this design changes on every page, its home page included. Loaded after site.css, whose colours it keeps. */
+
+/* The header and footer stand on the same centre line as the day. */
+.site-header { border-bottom: 0; }
+.site-footer { justify-content: center; text-align: center; }
+.site-footer p { width: 100%; }
+
+.button,
+.signup .button { border-radius: 999px; }

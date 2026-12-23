@@ -7,12 +7,12 @@
     <description>Notes on making Mirabulb, holiday lights for the Mac.</description>
     <language>en</language>
     <item>
-      <title>Why I made Mirabulb</title>
+      <title>Why I made Mirabulb, holiday lights for the Mac</title>
       <link>https://mirabulb.app/blog/why-mirabulb/</link>
       <guid>https://mirabulb.app/blog/why-mirabulb/</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
       <category>Story</category>
-      <description>A string of holiday lights for the top of your Mac’s screen, calm enough to leave on while you work.</description>
+      <description>A string of glass bulbs for the top of your Mac’s screen, calm enough to leave on while you work, and private by default.</description>
     </item>
     <item>
       <title>Get started with Mirabulb in a minute</title>
@@ -20,7 +20,7 @@
       <guid>https://mirabulb.app/blog/get-started/</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
       <category>Tutorial</category>
-      <description>Turn the lights on and off, pick a theme and find Settings, all from the bulb in your menu bar.</description>
+      <description>Change your Mac’s holiday lights, turn them off with an Option-click and find Settings, all from the bulb in your menu bar.</description>
     </item>
     <item>
       <title>Keep the lights calm while you work</title>
@@ -28,7 +28,7 @@
       <guid>https://mirabulb.app/blog/calm-while-you-work/</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
       <category>Tutorial</category>
-      <description>See-through bulbs near the pointer, a quieter evening, and steady lights over full-screen apps.</description>
+      <description>Five settings that keep your Mac’s holiday lights quiet on a work day, near the pointer, in the evening and over full-screen apps.</description>
     </item>
   </channel>
 </rss>

@@ -36,12 +36,8 @@
     <link rel="canonical" href="https://mirabulb.app/">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
-    <link rel="stylesheet" href="/css/home.css">
-    <script src="/js/bulbs.js" defer></script>
-    <script src="/js/patterns.js" defer></script>
-    <script src="/js/lights.js" defer></script>
-    <script src="/js/stills.js" defer></script>
-    <script src="/js/videos.js" defer></script>
+    <link rel="stylesheet" href="/css/design.css">
+    <link rel="stylesheet" href="/css/one-day.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -73,6 +69,7 @@
         ]
     }
     </script>
+    <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
@@ -115,145 +112,90 @@
         <p data-reply="yes" tabindex="-1">Thank you. Your visits are counted from now on. <a href="/privacy/#visits">Change this</a></p>
         <p data-reply="no" tabindex="-1">OK, your visits aren’t counted. <a href="/privacy/#visits">Change this</a></p>
     </section>
-    <main id="main" class="home">
-        <section class="hero" data-lights="switch" aria-labelledby="hero-title">
-            <canvas class="hero-lights" data-lights-label role="img" aria-label="A string of warm-white candle bulbs"></canvas>
-            <div class="hero-inner">
-                <div class="pitch" data-part="pitch">
-                    <h1 id="hero-title">A little wonder at the top of your screen.</h1>
-                    <p class="sub">Mirabulb is a macOS menu bar app that hangs real-&#8288;looking holiday lights from the top of every Mac display.</p>
-                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
-                    <p class="fine"><span>Through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
+    <main id="main" class="day">
+        <section class="screen" aria-labelledby="title" data-plays>
+            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Video: holiday lights along the top of a Mac screen change from warm white to Holly, Candy Cane, then Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+            <div class="words">
+                <h1 id="title">Holiday lights for the top of your Mac’s screen</h1>
+                <p class="lede">They hang there while you work, and your clicks go straight through.</p>
+                <a class="button" href="/beta/">Try the free beta</a>
+                <p class="fine">Through Apple’s TestFlight</p>
+            </div>
+            <button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button>
+        </section>
+        <h2 class="heading">One day under the lights</h2>
+        <ol class="hours">
+            <li>
+                <p class="time"><time datetime="09:00">9 AM</time></p>
+                <div class="hour">
+                    <h3>Open it, and they’re up</h3>
+                    <p>The lights hang as soon as Mirabulb opens. Click the small bulb in your menu bar to pick another theme. No account, and no special permissions.</p>
+                    <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="The quick panel: Lights and Brightness, six themes, three densities, Bulb size and Pattern" width="680" height="1088" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="The quick panel: Lights and Brightness, six themes, three densities, Bulb size and Pattern" width="680" height="1088" loading="lazy" decoding="async"></div>
                 </div>
-                <template data-version="b" data-for="pitch">
-                    <h1 id="hero-title">Holiday lights, calm enough for work.</h1>
-                    <p class="sub">Mirabulb hangs them from the top of your Mac’s screen. Clicks go straight through, and it never takes focus.</p>
-                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
-                    <p class="fine"><span>Through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
-                </template>
-                <template data-version="c" data-for="pitch">
-                    <h1 id="hero-title">Hang the lights on your Mac.</h1>
-                    <p class="sub">Mirabulb is a menu bar app that hangs real-&#8288;looking holiday lights from the top of every display.</p>
-                    <div class="cta"><a class="button" href="/beta/">Get the free beta</a></div>
-                    <p class="fine"><span>Through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
-                </template>
-                <template data-version="d" data-for="pitch">
-                    <h1 id="hero-title">Your Mac, lit up from Halloween to New Year.</h1>
-                    <p class="sub">Holiday lights for the top of your screen: pumpkins for October, Holly and Candy Cane for December, gold and silver for New Year’s Eve.</p>
-                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
-                    <p class="fine"><span>Through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
-                </template>
-                <template data-version="e" data-for="pitch">
-                    <h1 id="hero-title">Holiday lights. No&nbsp;account, no&nbsp;tracking.</h1>
-                    <p class="sub">Mirabulb hangs real-&#8288;looking lights from the top of every Mac display. It needs no special permissions.</p>
-                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
-                    <p class="fine"><span>By default, nothing leaves your Mac</span> <span>macOS 15 Sequoia or later</span></p>
-                </template>
-                <template data-version="f" data-for="pitch">
-                    <h1 id="hero-title">A little wonder at the top of your screen.</h1>
-                    <p class="sub">Mirabulb hangs holiday lights on your Mac. Pick a look below and watch the string change.</p>
-                    <div class="cta"><a class="button" href="/beta/">Hang it on my Mac</a></div>
-                    <p class="fine"><span>Free beta through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
-                </template>
-                <script src="/js/versions.js" data-round="home-1"></script>
-                <div class="controls" data-label-pause="Pause" data-label-play="Play" data-label-steady="Steady" hidden>
-                    <div class="choices">
-                        <button type="button" class="pause">Pause</button>
-                        <button type="button" class="shuffle">Shuffle</button>
-                        <fieldset class="picks"><legend>Pick a look</legend></fieldset>
-                    </div>
-                    <p class="now"></p>
-                    <span class="visually-hidden" role="status"></span>
+            </li>
+            <li>
+                <p class="time"><time datetime="11:30">11:30 AM</time></p>
+                <div class="hour">
+                    <h3>Work right through them</h3>
+                    <p>Clicks go to the window underneath, and the lights never take focus from your app. Bulbs near the pointer turn see-through, so you can reach the toolbar behind them.</p>
+                    <img class="wide" src="/media/see-through-near.jpg" alt="Lights over a work window; the bulbs near the pointer have turned see-through" width="1920" height="1080" loading="lazy" decoding="async">
                 </div>
-            </div>
-        </section>
-        <section id="film" class="chapter film" aria-labelledby="film-title">
-            <div class="side"><p class="when">20 seconds</p><h2 id="film-title">See it on a Mac</h2></div>
-            <div class="story" data-plays>
-                <div class="tour-frame">
-                    <video class="tour" src="/media/tour.mp4" data-silent="/media/tour-silent.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="A 20-second tour of Mirabulb on a Mac"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
+            </li>
+            <li>
+                <p class="time"><time datetime="14:00">2 PM</time></p>
+                <div class="hour">
+                    <h3>Switch them off for a call</h3>
+                    <p>The lights show when you share your screen. Option-click the bulb and they’re off; Option-click again and they’re back.</p>
                 </div>
-                <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Pause the tour" data-label-play="Play the tour" hidden>Pause the tour</button><button type="button" class="with-sound" hidden>Play with sound</button></div>
-                <p class="fine">With music and an English AI voice; captions are in the player.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">All season</p><h2 id="calm-title">Calm enough for work</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through-near.jpg" alt="Bulbs near the pointer turn see-through over a work window" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>Click-through</strong><span>Clicks go straight to the window underneath.</span></li>
-                    <li><strong>Never takes focus</strong><span>Your keyboard stays in the app you’re using.</span></li>
-                    <li><strong>See-through</strong><span>Bulbs near the pointer fade, so toolbars stay easy to reach.</span></li>
-                    <li><strong>Still when you want</strong><span>Pick Steady to stop the twinkling. With Reduce Motion, nothing moves.</span></li>
-                </ul>
-                <p class="honest">The lights show in screen shares. Option-click the bulb in the menu bar to turn them off before a call.</p>
-                <p class="private">No account. No tracking. No special permissions. By default, nothing leaves your Mac. <a href="/privacy/">Privacy policy</a></p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="way-title">
-            <div class="side"><p class="when">Near the pointer</p><h2 id="way-title">Or they make way</h2></div>
-            <div class="story" data-plays>
-                <div class="pair">
-                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="A silent clip: bulbs slide apart along the string as the pointer passes"></video><figcaption>Slide: the bulbs part along the string.</figcaption></figure>
-                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="A silent clip: bulbs swing out of the pointer’s way"></video><figcaption>Swing: the bulbs lean away, then settle.</figcaption></figure>
+            </li>
+            <li>
+                <p class="time"><time datetime="16:00">4 PM</time></p>
+                <div class="hour">
+                    <h3>Plug in a second display</h3>
+                    <p>The lights hang on every display and every Space. If you’d like them on one screen only, choose it in Settings.</p>
+                    <img class="wide" src="/media/displays.webp" alt="Two displays side by side, each with a string of warm white lights along the top" width="1280" height="640" loading="lazy" decoding="async">
                 </div>
-                <button type="button" class="clips-pause pause" data-label-pause="Pause the clips" data-label-play="Play the clips" hidden>Pause the clips</button>
-                <p class="fine">From version 1.4, Swing and Slide come with the one-time unlock. See Through is free.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="looks-title">
-            <div class="side"><p class="when">Eight looks</p><h2 id="looks-title">Looks from Halloween to New Year</h2></div>
-            <div class="story">
-                <div class="looks-grid seasons">
-                    <figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm: warm white candle bulbs on a green string"></canvas><figcaption>Classic Warm</figcaption></figure>
-                    <figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly: red and green candle bulbs on a green string"></canvas><figcaption>Holly</figcaption></figure>
-                    <figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane: red and white globe bulbs on a white string"></canvas><figcaption>Candy Cane</figcaption></figure>
-                    <figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue: cool white and blue candle bulbs on a white string"></canvas><figcaption>Icy Blue</figcaption></figure>
-                    <figure><canvas class="still" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver: gold and silver globe bulbs on a black string"></canvas><figcaption>Gold and Silver</figcaption></figure>
-                    <figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch: orange jack-o’-lantern bulbs on a green string"></canvas><figcaption>Pumpkin Patch</figcaption></figure>
-                    <figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats: purple and orange bat bulbs on a black string"></canvas><figcaption>Bats</figcaption></figure>
-                    <figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts: lilac and lime-green ghost bulbs on a black string"></canvas><figcaption>Ghosts</figcaption></figure>
+            </li>
+            <li>
+                <p class="time"><time datetime="20:00">8 PM</time></p>
+                <div class="hour">
+                    <h3>Watch a film</h3>
+                    <p>Over a full-screen app the lights hold still. Choose <strong>Hide</strong> and they leave until you’re done.</p>
                 </div>
-                <p>Holly and Candy Cane for December, gold and silver for New Year’s Eve, and pumpkins, bats and ghosts for October. <a href="/christmas/">Christmas lights for your Mac</a></p>
-                <p class="fine">On the Mac App Store, Classic Warm will be free and the other looks come with the one-time unlock. The Halloween looks are free all October.</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="panel-title">
-            <div class="side"><p class="when">In your menu bar</p><h2 id="panel-title">One click to change them</h2></div>
-            <div class="story quick">
-                <div class="panel-shot"><span class="for-light"><img src="/media/quick-panel-light.webp" alt="Mirabulb’s panel under the menu bar: the Lights switch, brightness, six themes, three densities and the pattern" width="340" height="544" loading="lazy" decoding="async"></span><span class="for-dark"><img src="/media/quick-panel-dark.webp" alt="Mirabulb’s panel under the menu bar: the Lights switch, brightness, six themes, three densities and the pattern" width="340" height="544" loading="lazy" decoding="async"></span></div>
-                <ul class="calm">
-                    <li><strong>Click the bulb</strong><span>Pick a theme, how many bulbs hang and how they twinkle.</span></li>
-                    <li><strong>Option-click it</strong><span>The lights go off at once, and on again.</span></li>
-                    <li><strong>Open Settings</strong><span>Shape the string, choose the displays and dim the evenings.</span></li>
-                </ul>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="yours-title">
-            <div class="side"><p class="when">In Settings</p><h2 id="yours-title">Hang them your way</h2></div>
-            <div class="story">
-                <div class="pair">
-                    <figure><img class="shot" src="/media/colors.webp" alt="Three strings of candle bulbs: warm white, blue and multicolor" width="1280" height="640" loading="lazy" decoding="async"><figcaption>One color, many, or warm white</figcaption></figure>
-                    <figure><img class="shot" src="/media/shapes.webp" alt="Five strings of different bulbs, among them globes, candles and stars" width="1280" height="640" loading="lazy" decoding="async"><figcaption>Globes, candles, stars and more, with the unlock</figcaption></figure>
-                    <figure><img class="shot" src="/media/displays.webp" alt="Two displays side by side, each with its own string of warm-white lights" width="1280" height="640" loading="lazy" decoding="async"><figcaption>On every display you use</figcaption></figure>
+            </li>
+            <li>
+                <p class="time"><time datetime="21:00">9 PM</time></p>
+                <div class="hour">
+                    <h3>Let them dim for the evening</h3>
+                    <p>Turn on <strong>Dim in the evening</strong> and the lights go down at 9 PM and come back at 7 AM, or at the times you set.</p>
                 </div>
+            </li>
+        </ol>
+        <section class="moves" id="film" aria-labelledby="moves-title" data-plays>
+            <h2 id="moves-title" class="heading">Then play with them</h2>
+            <div class="clips">
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/twinkle-steady.mp4" poster="/media/twinkle-steady.jpg" width="1280" height="720" aria-label="Video: warm white lights shine steady along a Mac screen, then start to twinkle"></video></div><figcaption><h3>Eleven patterns</h3><p>From Steady, which never moves, to Twinkle and Chase. No bulb flashes more than twice a second.</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" aria-label="Video: warm white bulbs slide apart along the string as the pointer passes"></video></div><figcaption><h3>Slide</h3><p>Bulbs part along the string and leave a gap around the pointer.</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" aria-label="Video: red and green bulbs swing out of the pointer’s way, then settle"></video></div><figcaption><h3>Swing</h3><p>Bulbs lean away from the pointer, the string sways with them, and everything settles again.</p></figcaption></figure>
             </div>
+            <button type="button" class="clips-pause pause" data-label-pause="Pause the videos" data-label-play="Play the videos" hidden>Pause the videos</button>
+            <p class="fine">Swing, Slide and most patterns come with the one-time unlock. Anyone can try them for a minute.</p>
         </section>
-        <section class="chapter faq" aria-labelledby="faq-title">
-            <div class="side"><h2 id="faq-title">Before you hang them</h2></div>
-            <div class="story">
-                <details open><summary>What does it cost?</summary><p>The beta is free. On the Mac App Store, Mirabulb will be free to try, and one purchase unlocks every look. No subscription.</p></details>
-                <details><summary>Is it a wallpaper or a screensaver?</summary><p>Neither. The lights hang over your windows at the top of the screen while you work, and clicks pass straight through them.</p></details>
-                <details><summary>I use Reduce Motion. Will the lights move?</summary><p>No. With Reduce Motion on, the lights stay steady. And no bulb ever flashes more than twice a second.</p></details>
-                <details><summary>Does it work with more than one display?</summary><p>Yes. The lights hang on every display and every Space, just below the menu bar, and you choose which displays get them.</p></details>
-                <details><summary>When can I get it?</summary><p>You can <a href="/beta/">try the beta</a> on your Mac now. Mirabulb is coming soon to the Mac App Store, and the <a href="/updates/">Updates</a> page says when it arrives.</p></details>
-            </div>
+        <section class="season" aria-labelledby="season-title">
+            <h2 id="season-title" class="heading">A string for every part of the season</h2>
+            <p>Pumpkins, bats and ghosts for October. Warm white, Holly and Candy Cane for winter. Gold and Silver for New Year. Twelve themes, eight bulb shapes and eleven patterns in all.</p>
+            <ul class="strings">
+                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Orange jack-o’-lantern bulbs on a green string" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
+                <li><img src="/media/shelf-holly.webp" alt="Red and green candle bulbs on a green string" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
+                <li><img src="/media/shelf-candy-cane.webp" alt="Red and white globe bulbs on a white string" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
+                <li><img src="/media/shelf-gold-and-silver.webp" alt="Gold and silver globe bulbs on a black string" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
+            </ul>
         </section>
-        <section class="closing" aria-labelledby="closing-title">
-            <h2 id="closing-title">Hang them this season.</h2>
-            <div class="cta"><a class="button" href="/beta/">Try the free beta</a></div>
-            <p class="soon">Coming soon to the Mac App Store · <a href="/updates/">Follow the updates</a></p>
+        <section class="end" aria-labelledby="end-title">
+            <h2 id="end-title" class="heading">Hang yours today</h2>
+            <p>The beta is free and needs macOS 15 Sequoia or later. On the Mac App Store, coming soon, Mirabulb will be free to try, and one purchase unlocks the rest. No subscription.</p>
+            <a class="button" href="/beta/">Try the free beta</a>
+            <p class="fine">No account and no tracking. By default, nothing leaves your Mac. <a href="/privacy/">Privacy policy</a></p>
         </section>
     </main>
     <footer class="site-footer">

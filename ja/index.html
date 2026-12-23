@@ -36,12 +36,8 @@
     <link rel="canonical" href="https://mirabulb.app/ja/">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
-    <link rel="stylesheet" href="/css/home.css">
-    <script src="/js/bulbs.js" defer></script>
-    <script src="/js/patterns.js" defer></script>
-    <script src="/js/lights.js" defer></script>
-    <script src="/js/stills.js" defer></script>
-    <script src="/js/videos.js" defer></script>
+    <link rel="stylesheet" href="/css/design.css">
+    <link rel="stylesheet" href="/css/one-day.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -75,6 +71,7 @@
         ]
     }
     </script>
+    <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
 <body>
@@ -117,114 +114,51 @@
         <p data-reply="yes" tabindex="-1">ありがとうございます。これから訪問を数えます。 <a href="/ja/privacy/#visits">変更する</a></p>
         <p data-reply="no" tabindex="-1">わかりました。訪問は数えません。 <a href="/ja/privacy/#visits">変更する</a></p>
     </section>
-    <main id="main" class="home">
-        <section class="hero" data-lights="switch" aria-labelledby="hero-title">
-            <canvas class="hero-lights" data-lights-label role="img" aria-label="暖かい白のキャンドル電球のライト"></canvas>
-            <div class="hero-inner">
-                <div class="pitch" data-part="pitch">
-                    <h1 id="hero-title">画面の上に、小さな驚きを。</h1>
-                    <p class="sub">Mirabulbは、本物そっくりのホリデーライトをすべてのMacディスプレイの上端に吊るす、macOSのメニューバーアプリです。</p>
-                    <details class="cta start"><summary class="button">Mirabulbを試す</summary><div class="ways"><a class="button" href="/ja/beta/">無料ベータ版を試す</a><a class="button quiet" href="#film">Macで見てみる</a></div></details>
-                    <p class="fine"><span>AppleのTestFlightで配信</span> <span>macOS 15 Sequoia以降</span></p>
-                </div>
-                <div class="controls" data-label-pause="一時停止" data-label-play="再生" data-label-steady="点灯" hidden>
-                    <div class="choices">
-                        <button type="button" class="pause">一時停止</button>
-                        <button type="button" class="shuffle">シャッフル</button>
-                        <fieldset class="picks"><legend>ルックを選ぶ</legend></fieldset>
-                    </div>
-                    <p class="now"></p>
-                    <span class="visually-hidden" role="status"></span>
-                </div>
+    <main id="main" class="day">
+        <section class="screen" aria-labelledby="title" data-plays>
+            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="ビデオ：Macの画面上部のホリデーライトが、電球色からHolly、Candy Cane、Gold and Silverへと変わる"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+            <div class="words">
+                <h1 id="title">Macの画面上部に灯るホリデーライト</h1>
+                <p class="lede">仕事中もそこに灯り、クリックはそのまま通り抜けます。</p>
+                <a class="button" href="/ja/beta/">無料ベータ版を試す</a>
+                <p class="fine">AppleのTestFlightで配信</p>
             </div>
+            <button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button>
         </section>
-        <section id="film" class="chapter film" aria-labelledby="film-title">
-            <div class="side"><p class="when">20秒</p><h2 id="film-title">Macで見てみる</h2></div>
-            <div class="story" data-plays>
-                <div class="tour-frame">
-                    <video class="tour" src="/media/tour.mp4" data-silent="/media/tour-silent.mp4" poster="/media/tour.webp" width="1920" height="1080" controls preload="none" playsinline aria-label="MacでのMirabulbを20秒で紹介"><track kind="captions" src="/media/tour.vtt" srclang="en" label="English"></video>
-                </div>
-                <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="ツアーを一時停止" data-label-play="ツアーを再生" hidden>ツアーを一時停止</button><button type="button" class="with-sound" hidden>音声付きで再生</button></div>
-                <p class="fine">音楽と英語のAI音声付き。字幕はプレーヤーで表示できます。</p>
+        <h2 class="heading">ライトの下で過ごす一日</h2>
+        <ol class="hours">
+            <li><p class="time"><time datetime="09:00">9:00</time></p> <div class="hour"> <h3>開けば、もう灯っている</h3> <p>Mirabulbを開くとすぐにライトが下がります。メニューバーの小さな電球をクリックすると、別のテーマを選べます。アカウントも特別な許可も不要です。</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="クイックパネル：LightsとBrightness、6つのテーマ、3段階の密度、Bulb sizeとPattern" width="680" height="1088" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="クイックパネル：LightsとBrightness、6つのテーマ、3段階の密度、Bulb sizeとPattern" width="680" height="1088" loading="lazy" decoding="async"></div> </div></li>
+            <li><p class="time"><time datetime="11:30">11:30</time></p> <div class="hour"> <h3>ライト越しにそのまま作業</h3> <p>クリックは下のウインドウに届き、ライトがAppのフォーカスを奪うことはありません。ポインタの近くの電球は透けるので、後ろのツールバーにも手が届きます。</p> <img class="wide" src="/media/see-through-near.jpg" alt="作業ウインドウの上のライト。ポインタの近くの電球が透けている" width="1920" height="1080" loading="lazy" decoding="async"> </div></li>
+            <li><p class="time"><time datetime="14:00">14:00</time></p> <div class="hour"> <h3>通話の前にはオフに</h3> <p>画面共有ではライトも映ります。Optionキーを押しながら電球をクリックするとオフに、もう一度で元に戻ります。</p> </div></li>
+            <li><p class="time"><time datetime="16:00">16:00</time></p> <div class="hour"> <h3>2台目のディスプレイをつなぐ</h3> <p>ライトはすべてのディスプレイとすべての操作スペースに下がります。1つの画面だけにしたいときは、Settingsで選びます。</p> <img class="wide" src="/media/displays.webp" alt="並んだ2台のディスプレイ。それぞれの上部に電球色のライトが下がっている" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
+            <li><p class="time"><time datetime="20:00">20:00</time></p> <div class="hour"> <h3>映画を観る</h3> <p>フルスクリーンAppの上では、ライトは動きを止めます。<strong>Hide</strong>を選べば、終わるまで隠れます。</p> </div></li>
+            <li><p class="time"><time datetime="21:00">21:00</time></p> <div class="hour"> <h3>夜は明るさを落とす</h3> <p><strong>Dim in the evening</strong>をオンにすると、ライトは21:00に暗くなり、7:00に元に戻ります。時刻は変更できます。</p> </div></li>
+        </ol>
+        <section class="moves" id="film" aria-labelledby="moves-title" data-plays>
+            <h2 id="moves-title" class="heading">そして、遊んでみる</h2>
+            <div class="clips">
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/twinkle-steady.mp4" poster="/media/twinkle-steady.jpg" width="1280" height="720" aria-label="ビデオ：Macの画面で静かに灯る電球色のライトが、やがてきらめき始める"></video></div><figcaption><h3>11種類のパターン</h3><p>まったく動かないSteadyから、TwinkleやChaseまで。どの電球も点滅は1秒に2回までです。</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" aria-label="ビデオ：ポインタが通ると、電球色の電球がコードに沿って左右に分かれる"></video></div><figcaption><h3>Slide</h3><p>電球がコードに沿って分かれ、ポインタのまわりにすき間を作ります。</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" aria-label="ビデオ：赤と緑の電球が揺れてポインタをよけ、やがて静まる"></video></div><figcaption><h3>Swing</h3><p>電球がポインタをよけて傾き、コードも一緒に揺れて、やがて静まります。</p></figcaption></figure>
             </div>
+            <button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button>
+            <p class="fine">SwingとSlide、そしてほとんどのパターンは、一度きりの購入によるロック解除に含まれます。どなたでも1分間試せます。</p>
         </section>
-        <section class="chapter" aria-labelledby="calm-title">
-            <div class="side"><p class="when">シーズン中ずっと</p><h2 id="calm-title">仕事の邪魔にならない</h2></div>
-            <div class="story">
-                <img class="shot" src="/media/see-through-near.jpg" alt="作業ウインドウの上で、ポインタの近くの電球が透けて見えます" width="1920" height="1080" loading="lazy" decoding="async">
-                <ul class="calm">
-                    <li><strong>クリックが通り抜ける</strong><span>クリックはそのまま下のウインドウに届きます。</span></li>
-                    <li><strong>フォーカスを奪わない</strong><span>キーボードは使用中のアプリのままです。</span></li>
-                    <li><strong>透けて見える</strong><span>ポインタ近くの電球が薄くなり、ツールバーに手が届きます。</span></li>
-                    <li><strong>止めたいときは静止</strong><span>Steadyでまたたきが止まります。「視差効果を減らす」なら何も動きません。</span></li>
-                </ul>
-                <p class="honest">ライトは画面共有に映ります。通話の前に、Optionキーを押しながらメニューバーの電球をクリックしてオフにしてください。</p>
-                <p class="private">アカウント不要。トラッキングなし。特別なアクセス権も不要。初期設定では、Macから何も送信されません。<a href="/ja/privacy/">プライバシーポリシー</a></p>
-            </div>
+        <section class="season" aria-labelledby="season-title">
+            <h2 id="season-title" class="heading">シーズンのどの時期にも、ぴったりのライトを</h2>
+            <p>10月はかぼちゃ、こうもり、おばけ。冬は電球色、Holly、Candy Cane。新年はGold and Silver。全部で12のテーマ、8つの電球の形、11のパターンがあります。</p>
+            <ul class="strings">
+                <li><img src="/media/shelf-pumpkin-patch.webp" alt="緑のコードに下がる、オレンジ色のジャックオランタン形の電球" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
+                <li><img src="/media/shelf-holly.webp" alt="緑のコードに下がる、赤と緑のキャンドル形の電球" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
+                <li><img src="/media/shelf-candy-cane.webp" alt="白いコードに下がる、赤と白の丸い電球" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
+                <li><img src="/media/shelf-gold-and-silver.webp" alt="黒いコードに下がる、金と銀の丸い電球" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
+            </ul>
         </section>
-        <section class="chapter" aria-labelledby="way-title">
-            <div class="side"><p class="when">ポインタのそばで</p><h2 id="way-title">よけることもできます</h2></div>
-            <div class="story" data-plays>
-                <div class="pair">
-                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="音声なしのクリップ：ポインタが通ると、電球がコードに沿って左右に分かれます"></video><figcaption>Slide：電球がコードに沿って分かれます。</figcaption></figure>
-                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="音声なしのクリップ：電球が揺れてポインタをよけます"></video><figcaption>Swing：電球が傾いてよけ、また落ち着きます。</figcaption></figure>
-                </div>
-                <button type="button" class="clips-pause pause" data-label-pause="クリップを一時停止" data-label-play="クリップを再生" hidden>クリップを一時停止</button>
-                <p class="fine">バージョン1.4から、SwingとSlideは一度きりの購入でロック解除できます。See Throughは無料です。</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="looks-title">
-            <div class="side"><p class="when">8つのルック</p><h2 id="looks-title">10月から新年まで</h2></div>
-            <div class="story">
-                <div class="looks-grid seasons">
-                    <figure><canvas class="still" data-theme="classic-warm" role="img" aria-label="Classic Warm：緑のコードに温かい白のキャンドル電球"></canvas><figcaption>Classic Warm</figcaption></figure>
-                    <figure><canvas class="still" data-theme="holly" role="img" aria-label="Holly：緑のコードに赤と緑のキャンドル電球"></canvas><figcaption>Holly</figcaption></figure>
-                    <figure><canvas class="still" data-theme="candy-cane" role="img" aria-label="Candy Cane：白いコードに赤と白の丸い電球"></canvas><figcaption>Candy Cane</figcaption></figure>
-                    <figure><canvas class="still" data-theme="icy-blue" role="img" aria-label="Icy Blue：白いコードに寒色の白と青のキャンドル電球"></canvas><figcaption>Icy Blue</figcaption></figure>
-                    <figure><canvas class="still" data-theme="gold-and-silver" role="img" aria-label="Gold and Silver：黒いコードに付いた金と銀の丸い電球"></canvas><figcaption>Gold and Silver</figcaption></figure>
-                    <figure><canvas class="still" data-theme="pumpkin-patch" role="img" aria-label="Pumpkin Patch：緑のコードにオレンジのジャック・オー・ランタン電球"></canvas><figcaption>Pumpkin Patch</figcaption></figure>
-                    <figure><canvas class="still" data-theme="bats" role="img" aria-label="Bats：黒いコードに紫とオレンジのコウモリ電球"></canvas><figcaption>Bats</figcaption></figure>
-                    <figure><canvas class="still" data-theme="ghosts" role="img" aria-label="Ghosts：黒いコードにライラックとライムグリーンのおばけ電球"></canvas><figcaption>Ghosts</figcaption></figure>
-                </div>
-                <p>12月はHollyとCandy Cane、大晦日はゴールドとシルバー、10月はかぼちゃとコウモリとおばけ。<a href="/christmas/">Macのためのクリスマスライト</a></p>
-                <p class="fine">Mac App Storeでは、Classic Warmは無料、ほかのルックは一度きりの購入でロック解除できます。ハロウィンのルックは10月中ずっと無料です。</p>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="panel-title">
-            <div class="side"><p class="when">メニューバーに</p><h2 id="panel-title">クリックひとつで変更</h2></div>
-            <div class="story quick">
-                <div class="panel-shot"><span class="for-light"><img src="/media/quick-panel-light.webp" alt="メニューバーの下に開くMirabulbのパネル：ライトのスイッチ、明るさ、6つのテーマ、3つの密度、パターン" width="340" height="544" loading="lazy" decoding="async"></span><span class="for-dark"><img src="/media/quick-panel-dark.webp" alt="メニューバーの下に開くMirabulbのパネル：ライトのスイッチ、明るさ、6つのテーマ、3つの密度、パターン" width="340" height="544" loading="lazy" decoding="async"></span></div>
-                <ul class="calm">
-                    <li><strong>電球をクリック</strong><span>テーマ、電球の数、またたき方を選べます。</span></li>
-                    <li><strong>Optionキーを押しながらクリック</strong><span>ライトがすぐに消え、もう一度で点灯します。</span></li>
-                    <li><strong>設定を開く</strong><span>ライトの垂れ方、表示するディスプレイ、夜の明るさを調整できます。</span></li>
-                </ul>
-            </div>
-        </section>
-        <section class="chapter" aria-labelledby="yours-title">
-            <div class="side"><p class="when">設定で</p><h2 id="yours-title">自分らしく飾る</h2></div>
-            <div class="story">
-                <div class="pair">
-                    <figure><img class="shot" src="/media/colors.webp" alt="キャンドル形電球の3本のライト：暖かい白、青、マルチカラー" width="1280" height="640" loading="lazy" decoding="async"><figcaption>1色でも、カラフルでも、暖かい白でも</figcaption></figure>
-                    <figure><img class="shot" src="/media/shapes.webp" alt="グローブ、キャンドル、星など、形の違う電球の5本のライト" width="1280" height="640" loading="lazy" decoding="async"><figcaption>グローブ、キャンドル、星など（ロック解除で）</figcaption></figure>
-                    <figure><img class="shot" src="/media/displays.webp" alt="並んだ2台のディスプレイ。それぞれに暖かい白のライトが飾られています" width="1280" height="640" loading="lazy" decoding="async"><figcaption>使っているすべてのディスプレイに</figcaption></figure>
-                </div>
-            </div>
-        </section>
-        <section class="chapter faq" aria-labelledby="faq-title">
-            <div class="side"><h2 id="faq-title">吊るす前に</h2></div>
-            <div class="story">
-                <details open><summary>料金は？</summary><p>ベータ版は無料です。Mac App Storeでも無料で試せて、一度の購入ですべてのルックが使えるようになります。サブスクリプションはありません。</p></details>
-                <details><summary>壁紙やスクリーンセーバーですか？</summary><p>どちらでもありません。作業中もライトは画面上部でウインドウの上に吊るされ、クリックはそのまま通り抜けます。</p></details>
-                <details><summary>「視差効果を減らす」を使っています。ライトは動きますか?</summary><p>いいえ。「視差効果を減らす」がオンなら、ライトは静止したままです。また、どの電球も1秒に2回より多く点滅することはありません。</p></details>
-                <details><summary>複数のディスプレイで使えますか?</summary><p>はい。ライトはメニューバーのすぐ下、すべてのディスプレイとすべての操作スペースに吊るされ、どのディスプレイに表示するかを選べます。</p></details>
-                <details><summary>いつ入手できますか？</summary><p>今すぐMacで<a href="/ja/beta/">ベータ版を試せます</a>。MirabulbはまもなくMac App Storeに登場します。<a href="/ja/updates/">最新情報</a>ページでお知らせします。</p></details>
-            </div>
-        </section>
-        <section class="closing" aria-labelledby="closing-title">
-            <h2 id="closing-title">今シーズン、吊るしてみましょう。</h2>
-            <div class="cta"><a class="button" href="/ja/beta/">無料ベータ版を試す</a></div>
-            <p class="soon">まもなくMac App Storeに登場 · <a href="/ja/updates/">最新情報を見る</a></p>
+        <section class="end" aria-labelledby="end-title">
+            <h2 id="end-title" class="heading">今日から、あなたのMacにも</h2>
+            <p>ベータ版は無料で、macOS 15 Sequoia以降が必要です。まもなく登場するMac App Store版も無料で試せて、一度の購入で残りのすべてのロックを解除できます。サブスクリプションはありません。</p>
+            <a class="button" href="/ja/beta/">無料ベータ版を試す</a>
+            <p class="fine">アカウントもトラッキングもありません。初期設定では、Macの外には何も送信されません。<a href="/ja/privacy/">プライバシーポリシー</a></p>
         </section>
     </main>
     <footer class="site-footer">
