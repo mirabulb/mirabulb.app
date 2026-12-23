@@ -42,6 +42,7 @@
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
     <script src="/js/tour.js" defer></script>
+    <script src="/js/clips.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -124,7 +125,7 @@
                 <div class="pitch" data-part="pitch">
                     <h1 id="hero-title">Malý zázrak nahoře na vaší obrazovce.</h1>
                     <p class="sub">Mirabulb je aplikace pro řádek nabídek macOS, která zavěsí realisticky vypadající sváteční světýlka na horní okraj každého displeje Macu.</p>
-                    <div class="cta"><a class="button" href="/cs/beta/">Vyzkoušet betu zdarma</a><a class="more" href="#film">Jak to vypadá na Macu</a></div>
+                    <details class="cta start"><summary class="button">Vyzkoušet Mirabulb</summary><div class="ways"><a class="button" href="/cs/beta/">Vyzkoušet betu zdarma</a><a class="button quiet" href="#film">Jak to vypadá na Macu</a></div></details>
                     <p class="fine"><span>Přes TestFlight od Applu</span> <span>macOS 15 Sequoia nebo novější</span></p>
                 </div>
                 <div class="controls" data-label-pause="Pauza" data-label-play="Spustit" data-label-steady="Stálý" hidden>
@@ -166,15 +167,10 @@
             <div class="side"><p class="when">U ukazatele</p><h2 id="way-title">Nebo uhnou stranou</h2></div>
             <div class="story">
                 <div class="pair">
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Klip bez zvuku: žárovky se rozestupují po řetězu, když kolem projíždí ukazatel"></video>
-                        <button type="button" class="play" hidden>Přehrát Slide</button>
-                    </div><figcaption>Slide: žárovky se rozestoupí po řetězu.</figcaption></figure>
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Klip bez zvuku: žárovky se ukazateli odklánějí a odsouvají z cesty"></video>
-                        <button type="button" class="play" hidden>Přehrát Swing a Slide</button>
-                    </div><figcaption>Swing: žárovky se odkloní a pak se ustálí.</figcaption></figure>
+                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Klip bez zvuku: žárovky se rozestupují po řetězu, když kolem projíždí ukazatel"></video><figcaption>Slide: žárovky se rozestoupí po řetězu.</figcaption></figure>
+                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Klip bez zvuku: žárovky se odklánějí ukazateli z cesty"></video><figcaption>Swing: žárovky se odkloní a pak se ustálí.</figcaption></figure>
                 </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Pozastavit klipy" data-label-play="Přehrát klipy" hidden>Pozastavit klipy</button>
                 <p class="fine">Od verze 1.4 přinese Swing a Slide jednorázové odemčení. See Through je zdarma.</p>
             </div>
         </section>

@@ -42,6 +42,7 @@
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
     <script src="/js/tour.js" defer></script>
+    <script src="/js/clips.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -124,7 +125,7 @@
                 <div class="pitch" data-part="pitch">
                     <h1 id="hero-title">Ein kleines Wunder am oberen Rand deines Bildschirms.</h1>
                     <p class="sub">Mirabulb ist eine Menüleisten-App für macOS, die echt wirkende Festtagslichter oben an jedes Mac-Display hängt.</p>
-                    <div class="cta"><a class="button" href="/de/beta/">Kostenlose Beta testen</a><a class="more" href="#film">So sieht es auf dem Mac aus</a></div>
+                    <details class="cta start"><summary class="button">Mirabulb testen</summary><div class="ways"><a class="button" href="/de/beta/">Kostenlose Beta testen</a><a class="button quiet" href="#film">So sieht es auf dem Mac aus</a></div></details>
                     <p class="fine"><span>Über TestFlight von Apple</span> <span>macOS 15 Sequoia oder neuer</span></p>
                 </div>
                 <div class="controls" data-label-pause="Pause" data-label-play="Start" data-label-steady="Ruhig" hidden>
@@ -166,15 +167,10 @@
             <div class="side"><p class="when">Nahe am Zeiger</p><h2 id="way-title">Oder sie machen Platz</h2></div>
             <div class="story">
                 <div class="pair">
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Ein Clip ohne Ton: Birnen gleiten an der Kette auseinander, wenn der Zeiger vorbeikommt"></video>
-                        <button type="button" class="play" hidden>Slide abspielen</button>
-                    </div><figcaption>Slide: Die Birnen rücken an der Kette auseinander.</figcaption></figure>
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Ein Clip ohne Ton: Birnen schwingen und gleiten dem Zeiger aus dem Weg"></video>
-                        <button type="button" class="play" hidden>Swing und Slide abspielen</button>
-                    </div><figcaption>Swing: Die Birnen weichen aus und pendeln sich wieder ein.</figcaption></figure>
+                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Ein Clip ohne Ton: Birnen gleiten an der Kette auseinander, wenn der Zeiger vorbeikommt"></video><figcaption>Slide: Die Birnen rücken an der Kette auseinander.</figcaption></figure>
+                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Ein Clip ohne Ton: Birnen schwingen dem Zeiger aus dem Weg"></video><figcaption>Swing: Die Birnen weichen aus und pendeln sich wieder ein.</figcaption></figure>
                 </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Clips anhalten" data-label-play="Clips abspielen" hidden>Clips anhalten</button>
                 <p class="fine">Ab Version 1.4 kommen Swing und Slide mit der einmaligen Freischaltung. See Through ist kostenlos.</p>
             </div>
         </section>

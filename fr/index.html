@@ -42,6 +42,7 @@
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
     <script src="/js/tour.js" defer></script>
+    <script src="/js/clips.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -124,7 +125,7 @@
                 <div class="pitch" data-part="pitch">
                     <h1 id="hero-title">Un petit émerveillement en haut de votre écran.</h1>
                     <p class="sub">Mirabulb est une app de barre des menus pour macOS qui suspend des guirlandes lumineuses réalistes en haut de chaque écran de Mac.</p>
-                    <div class="cta"><a class="button" href="/fr/beta/">Essayer la bêta gratuite</a><a class="more" href="#film">Voyez-le sur un Mac</a></div>
+                    <details class="cta start"><summary class="button">Essayer Mirabulb</summary><div class="ways"><a class="button" href="/fr/beta/">Essayer la bêta gratuite</a><a class="button quiet" href="#film">Voyez-le sur un Mac</a></div></details>
                     <p class="fine"><span>Via TestFlight d’Apple</span> <span>macOS 15 Sequoia ou version ultérieure</span></p>
                 </div>
                 <div class="controls" data-label-pause="Pause" data-label-play="Lecture" data-label-steady="Fixe" hidden>
@@ -166,15 +167,10 @@
             <div class="side"><p class="when">Près du pointeur</p><h2 id="way-title">Ou elles s’écartent</h2></div>
             <div class="story">
                 <div class="pair">
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Un clip sans son : les ampoules s’écartent le long du fil au passage du pointeur"></video>
-                        <button type="button" class="play" hidden>Voir Slide</button>
-                    </div><figcaption>Slide : les ampoules s’écartent le long du fil.</figcaption></figure>
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Un clip sans son : les ampoules se balancent et glissent pour laisser passer le pointeur"></video>
-                        <button type="button" class="play" hidden>Voir Swing et Slide</button>
-                    </div><figcaption>Swing : les ampoules s’inclinent, puis se posent.</figcaption></figure>
+                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Un clip sans son : les ampoules s’écartent le long du fil au passage du pointeur"></video><figcaption>Slide : les ampoules s’écartent le long du fil.</figcaption></figure>
+                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Un clip sans son : les ampoules se balancent pour laisser passer le pointeur"></video><figcaption>Swing : les ampoules s’inclinent, puis se posent.</figcaption></figure>
                 </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Mettre les clips en pause" data-label-play="Lire les clips" hidden>Mettre les clips en pause</button>
                 <p class="fine">À partir de la version 1.4, Swing et Slide viennent avec le déverrouillage, en un seul achat. See Through est gratuit.</p>
             </div>
         </section>

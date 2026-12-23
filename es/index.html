@@ -42,6 +42,7 @@
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
     <script src="/js/tour.js" defer></script>
+    <script src="/js/clips.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -124,7 +125,7 @@
                 <div class="pitch" data-part="pitch">
                     <h1 id="hero-title">Un pequeño asombro en la parte superior de tu pantalla.</h1>
                     <p class="sub">Mirabulb es una app de barra de menús para macOS que cuelga luces navideñas realistas en la parte superior de cada pantalla del Mac.</p>
-                    <div class="cta"><a class="button" href="/es/beta/">Probar la beta gratis</a><a class="more" href="#film">Así se ve en un Mac</a></div>
+                    <details class="cta start"><summary class="button">Probar Mirabulb</summary><div class="ways"><a class="button" href="/es/beta/">Probar la beta gratis</a><a class="button quiet" href="#film">Así se ve en un Mac</a></div></details>
                     <p class="fine"><span>Con TestFlight de Apple</span> <span>macOS 15 Sequoia o posterior</span></p>
                 </div>
                 <div class="controls" data-label-pause="Pausa" data-label-play="Activar" data-label-steady="Fijo" hidden>
@@ -166,15 +167,10 @@
             <div class="side"><p class="when">Cerca del puntero</p><h2 id="way-title">O se apartan</h2></div>
             <div class="story">
                 <div class="pair">
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Un clip sin sonido: las bombillas se separan a lo largo del cable cuando pasa el puntero"></video>
-                        <button type="button" class="play" hidden>Ver Slide</button>
-                    </div><figcaption>Slide: las bombillas se separan a lo largo del cable.</figcaption></figure>
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Un clip sin sonido: las bombillas se balancean y se deslizan para dejar paso al puntero"></video>
-                        <button type="button" class="play" hidden>Ver Swing y Slide</button>
-                    </div><figcaption>Swing: las bombillas se inclinan y luego se asientan.</figcaption></figure>
+                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Un clip sin sonido: las bombillas se separan a lo largo del cable cuando pasa el puntero"></video><figcaption>Slide: las bombillas se separan a lo largo del cable.</figcaption></figure>
+                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Un clip sin sonido: las bombillas se balancean para dejar paso al puntero"></video><figcaption>Swing: las bombillas se inclinan y luego se asientan.</figcaption></figure>
                 </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Pausar los clips" data-label-play="Reproducir los clips" hidden>Pausar los clips</button>
                 <p class="fine">Desde la versión 1.4, Swing y Slide vienen con el desbloqueo de pago único. See Through es gratis.</p>
             </div>
         </section>

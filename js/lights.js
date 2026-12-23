@@ -39,6 +39,7 @@
   const PATTERN_NAMES = { twinkle: "Twinkle", drift: "Drift", sparkle: "Sparkle", wave: "Wave", glow: "Glow", haunted: "Haunted" };
   const CROSS_FADE_S = 1.5;
   const LOOK_FADE_S = 0.6;
+  const TURN_S = 6;                    // How long a look hangs before the lights shuffle by themselves.
   const SEE_THROUGH_RADIUS = 80;
   const SEE_THROUGH_FLOOR = 0.15;
 
@@ -47,6 +48,8 @@
   let deck = [];         // The looks Shuffle has left, so it shows every one before any comes back.
   let outgoing = null;   // { picture, since }: the look before, fading out over the new one
   let paused = reduceMotion.matches;
+  let shufflesItself = !reduceMotion.matches;  // Until a look is picked by hand, so nobody's choice is taken away.
+  let turn = 0;          // Seconds this look has hung while its lights played on screen.
   let width = 0, height = 0, scale = 1;
   let cord = null, bulbs = [], motion = 0, lastDraw = null;
   let curves = {}, lengthScale = 1;
@@ -215,7 +218,12 @@
 
   function frame(now) {
     if (!running) return;
-    if (now - lastFrame >= FRAME_MS) { lastFrame = now; draw(now); }
+    if (now - lastFrame >= FRAME_MS) {
+      const elapsed = Math.min(0.1, (now - lastFrame) / 1000);
+      lastFrame = now;
+      draw(now);
+      if (shufflesItself) countTurn(elapsed);
+    }
     requestAnimationFrame(frame);
   }
   function start() {
@@ -259,7 +267,19 @@
     setLook(deck.splice(Math.floor(Math.random() * deck.length), 1)[0]);
     const list = playlist(), entry = list[Math.floor(Math.random() * list.length)];
     if (!paused) play(entry[0], entry[1], performance.now() / 1000);
-    shuffled.textContent = LOOK_NAMES[look];
+    showTurn(0);
+  }
+
+  // The ring around Pause fills until the lights shuffle by themselves; Pause stops both.
+  function showTurn(seconds) {
+    turn = seconds;
+    pauseButton.classList.toggle("counting", shufflesItself);
+    pauseButton.style.setProperty("--turn", (turn / TURN_S).toFixed(3));
+  }
+  function countTurn(elapsed) {
+    // Someone moving through the looks by keyboard isn't interrupted.
+    if (picks.contains(document.activeElement)) return;
+    if (turn + elapsed < TURN_S) showTurn(turn + elapsed); else shuffle();
   }
 
   // Pause and Play share one button, as on Apple's pages: two bars while the lights move, a triangle while they're still.
@@ -282,10 +302,19 @@
     redraw();
   });
   hero.addEventListener("pointerleave", function () { pointer = null; redraw(); });
-  picks.addEventListener("change", function (event) { setLook(event.target.value); });
+  picks.addEventListener("change", function (event) {
+    shufflesItself = false;
+    showTurn(0);
+    setLook(event.target.value);
+  });
   pauseButton.addEventListener("click", function () { setPaused(!paused); });
   shuffleButton.title = shuffleButton.textContent;
-  shuffleButton.addEventListener("click", shuffle);
+  shuffleButton.addEventListener("click", function () {
+    shufflesItself = !reduceMotion.matches;
+    shuffle();
+    // Only a pressed Shuffle is announced: a look that changes by itself would interrupt a screen reader.
+    shuffled.textContent = LOOK_NAMES[look];
+  });
   document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
 
   if ("ResizeObserver" in window) {
@@ -298,7 +327,12 @@
     }).observe(hero);
   }
 
+  // The first button gives way to two, so the keyboard and VoiceOver go to the first of them.
+  const firstButton = hero.querySelector(".start");
+  if (firstButton) firstButton.addEventListener("toggle", function () { if (firstButton.open) firstButton.querySelector("a").focus(); });
+
   buildPicks();
   setLook(look);
   setPaused(paused);
+  showTurn(0);
 })();

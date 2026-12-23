@@ -42,6 +42,7 @@
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
     <script src="/js/tour.js" defer></script>
+    <script src="/js/clips.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -122,13 +123,13 @@
                 <div class="pitch" data-part="pitch">
                     <h1 id="hero-title">A little wonder at the top of your screen.</h1>
                     <p class="sub">Mirabulb is a macOS menu bar app that hangs real-&#8288;looking holiday lights from the top of every Mac display.</p>
-                    <div class="cta"><a class="button" href="/beta/">Try the free beta</a><a class="more" href="#film">See it on a Mac</a></div>
+                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
                     <p class="fine"><span>Through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
                 </div>
                 <template data-version="b" data-for="pitch">
                     <h1 id="hero-title">Holiday lights, calm enough for work.</h1>
                     <p class="sub">Mirabulb hangs them from the top of your Mac’s screen. Clicks go straight through, and it never takes focus.</p>
-                    <div class="cta"><a class="button" href="/beta/">Try the free beta</a><a class="more" href="#film">See it on a Mac</a></div>
+                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
                     <p class="fine"><span>Through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
                 </template>
                 <template data-version="c" data-for="pitch">
@@ -140,13 +141,13 @@
                 <template data-version="d" data-for="pitch">
                     <h1 id="hero-title">Your Mac, lit up from Halloween to New Year.</h1>
                     <p class="sub">Holiday lights for the top of your screen: pumpkins for October, Holly and Candy Cane for December, gold and silver for New Year’s Eve.</p>
-                    <div class="cta"><a class="button" href="/beta/">Try the free beta</a><a class="more" href="#film">See it on a Mac</a></div>
+                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
                     <p class="fine"><span>Through Apple’s TestFlight</span> <span>macOS 15 Sequoia or later</span></p>
                 </template>
                 <template data-version="e" data-for="pitch">
                     <h1 id="hero-title">Holiday lights. No&nbsp;account, no&nbsp;tracking.</h1>
                     <p class="sub">Mirabulb hangs real-&#8288;looking lights from the top of every Mac display. It needs no special permissions.</p>
-                    <div class="cta"><a class="button" href="/beta/">Try the free beta</a><a class="more" href="#film">See it on a Mac</a></div>
+                    <details class="cta start"><summary class="button">Try Mirabulb</summary><div class="ways"><a class="button" href="/beta/">Try the free beta</a><a class="button quiet" href="#film">See it on a Mac</a></div></details>
                     <p class="fine"><span>By default, nothing leaves your Mac</span> <span>macOS 15 Sequoia or later</span></p>
                 </template>
                 <template data-version="f" data-for="pitch">
@@ -195,15 +196,10 @@
             <div class="side"><p class="when">Near the pointer</p><h2 id="way-title">Or they make way</h2></div>
             <div class="story">
                 <div class="pair">
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="A silent clip: bulbs slide apart along the string as the pointer passes"></video>
-                        <button type="button" class="play" hidden>Play Slide</button>
-                    </div><figcaption>Slide: the bulbs part along the string.</figcaption></figure>
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="A silent clip: bulbs swing and slide out of the pointer’s way"></video>
-                        <button type="button" class="play" hidden>Play Swing and Slide</button>
-                    </div><figcaption>Swing: the bulbs lean away, then settle.</figcaption></figure>
+                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="A silent clip: bulbs slide apart along the string as the pointer passes"></video><figcaption>Slide: the bulbs part along the string.</figcaption></figure>
+                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="A silent clip: bulbs swing out of the pointer’s way"></video><figcaption>Swing: the bulbs lean away, then settle.</figcaption></figure>
                 </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Pause the clips" data-label-play="Play the clips" hidden>Pause the clips</button>
                 <p class="fine">From version 1.4, Swing and Slide come with the one-time unlock. See Through is free.</p>
             </div>
         </section>

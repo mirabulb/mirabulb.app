@@ -42,6 +42,7 @@
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
     <script src="/js/tour.js" defer></script>
+    <script src="/js/clips.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -124,7 +125,7 @@
                 <div class="pitch" data-part="pitch">
                     <h1 id="hero-title">画面の上に、小さな驚きを。</h1>
                     <p class="sub">Mirabulbは、本物そっくりのホリデーライトをすべてのMacディスプレイの上端に吊るす、macOSのメニューバーアプリです。</p>
-                    <div class="cta"><a class="button" href="/ja/beta/">無料ベータ版を試す</a><a class="more" href="#film">Macで見てみる</a></div>
+                    <details class="cta start"><summary class="button">Mirabulbを試す</summary><div class="ways"><a class="button" href="/ja/beta/">無料ベータ版を試す</a><a class="button quiet" href="#film">Macで見てみる</a></div></details>
                     <p class="fine"><span>AppleのTestFlightで配信</span> <span>macOS 15 Sequoia以降</span></p>
                 </div>
                 <div class="controls" data-label-pause="一時停止" data-label-play="再生" data-label-steady="点灯" hidden>
@@ -166,15 +167,10 @@
             <div class="side"><p class="when">ポインタのそばで</p><h2 id="way-title">よけることもできます</h2></div>
             <div class="story">
                 <div class="pair">
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="音声なしのクリップ：ポインタが通ると、電球がコードに沿って左右に分かれます"></video>
-                        <button type="button" class="play" hidden>Slideを再生</button>
-                    </div><figcaption>Slide：電球がコードに沿って分かれます。</figcaption></figure>
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="音声なしのクリップ：電球が揺れたり滑ったりしてポインタをよけます"></video>
-                        <button type="button" class="play" hidden>SwingとSlideを再生</button>
-                    </div><figcaption>Swing：電球が傾いてよけ、また落ち着きます。</figcaption></figure>
+                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="音声なしのクリップ：ポインタが通ると、電球がコードに沿って左右に分かれます"></video><figcaption>Slide：電球がコードに沿って分かれます。</figcaption></figure>
+                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="音声なしのクリップ：電球が揺れてポインタをよけます"></video><figcaption>Swing：電球が傾いてよけ、また落ち着きます。</figcaption></figure>
                 </div>
+                <button type="button" class="clips-pause pause" data-label-pause="クリップを一時停止" data-label-play="クリップを再生" hidden>クリップを一時停止</button>
                 <p class="fine">バージョン1.4から、SwingとSlideは一度きりの購入でロック解除できます。See Throughは無料です。</p>
             </div>
         </section>

@@ -42,6 +42,7 @@
     <script src="/js/lights.js" defer></script>
     <script src="/js/stills.js" defer></script>
     <script src="/js/tour.js" defer></script>
+    <script src="/js/clips.js" defer></script>
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -124,7 +125,7 @@
                 <div class="pitch" data-part="pitch">
                     <h1 id="hero-title">Маленьке диво вгорі вашого екрана.</h1>
                     <p class="sub">Mirabulb — це програма для рядка меню macOS, що вішає реалістичні святкові вогники вгорі кожного дисплея Mac.</p>
-                    <div class="cta"><a class="button" href="/uk/beta/">Спробувати безкоштовну бету</a><a class="more" href="#film">Як це виглядає на Mac</a></div>
+                    <details class="cta start"><summary class="button">Спробувати Mirabulb</summary><div class="ways"><a class="button" href="/uk/beta/">Спробувати безкоштовну бету</a><a class="button quiet" href="#film">Як це виглядає на Mac</a></div></details>
                     <p class="fine"><span>Через TestFlight від Apple</span> <span>macOS 15 Sequoia або новішої</span></p>
                 </div>
                 <div class="controls" data-label-pause="Пауза" data-label-play="Пуск" data-label-steady="Рівний" hidden>
@@ -166,15 +167,10 @@
             <div class="side"><p class="when">Біля вказівника</p><h2 id="way-title">Або розступаються</h2></div>
             <div class="story">
                 <div class="pair">
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/they-make-way.mp4" poster="/media/they-make-way.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Кліп без звуку: лампочки розсуваються вздовж гірлянди, коли повз проходить вказівник"></video>
-                        <button type="button" class="play" hidden>Відтворити Slide</button>
-                    </div><figcaption>Slide: лампочки розсуваються вздовж гірлянди.</figcaption></figure>
-                    <figure><div class="tour-frame">
-                        <video class="tour" src="/media/catch-a-bulb.mp4" poster="/media/catch-a-bulb.webp" width="1280" height="720" controls muted preload="none" playsinline aria-label="Кліп без звуку: лампочки гойдаються й ковзають, даючи дорогу вказівнику"></video>
-                        <button type="button" class="play" hidden>Відтворити Swing і Slide</button>
-                    </div><figcaption>Swing: лампочки відхиляються, а потім заспокоюються.</figcaption></figure>
+                    <figure><video class="clip" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Кліп без звуку: лампочки розсуваються вздовж гірлянди, коли повз проходить вказівник"></video><figcaption>Slide: лампочки розсуваються вздовж гірлянди.</figcaption></figure>
+                    <figure><video class="clip" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" controls muted loop preload="none" playsinline aria-label="Кліп без звуку: лампочки відхиляються, даючи дорогу вказівнику"></video><figcaption>Swing: лампочки відхиляються, а потім заспокоюються.</figcaption></figure>
                 </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Призупинити кліпи" data-label-play="Відтворити кліпи" hidden>Призупинити кліпи</button>
                 <p class="fine">Від версії 1.4 Swing і Slide відкриває одноразова покупка. See Through безкоштовний.</p>
             </div>
         </section>

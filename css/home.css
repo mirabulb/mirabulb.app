@@ -72,8 +72,14 @@
 @media (max-width: 240px) { .hero .soon a, .closing .soon a { white-space: normal; } }
 /* The stage is Night in both appearances, so its button keeps the Night roles. */
 .cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem 1.25rem; margin-top: 0.75rem; }
-.home .cta .more { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--on-stage); font-weight: 600; text-underline-offset: 0.25em; }
 .home .cta .button { background: var(--candlelight); color: var(--stage); }
+.home .cta .quiet { background: var(--stage-frost-hover); color: var(--on-stage); }
+/* One button that gives way to two in the same place; lights.js moves the keyboard to the first of them. */
+.start { display: block; }
+.start summary { cursor: pointer; list-style: none; }
+.start summary::-webkit-details-marker { display: none; }
+.start[open] summary { display: none; }
+.ways { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 0.75rem; }
 .hero .fine { font-size: 0.875rem; color: var(--on-stage-muted); margin: 0; text-wrap: balance; }
 .controls { display: grid; justify-items: center; gap: 0.875rem; margin-top: 1.25rem; }
 .hero .fine span { display: inline-block; }
@@ -103,6 +109,9 @@
 .shuffle::before { content: ""; width: calc(var(--round) * 0.42); height: calc(var(--round) * 0.42); background: currentColor; mask: url("/media/shuffle.svg") center / contain no-repeat; }
 .pause::before { content: ""; width: calc(var(--round) * 0.29); height: calc(var(--round) * 0.33); background: currentColor; clip-path: polygon(0 0, 34% 0, 34% 100%, 0 100%, 0 0, 66% 0, 100% 0, 100% 100%, 66% 100%, 66% 0); }
 .pause.paused::before { translate: 0.0625rem 0; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+/* The ring around Pause: how far the hanging look is through its turn (lights.js). */
+.choices .pause { position: relative; }
+.pause.counting::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(var(--candlelight) calc(var(--turn, 0) * 1turn), transparent 0); mask: radial-gradient(farthest-side, transparent calc(100% - 0.1875rem), #000 calc(100% - 0.125rem)); }
 .now { margin: 0; font-size: 0.875rem; font-weight: 500; }
 .hint { font-size: 0.8125rem; color: var(--on-stage-muted); margin: 0; }
 @media (hover: none) { .hint { display: none; } }
@@ -142,6 +151,7 @@
 .calm { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; }
 .calm li { display: grid; gap: 0.25rem; border-top: 2px solid var(--line); padding-top: 0.75rem; }
 .calm span { color: var(--muted); }
+@media (min-width: 1000px) { .calm.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } .calm.three li { align-content: start; } }
 @media (max-width: 540px) { .calm { grid-template-columns: minmax(0, 1fr); } }
 .honest { border-left: 3px solid var(--brand); padding: 0.25rem 0 0.25rem 1rem; color: var(--muted); margin: 0; }
 .private { font-weight: 600; margin: 0; }
@@ -205,5 +215,9 @@
 .pair figure { margin: 0; display: grid; gap: 0.5rem; align-content: start; }
 .pair figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .pair figcaption { font-size: 0.875rem; color: var(--muted); }
-.pair .play { margin: auto auto 0.75rem; height: 2.75rem; padding: 0 1.125rem 0 1rem; font-size: 0.9375rem; }
+/* One button for both clips: the hero's round Pause, on the page's own background. */
+.clips-pause { --round: 2.75rem; display: flex; align-items: center; justify-content: center; width: var(--round); height: var(--round); padding: 0; border: 1px solid var(--line); border-radius: 50%; background: none; color: inherit; font-size: 0; cursor: pointer; }
+.clips-pause[hidden] { display: none; }
+.clips-pause:hover { border-color: currentColor; }
+.clips-pause:focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; }
 @media (max-width: 700px) { .pair { grid-template-columns: minmax(0, 1fr); } }
