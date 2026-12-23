@@ -71,6 +71,9 @@
         ]
     }
     </script>
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/swing.js" defer></script>
     <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
@@ -115,15 +118,15 @@
         <p data-reply="no" tabindex="-1">D’accord, vos visites ne sont pas comptées. <a href="/fr/privacy/#visits">Modifier</a></p>
     </section>
     <main id="main" class="day">
-        <section class="screen" aria-labelledby="title" data-plays>
-            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Vidéo : des lumières de fête en haut de l’écran d’un Mac passent du blanc chaud à Holly, Candy Cane, puis Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+        <section class="screen" aria-labelledby="title" data-swing="classic-warm holly candy-cane gold-and-silver">
+            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Des lumières de fête en haut de l’écran d’un Mac passent du blanc chaud à Holly, Candy Cane, puis Gold and Silver"></canvas></div>
             <div class="words">
                 <h1 id="title">Des lumières de fête en haut de l’écran de votre Mac</h1>
                 <p class="lede">Elles restent là pendant que vous travaillez, et vos clics passent au travers.</p>
                 <a class="button" href="/fr/beta/">Essayer la bêta gratuite</a>
                 <p class="fine">Avec TestFlight, d’Apple</p>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Mettre la vidéo en pause" data-label-play="Lire la vidéo" hidden>Mettre la vidéo en pause</button>
+            <button type="button" class="clips-pause pause" data-label-pause="Mettre les lumières en pause" data-label-play="Relancer les lumières" hidden>Mettre les lumières en pause</button>
         </section>
         <h2 class="heading">Une journée sous les lumières</h2>
         <ol class="hours">

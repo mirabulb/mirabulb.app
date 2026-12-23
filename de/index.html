@@ -71,6 +71,9 @@
         ]
     }
     </script>
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/swing.js" defer></script>
     <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
@@ -115,15 +118,15 @@
         <p data-reply="no" tabindex="-1">Okay, deine Besuche werden nicht gezählt. <a href="/de/privacy/#visits">Ändern</a></p>
     </section>
     <main id="main" class="day">
-        <section class="screen" aria-labelledby="title" data-plays>
-            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Video: Lichter am oberen Rand eines Mac-Bildschirms wechseln von Warmweiß zu Holly, Candy Cane und dann Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+        <section class="screen" aria-labelledby="title" data-swing="classic-warm holly candy-cane gold-and-silver">
+            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Lichter am oberen Rand eines Mac-Bildschirms wechseln von Warmweiß zu Holly, Candy Cane und dann Gold and Silver"></canvas></div>
             <div class="words">
                 <h1 id="title">Eine Lichterkette für den oberen Rand deines Mac-Bildschirms</h1>
                 <p class="lede">Sie hängen da, während du arbeitest, und deine Klicks gehen einfach hindurch.</p>
                 <a class="button" href="/de/beta/">Kostenlose Beta testen</a>
                 <p class="fine">Über TestFlight von Apple</p>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button>
+            <button type="button" class="clips-pause pause" data-label-pause="Lichter anhalten" data-label-play="Lichter abspielen" hidden>Lichter anhalten</button>
         </section>
         <h2 class="heading">Ein Tag unter den Lichtern</h2>
         <ol class="hours">

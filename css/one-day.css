@@ -1,5 +1,5 @@
 /* One day: the window opens as a Mac's screen, with the lights along its top, then follows a day hour by hour down one
-   line. A clip opens the page; the three feature clips move only while on screen. Loaded after site.css, whose colour roles flip with the appearance. */
+   line. A string that sways a little opens the page (swing.js); the three feature clips move only while on screen. Loaded after site.css, whose colour roles flip with the appearance. */
 
 @font-face {
   font-family: "Fraunces";
@@ -49,6 +49,7 @@
     --on-brand: #0E1626;
     --paper: #FBF6EE;
     --night: #0E1626;
+    --bar: 2rem;
     position: relative;
     display: grid;
     min-height: min(calc(100svh - 7rem), 62vw);
@@ -58,6 +59,11 @@
 }
 
 .screen .picture { position: absolute; inset: 0; }
+.screen .picture canvas { display: none; }
+/* Drawn by swing.js: a sky under a menu bar, --bar tall, that the string hangs from. */
+.screen.drawn .picture { background: linear-gradient(#26304A var(--bar), #2B3752 var(--bar), #1A2132 85%); }
+.screen.drawn .picture img { display: none; }
+.screen.drawn .picture canvas { display: block; touch-action: pan-y; }
 .screen .picture > * { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
 .screen .words {
     position: relative;

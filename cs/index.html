@@ -71,6 +71,9 @@
         ]
     }
     </script>
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/swing.js" defer></script>
     <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
@@ -115,15 +118,15 @@
         <p data-reply="no" tabindex="-1">Dobře, vaše návštěvy se nepočítají. <a href="/cs/privacy/#visits">Změnit</a></p>
     </section>
     <main id="main" class="day">
-        <section class="screen" aria-labelledby="title" data-plays>
-            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Video: sváteční světýlka na horním okraji obrazovky Macu se mění z teplé bílé na Holly, Candy Cane a pak Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+        <section class="screen" aria-labelledby="title" data-swing="classic-warm holly candy-cane gold-and-silver">
+            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Sváteční světýlka na horním okraji obrazovky Macu se mění z teplé bílé na Holly, Candy Cane a pak Gold and Silver"></canvas></div>
             <div class="words">
                 <h1 id="title">Sváteční světýlka na horní okraj obrazovky Macu</h1>
                 <p class="lede">Visí tam, zatímco pracujete, a vaše kliknutí jimi projdou.</p>
                 <a class="button" href="/cs/beta/">Vyzkoušet betu zdarma</a>
                 <p class="fine">Přes TestFlight od Applu</p>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button>
+            <button type="button" class="clips-pause pause" data-label-pause="Pozastavit světýlka" data-label-play="Spustit světýlka" hidden>Pozastavit světýlka</button>
         </section>
         <h2 class="heading">Jeden den pod světýlky</h2>
         <ol class="hours">

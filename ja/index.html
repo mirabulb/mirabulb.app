@@ -71,6 +71,9 @@
         ]
     }
     </script>
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/swing.js" defer></script>
     <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
@@ -115,15 +118,15 @@
         <p data-reply="no" tabindex="-1">わかりました。訪問は数えません。 <a href="/ja/privacy/#visits">変更する</a></p>
     </section>
     <main id="main" class="day">
-        <section class="screen" aria-labelledby="title" data-plays>
-            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="ビデオ：Macの画面上部のホリデーライトが、電球色からHolly、Candy Cane、Gold and Silverへと変わる"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+        <section class="screen" aria-labelledby="title" data-swing="classic-warm holly candy-cane gold-and-silver">
+            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Macの画面上部のホリデーライトが、電球色からHolly、Candy Cane、Gold and Silverへと変わる"></canvas></div>
             <div class="words">
                 <h1 id="title">Macの画面上部に灯るホリデーライト</h1>
                 <p class="lede">仕事中もそこに灯り、クリックはそのまま通り抜けます。</p>
                 <a class="button" href="/ja/beta/">無料ベータ版を試す</a>
                 <p class="fine">AppleのTestFlightで配信</p>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button>
+            <button type="button" class="clips-pause pause" data-label-pause="ライトを一時停止" data-label-play="ライトを再生" hidden>ライトを一時停止</button>
         </section>
         <h2 class="heading">ライトの下で過ごす一日</h2>
         <ol class="hours">

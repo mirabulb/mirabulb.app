@@ -71,6 +71,9 @@
         ]
     }
     </script>
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/swing.js" defer></script>
     <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
@@ -115,15 +118,15 @@
         <p data-reply="no" tabindex="-1">Гаразд, ваші відвідування не рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
     </section>
     <main id="main" class="day">
-        <section class="screen" aria-labelledby="title" data-plays>
-            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Відео: святкові вогники вгорі екрана Mac змінюються з теплих білих на Holly, Candy Cane, а потім Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+        <section class="screen" aria-labelledby="title" data-swing="classic-warm holly candy-cane gold-and-silver">
+            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Святкові вогники вгорі екрана Mac змінюються з теплих білих на Holly, Candy Cane, а потім Gold and Silver"></canvas></div>
             <div class="words">
                 <h1 id="title">Святкові вогники вгорі екрана вашого Mac</h1>
                 <p class="lede">Вони висять, поки ви працюєте, а ваші кліки проходять крізь них.</p>
                 <a class="button" href="/uk/beta/">Спробувати безкоштовну бету</a>
                 <p class="fine">Через TestFlight від Apple</p>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button>
+            <button type="button" class="clips-pause pause" data-label-pause="Призупинити вогники" data-label-play="Запустити вогники" hidden>Призупинити вогники</button>
         </section>
         <h2 class="heading">Один день під вогниками</h2>
         <ol class="hours">

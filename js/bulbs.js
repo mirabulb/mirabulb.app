@@ -273,27 +273,35 @@
     return { glow: glow, unlit: unlit, lit: lit, socket: socket };
   }
 
-  function blit(ctx, target, x, y, alpha) {
+  function blit(ctx, target, bulb, alpha) {
     if (alpha <= 0) return;
     ctx.globalAlpha = Math.min(1, alpha);
-    ctx.drawImage(target.canvas, x - target.half, y - target.half, target.half * 2, target.half * 2);
+    if (!bulb.swing) {
+      ctx.drawImage(target.canvas, bulb.x - target.half, bulb.y - target.half, target.half * 2, target.half * 2);
+      return;
+    }
+    ctx.save();
+    ctx.translate(bulb.x, bulb.y);
+    ctx.rotate(bulb.swing);
+    ctx.drawImage(target.canvas, -target.half, -target.half, target.half * 2, target.half * 2);
+    ctx.restore();
   }
 
-  // Draws prepared bulbs at their levels (0 to 1) and presence (See through), in the app's layer order: every
+  // Draws prepared bulbs at their levels (0 to 1) and presence (See through), turned by their `swing` if any, in the app's layer order: every
   // glow first, so no glow tints a neighbour's glass, then each bulb's unlit glass, lit glass and socket.
   function drawBulbs(ctx, bulbs) {
     ctx.save();
     ctx.globalCompositeOperation = "lighter";
-    bulbs.forEach(function (b) { blit(ctx, b.sprite.glow, b.x, b.y, b.level * b.presence); });
+    bulbs.forEach(function (b) { blit(ctx, b.sprite.glow, b, b.level * b.presence); });
     ctx.globalCompositeOperation = "source-over";
     bulbs.forEach(function (b) {
-      blit(ctx, b.sprite.unlit, b.x, b.y, b.presence);
-      blit(ctx, b.sprite.lit, b.x, b.y, b.level * b.presence);
+      blit(ctx, b.sprite.unlit, b, b.presence);
+      blit(ctx, b.sprite.lit, b, b.level * b.presence);
       // A touch of bloom, as the app's promo stills have: the lit glass again, added.
       ctx.globalCompositeOperation = "lighter";
-      blit(ctx, b.sprite.lit, b.x, b.y, BLOOM * b.level * b.presence);
+      blit(ctx, b.sprite.lit, b, BLOOM * b.level * b.presence);
       ctx.globalCompositeOperation = "source-over";
-      blit(ctx, b.sprite.socket, b.x, b.y, b.presence);
+      blit(ctx, b.sprite.socket, b, b.presence);
     });
     ctx.restore();
   }

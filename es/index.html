@@ -71,6 +71,9 @@
         ]
     }
     </script>
+    <script src="/js/bulbs.js" defer></script>
+    <script src="/js/patterns.js" defer></script>
+    <script src="/js/swing.js" defer></script>
     <script src="/js/videos.js" defer></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
 </head>
@@ -115,15 +118,15 @@
         <p data-reply="no" tabindex="-1">De acuerdo, tus visitas no se cuentan. <a href="/es/privacy/#visits">Cambiar</a></p>
     </section>
     <main id="main" class="day">
-        <section class="screen" aria-labelledby="title" data-plays>
-            <div class="picture"><video controls muted loop playsinline preload="none" poster="/media/themes.jpg" width="1280" height="720" aria-label="Vídeo: las luces en la parte superior de la pantalla de un Mac pasan de blanco cálido a Holly, Candy Cane y, por último, Gold and Silver"><source src="/media/themes.mp4" type="video/mp4"></video></div>
+        <section class="screen" aria-labelledby="title" data-swing="classic-warm holly candy-cane gold-and-silver">
+            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Las luces en la parte superior de la pantalla de un Mac pasan de blanco cálido a Holly, Candy Cane y, por último, Gold and Silver"></canvas></div>
             <div class="words">
                 <h1 id="title">Luces festivas en la parte superior de tu Mac</h1>
                 <p class="lede">Cuelgan ahí mientras trabajas, y tus clics las atraviesan.</p>
                 <a class="button" href="/es/beta/">Probar la beta gratis</a>
                 <p class="fine">Con TestFlight, de Apple</p>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button>
+            <button type="button" class="clips-pause pause" data-label-pause="Pausar las luces" data-label-play="Reanudar las luces" hidden>Pausar las luces</button>
         </section>
         <h2 class="heading">Un día bajo las luces</h2>
         <ol class="hours">
