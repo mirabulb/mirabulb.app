@@ -128,6 +128,12 @@
             </div>
             <button type="button" class="clips-pause pause" data-label-pause="ライトを一時停止" data-label-play="ライトを再生" hidden>ライトを一時停止</button>
         </section>
+        <section class="film" id="film" aria-labelledby="on-title" data-plays>
+            <h2 id="on-title" class="heading">Macで見てみる</h2>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/switch-on.mp4" data-silent="/media/switch-on-silent.mp4" poster="/media/switch-on.webp" width="1920" height="1080" aria-label="ビデオ（18秒）：Macの画面の上端に電球色のライトが灯り、2台のディスプレイに並び、クリックがライトを通り抜けてカレンダーに届く"><track kind="captions" srclang="en" label="English" src="/media/switch-on.vtt"></video></div>
+            <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button><button type="button" class="with-sound" hidden>音声付きで再生</button></div>
+            <p class="fine">音声：AIで生成</p>
+        </section>
         <h2 class="heading">ライトの下で過ごす一日</h2>
         <ol class="hours">
             <li><p class="time"><time datetime="09:00">9:00</time></p> <div class="hour"> <h3>開けば、もう灯っている</h3> <p>Mirabulbを開くとすぐにライトが下がります。メニューバーの小さな電球をクリックすると、別のテーマを選べます。アカウントも特別な許可も不要です。</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="クイックパネル：LightsとBrightness、6つのテーマ、3段階の密度、Bulb sizeとPattern" width="680" height="1088" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="クイックパネル：LightsとBrightness、6つのテーマ、3段階の密度、Bulb sizeとPattern" width="680" height="1088" loading="lazy" decoding="async"></div> </div></li>
@@ -137,15 +143,34 @@
             <li><p class="time"><time datetime="20:00">20:00</time></p> <div class="hour"> <h3>映画を観る</h3> <p>フルスクリーンAppの上では、ライトは動きを止めます。<strong>Hide</strong>を選べば、終わるまで隠れます。</p> </div></li>
             <li><p class="time"><time datetime="21:00">21:00</time></p> <div class="hour"> <h3>夜は明るさを落とす</h3> <p><strong>Dim in the evening</strong>をオンにすると、ライトは21:00に暗くなり、7:00に元に戻ります。時刻は変更できます。</p> </div></li>
         </ol>
-        <section class="moves" id="film" aria-labelledby="moves-title" data-plays>
+        <section class="moves" aria-labelledby="moves-title" data-plays>
             <h2 id="moves-title" class="heading">そして、遊んでみる</h2>
             <div class="clips">
-                <figure><div><video controls muted loop playsinline preload="none" src="/media/twinkle-steady.mp4" poster="/media/twinkle-steady.jpg" width="1280" height="720" aria-label="ビデオ：Macの画面で静かに灯る電球色のライトが、やがてきらめき始める"></video></div><figcaption><h3>11種類のパターン</h3><p>まったく動かないSteadyから、TwinkleやChaseまで。どの電球も点滅は1秒に2回までです。</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/animations.mp4" poster="/media/animations.webp" width="1280" height="720" aria-label="ビデオ：色とりどりの電球が、4つの光のパターンを順に見せる"></video></div><figcaption><h3>11種類のパターン</h3><p>まったく動かないSteadyから、TwinkleやChaseまで。どの電球も点滅は1秒に2回までです。</p></figcaption></figure>
                 <figure><div><video controls muted loop playsinline preload="none" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" aria-label="ビデオ：ポインタが通ると、電球色の電球がコードに沿って左右に分かれる"></video></div><figcaption><h3>Slide</h3><p>電球がコードに沿って分かれ、ポインタのまわりにすき間を作ります。</p></figcaption></figure>
                 <figure><div><video controls muted loop playsinline preload="none" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" aria-label="ビデオ：赤と緑の電球が揺れてポインタをよけ、やがて静まる"></video></div><figcaption><h3>Swing</h3><p>電球がポインタをよけて傾き、コードも一緒に揺れて、やがて静まります。</p></figcaption></figure>
             </div>
             <button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button>
             <p class="fine">SwingとSlide、そしてほとんどのパターンは、一度きりの購入によるロック解除に含まれます。どなたでも1分間試せます。</p>
+        </section>
+        <section class="film" aria-labelledby="film-title" data-plays>
+            <h2 id="film-title" class="heading">できること、ぜんぶ</h2>
+            <p class="coming">この動画に出てくるライトの編集機能は、バージョン1.5で登場します</p>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/everything-it-does.mp4" data-silent="/media/everything-it-does-silent.mp4" poster="/media/everything-it-does.webp" width="1920" height="1080" aria-label="ビデオ（20秒）：テーマが変わり、電球がポインタをよけ、1つの電球の形を変え、ほかの電球を塗り、最後に4つのパターンが動く"></video></div>
+            <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button><button type="button" class="with-sound" hidden>音声付きで再生</button></div>
+        </section>
+        <section class="arrange" aria-labelledby="arrange-title" data-plays>
+            <h2 id="arrange-title" class="heading">手で並べる</h2>
+            <p class="coming">バージョン1.5で登場</p>
+            <p>コードをドラッグしたり、電球の形や大きさを変えたり、色を塗ったりできます。変更はコード全体で繰り返されます。どなたでも試せますが、保存するにはロック解除が必要です。</p>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="ビデオ：ライトの編集画面で、1つの電球を下に引いて大きくし、星やピンクの丸い電球をコードに沿って塗っていく"></video></div>
+            <button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button>
+        </section>
+        <section class="film" aria-labelledby="look-title" data-plays>
+            <h2 id="look-title" class="heading">お気に入りの見た目を選ぶ</h2>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look.mp4" data-silent="/media/pick-a-look-silent.mp4" poster="/media/pick-a-look.webp" width="1920" height="1080" aria-label="ビデオ（20秒）：クイックパネルでテーマが赤と白に、次にすべての色に変わり、ライトが控えめから華やかになる"><track kind="captions" srclang="en" label="English" src="/media/pick-a-look.vtt"></video></div>
+            <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button><button type="button" class="with-sound" hidden>音声付きで再生</button></div>
+            <p class="fine">音声：AIで生成。音楽：「Happy Beats Business Moves Vol. 10」<a href="https://ende.app">Sascha Ende</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>（短く編集）</p>
         </section>
         <section class="season" aria-labelledby="season-title">
             <h2 id="season-title" class="heading">シーズンのどの時期にも、ぴったりのライトを</h2>

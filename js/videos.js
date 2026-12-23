@@ -50,6 +50,8 @@
         video.loop = false;
         video.controls = true;
         video.focus();
+        // One voice at a time.
+        document.querySelectorAll("video").forEach(function (other) { if (other !== video && !other.muted) other.pause(); });
         video.play();
       }
     };
@@ -98,9 +100,10 @@
     if (!videos.length || !button) return;
     const players = group(videos, button), soundButton = box.querySelector(".with-sound");
     if (soundButton) {
-      const video = videos[0], full = video.getAttribute("src"), captions = video.textTracks[0];
+      const video = videos[0], full = video.getAttribute("src"), captions = video.textTracks[0], shown = captions && video.querySelector("track").default;
       if (video.dataset.silent) video.src = video.dataset.silent;
-      if (captions) captions.mode = "showing";
+      // Without the sound, only a video with no words in its picture needs its captions, and its track says default.
+      if (captions) captions.mode = shown ? "showing" : "disabled";
       soundButton.hidden = false;
       soundButton.addEventListener("click", function () {
         if (captions) captions.mode = "disabled";

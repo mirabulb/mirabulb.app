@@ -543,6 +543,15 @@ a:hover {
     margin: 0;
 }
 
+/* The how-to videos on the support page, wider than its text: side by side where there's room. */
+.how-tos { --wide: min(62rem, 100vw - 2.5rem); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2.5rem 1.5rem; width: var(--wide); margin: 1.5rem calc(50% - var(--wide) / 2) 0; }
+.how-tos video,
+.how-tos video + img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0.875rem; background: #1A2132; }
+.how-tos .video-buttons { margin-top: 0.75rem; }
+.how-tos h3 { margin: 0.75rem 0 0.25rem; font-size: 1.1875rem; }
+.how-tos p { margin: 0; }
+.how-tos .lede-note { margin-top: 0.5rem; font-size: 0.875rem; }
+
 /* Text pages: privacy, support, the holding page and 404. */
 
 .page {

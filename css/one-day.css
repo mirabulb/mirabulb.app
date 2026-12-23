@@ -129,12 +129,27 @@
     .clips { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+/* A video with a section of its own: one wide frame each. */
+.film { display: grid; justify-items: center; gap: clamp(1.25rem, 3vw, 2rem); margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 74rem; }
+.frame { width: 100%; max-width: 62rem; }
+.frame video,
+.frame video + img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0.875rem; background: #1A2132; }
+.film .fine { text-align: center; }
+.film .video-buttons { align-items: center; justify-content: center; }
+
 .arrange,
 .season,
 .end { display: grid; justify-items: center; gap: 1.1rem; margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 62rem; text-align: center; }
 .arrange p,
 .season p,
 .end p { max-width: 38rem; }
+/* Says that a feature isn't out yet; hold.py takes it off once testers have the version. */
+.day .coming { padding: 0.3rem 0.9rem; border: 1px solid var(--brand); border-radius: 1.5rem; color: var(--brand); font-size: 0.9375rem; font-weight: 600; text-align: center; }
+.menu { margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 74rem; }
+.menu ul { display: grid; gap: clamp(1.75rem, 4vw, 3rem) clamp(1rem, 2.5vw, 2rem); margin: clamp(1.5rem, 4vw, 3rem) 0 0; padding: 0; list-style: none; }
+.menu h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
+.menu li p { margin-top: 0.35rem; max-width: 36rem; }
+@media (min-width: 760px) { .menu ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .strings { margin: 0.5rem 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: 1rem; width: 100%; }
 @media (min-width: 700px) { .strings { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .strings img { width: 100%; border-radius: 0.875rem; }

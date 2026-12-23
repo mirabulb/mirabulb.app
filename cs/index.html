@@ -128,6 +128,12 @@
             </div>
             <button type="button" class="clips-pause pause" data-label-pause="Pozastavit světýlka" data-label-play="Spustit světýlka" hidden>Pozastavit světýlka</button>
         </section>
+        <section class="film" id="film" aria-labelledby="on-title" data-plays>
+            <h2 id="on-title" class="heading">Podívejte se na ně na Macu</h2>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/switch-on.mp4" data-silent="/media/switch-on-silent.mp4" poster="/media/switch-on.webp" width="1920" height="1080" aria-label="Video, 18 sekund: podél horního okraje obrazovky Macu se rozsvítí řetěz teple bílých světel, visí na dvou displejích a kliknutí skrz něj projde do kalendáře"><track kind="captions" srclang="en" label="English" src="/media/switch-on.vtt"></video></div>
+            <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button><button type="button" class="with-sound" hidden>Přehrát se zvukem</button></div>
+            <p class="fine">Hlas: vytvořený umělou inteligencí</p>
+        </section>
         <h2 class="heading">Jeden den pod světýlky</h2>
         <ol class="hours">
             <li><p class="time"><time datetime="09:00">9:00</time></p> <div class="hour"> <h3>Otevřete a už visí</h3> <p>Světla visí, jakmile se Mirabulb otevře. Jiný motiv vyberete kliknutím na malou žárovku na řádku nabídek. Bez účtu a bez zvláštních oprávnění.</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="Rychlý panel: Lights a Brightness, šest motivů, tři hustoty, Bulb size a Pattern" width="680" height="1088" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="Rychlý panel: Lights a Brightness, šest motivů, tři hustoty, Bulb size a Pattern" width="680" height="1088" loading="lazy" decoding="async"></div> </div></li>
@@ -137,15 +143,34 @@
             <li><p class="time"><time datetime="20:00">20:00</time></p> <div class="hour"> <h3>Pusťte si film</h3> <p>Nad aplikací na celou obrazovku se světla nehýbou. Zvolte <strong>Hide</strong> a zmizí, dokud neskončíte.</p> </div></li>
             <li><p class="time"><time datetime="21:00">21:00</time></p> <div class="hour"> <h3>Večer je ztlumte</h3> <p>Zapněte <strong>Dim in the evening</strong> a světla se ve 21:00 ztlumí a v 7:00 zase rozjasní, nebo v časech, které nastavíte.</p> </div></li>
         </ol>
-        <section class="moves" id="film" aria-labelledby="moves-title" data-plays>
+        <section class="moves" aria-labelledby="moves-title" data-plays>
             <h2 id="moves-title" class="heading">A pak si s nimi hrajte</h2>
             <div class="clips">
-                <figure><div><video controls muted loop playsinline preload="none" src="/media/twinkle-steady.mp4" poster="/media/twinkle-steady.jpg" width="1280" height="720" aria-label="Video: teple bílá světla na obrazovce Macu klidně svítí a pak začnou blikat"></video></div><figcaption><h3>Jedenáct vzorů</h3><p>Od Steady, který se nehýbe, po Twinkle a Chase. Žádná žárovka neblikne víc než dvakrát za sekundu.</p></figcaption></figure>
+                <figure><div><video controls muted loop playsinline preload="none" src="/media/animations.mp4" poster="/media/animations.webp" width="1280" height="720" aria-label="Video: jeden řetěz barevných žárovek přehraje postupně čtyři světelné vzory"></video></div><figcaption><h3>Jedenáct vzorů</h3><p>Od Steady, který se nehýbe, po Twinkle a Chase. Žádná žárovka neblikne víc než dvakrát za sekundu.</p></figcaption></figure>
                 <figure><div><video controls muted loop playsinline preload="none" src="/media/slide.mp4" poster="/media/slide.webp" width="1280" height="720" aria-label="Video: teple bílé žárovky se po řetězu rozestoupí, když kolem projede ukazatel"></video></div><figcaption><h3>Slide</h3><p>Žárovky se po řetězu rozestoupí a nechají kolem ukazatele mezeru.</p></figcaption></figure>
                 <figure><div><video controls muted loop playsinline preload="none" src="/media/swing.mp4" poster="/media/swing.webp" width="1280" height="720" aria-label="Video: červené a zelené žárovky se vyhoupnou z cesty ukazateli a pak se ustálí"></video></div><figcaption><h3>Swing</h3><p>Žárovky se odkloní od ukazatele, řetěz se zhoupne s nimi a vše se zase ustálí.</p></figcaption></figure>
             </div>
             <button type="button" class="clips-pause pause" data-label-pause="Pozastavit videa" data-label-play="Přehrát videa" hidden>Pozastavit videa</button>
             <p class="fine">Swing, Slide a většina vzorů patří k jednorázovému odemčení. Na minutu si je může vyzkoušet každý.</p>
+        </section>
+        <section class="film" aria-labelledby="film-title" data-plays>
+            <h2 id="film-title" class="heading">Všechno, co umí</h2>
+            <p class="coming">Editor řetězu z tohoto videa přijde ve verzi 1.5</p>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/everything-it-does.mp4" data-silent="/media/everything-it-does-silent.mp4" poster="/media/everything-it-does.webp" width="1920" height="1080" aria-label="Video, 20 sekund: mění se motivy, žárovky uhýbají ukazateli, jedna žárovka se tvaruje a další se malují, pak se rozběhnou čtyři vzory"></video></div>
+            <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button><button type="button" class="with-sound" hidden>Přehrát se zvukem</button></div>
+        </section>
+        <section class="arrange" aria-labelledby="arrange-title" data-plays>
+            <h2 id="arrange-title" class="heading">Uspořádejte je ručně</h2>
+            <p class="coming">Přijde ve verzi 1.5</p>
+            <p>Táhněte za řetěz, dejte jedné žárovce nový tvar nebo velikost, nebo po něm malujte barvy. Co změníte, se po řetězu opakuje. Vyzkoušet to může každý, uložení patří k odemčení.</p>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="Video: v editoru řetězu se jedna žárovka stáhne dolů a zvětší, pak se po řetězu malují hvězdy a růžové koule"></video></div>
+            <button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button>
+        </section>
+        <section class="film" aria-labelledby="look-title" data-plays>
+            <h2 id="look-title" class="heading">Vyberte si vzhled, který se vám líbí</h2>
+            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look.mp4" data-silent="/media/pick-a-look-silent.mp4" poster="/media/pick-a-look.webp" width="1920" height="1080" aria-label="Video, 20 sekund: v rychlém panelu se motiv změní na červenou s bílou, pak na všechny barvy a řetěz přejde od nenápadného k bohatému"><track kind="captions" srclang="en" label="English" src="/media/pick-a-look.vtt"></video></div>
+            <div class="video-buttons"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button><button type="button" class="with-sound" hidden>Přehrát se zvukem</button></div>
+            <p class="fine">Hlas: vytvořený umělou inteligencí. Hudba: „Happy Beats Business Moves Vol. 10“, <a href="https://ende.app">Sascha Ende</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, zkráceno</p>
         </section>
         <section class="season" aria-labelledby="season-title">
             <h2 id="season-title" class="heading">Řetěz pro každou část sezóny</h2>
