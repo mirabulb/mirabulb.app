@@ -38,6 +38,7 @@
     background: var(--brand);
     color: var(--on-brand);
     font-weight: 600;
+    text-align: center;
     text-decoration: none;
 }
 
@@ -104,7 +105,7 @@
 .hour h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
 .hour p { max-width: 36rem; }
 .day .wide { width: 100%; margin-top: 0.75rem; border-radius: 0.875rem; }
-.panel { margin-top: 0.75rem; width: min(100%, 20rem); border-radius: 0.9rem; overflow: hidden; background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1.25rem 3rem var(--shadow); }
+.panel { margin-top: 0.75rem; padding: 0; width: min(100%, 20rem); border-radius: 0.9rem; overflow: hidden; background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1.25rem 3rem var(--shadow); }
 .panel .for-light { display: var(--show-sun); }
 .panel .for-dark { display: var(--show-moon); }
 
@@ -146,15 +147,83 @@
 .end p { max-width: 38rem; }
 /* Says that a feature isn't out yet; hold.py takes it off once testers have the version. */
 .menu { margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 74rem; }
-.menu ul { display: grid; gap: clamp(1.75rem, 4vw, 3rem) clamp(1rem, 2.5vw, 2rem); margin: clamp(1.5rem, 4vw, 3rem) 0 0; padding: 0; list-style: none; }
+.menu-parts { display: grid; gap: clamp(1.75rem, 5vw, 4rem); justify-content: center; align-items: center; margin-top: clamp(1.5rem, 4vw, 3rem); }
+.menu ul { display: grid; gap: clamp(1.75rem, 4vw, 3rem); margin: 0; padding: 0; list-style: none; }
 .menu h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
 .menu li p { margin-top: 0.35rem; max-width: 36rem; }
-@media (min-width: 760px) { .menu ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.menu .film { padding-inline: 0; padding-top: clamp(2.5rem, 6vw, 4.5rem); }
+@media (min-width: 760px) { .menu-parts { grid-template-columns: 20rem minmax(0, 28rem); } }
 .strings { margin: 0.5rem 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: 1rem; width: 100%; }
 @media (min-width: 700px) { .strings { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .strings img { width: 100%; border-radius: 0.875rem; }
 .strings p { margin-top: 0.4rem; font-weight: 600; }
 .end { padding-bottom: clamp(3.5rem, 9vw, 7rem); }
+
+/* The iPhone and iPad app: a night band on the home page, and the page about it. */
+
+.day .device { box-shadow: 0 0 0 1px rgba(251, 246, 238, 0.22), 0 1.5rem 3.5rem rgba(0, 0, 0, 0.4); background: #1A2132; }
+.day .device.phone { border-radius: 12% / 5.6%; }
+.day .device.pad { border-radius: 3.5% / 2.6%; }
+
+/* On a phone the button and its small print speak for both stores; on a wider screen the Mac's own do. */
+.day .on-phone { display: none; }
+.screen .also { color: #C5CBD8; }
+.screen .also a { color: var(--paper); }
+@media (max-width: 700px) {
+    .day .on-phone { display: inline-block; }
+    .day .on-phone + :is(.button, .fine) { display: none; }
+}
+
+.devices {
+    --brand: #FF932C;
+    --on-brand: #0E1626;
+    --paper: #FBF6EE;
+    --night: #0E1626;
+    margin-top: clamp(3.5rem, 9vw, 7rem);
+    padding: clamp(3rem, 7vw, 6rem) var(--gutter);
+    background: linear-gradient(#1A2132, #2B3752);
+    color: var(--paper);
+}
+.devices-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); margin: 0 auto; max-width: 70rem; }
+.devices-words { display: grid; justify-items: start; gap: 1.1rem; }
+.devices h2 { font-size: clamp(1.625rem, 1.1rem + 2vw, 2.75rem); }
+.devices p { max-width: 34rem; }
+.day .devices :is(.fine, p a) { color: #C5CBD8; }
+.devices-pair { display: flex; justify-content: center; align-items: flex-end; }
+.devices-pair .pad { width: 62%; }
+.devices-pair .phone { width: 31%; margin-inline-start: -9%; margin-bottom: -5%; }
+
+.phone-screen { --bar: 0rem; }
+.phone-screen .words { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: center; gap: clamp(1.5rem, 5vw, 5rem); padding-top: clamp(9rem, 15vw, 18rem); padding-bottom: 0; max-width: 66rem; text-align: start; }
+.phone-words { display: grid; justify-items: start; gap: 1.2rem; padding-bottom: 3rem; }
+.day .phone-screen .fine { margin: 0; max-width: none; }
+/* The window's lower edge cuts the phone off. */
+.phone-screen .phone { width: min(100%, 19rem); margin-bottom: -12%; }
+
+/* Keeps the phone clear of the Pause button in the corner. */
+@media (min-width: 701px) and (max-width: 1100px) {
+    .phone-screen .words { padding-inline-end: 5.5rem; }
+}
+
+.phone-rows { display: grid; gap: clamp(3rem, 7vw, 6rem); margin: 0 auto; padding: clamp(4rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 64rem; }
+.phone-rows section { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(1.5rem, 5vw, 5rem); }
+.phone-rows section:nth-child(even) .device { order: -1; }
+.phone-rows .device { justify-self: center; }
+.phone-rows .phone { width: min(70%, 17rem); }
+.phone-rows .pad { width: min(100%, 24rem); }
+.phone-rows h2 { margin-bottom: 0.75rem; font-size: clamp(1.625rem, 1.1rem + 2vw, 2.6rem); }
+.phone-rows p { max-width: 32rem; }
+.phone-rows p + p { margin-top: 0.75rem; }
+
+@media (max-width: 700px) {
+    .devices-row,
+    .phone-rows section { grid-template-columns: minmax(0, 1fr); }
+    .devices-pair { margin-top: 1rem; }
+    .phone-rows section:nth-child(even) .device { order: 0; }
+    .phone-screen .words { grid-template-columns: minmax(0, 1fr); padding-top: 12rem; text-align: center; }
+    .phone-words { justify-items: center; padding-bottom: 0.5rem; }
+    .phone-screen .phone { justify-self: center; width: 62%; margin-bottom: -30%; }
+}
 
 @media (max-width: 240px) {
     .screen h1 { font-size: 1.375rem; }
@@ -163,4 +232,10 @@
     .screen .words { padding: 7.75rem 0.5rem 4.25rem; }
     .screen .clips-pause { right: calc(50% - 1.375rem); bottom: 0.75rem; }
     .day .heading { font-size: 1.25rem; }
+    .devices h2,
+    .phone-rows h2 { font-size: 1.25rem; }
+    .phone-screen .words { padding: 7.75rem 0.5rem 0; }
+    /* The phone ends whole above a strip of its own for the Pause button. */
+    .phone-screen .words { padding-bottom: 4.25rem; }
+    .phone-screen .phone { margin-bottom: 0; }
 }
