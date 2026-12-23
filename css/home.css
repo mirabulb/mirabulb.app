@@ -64,6 +64,8 @@
 .hero-lights { position: absolute; left: 0; top: 0; width: 100%; height: 10rem; display: block; }
 .hero-inner { position: relative; max-width: 70rem; margin: 0 auto; padding: 10.25rem 1.25rem 2.5rem; display: grid; gap: 1rem; justify-items: center; text-align: center; }
 .hero h1 { font-size: clamp(2.4rem, 6.4vw, 5rem); max-width: 18ch; }
+/* The part a trial version swaps (js/versions.js); its children stay the hero grid's own rows. */
+.pitch { display: contents; }
 .hero .sub { font-family: var(--display); font-size: clamp(1.1875rem, 2vw, 1.5rem); line-height: 1.4; color: var(--on-stage); max-width: 44ch; margin: 0; text-wrap: balance; }
 .soon { font-weight: 600; margin: 0.5rem 0 0; }
 .hero .soon a, .closing .soon a { color: var(--candlelight); white-space: nowrap; }

@@ -4,6 +4,10 @@
 // website/_data/counter.json names the counter's host (docs/marketing/website.md, Ask before counting).
 (() => {
     const host = document.currentScript.dataset.host;
+    // A link to a trial version (versions.js) isn't a visit: it neither asks nor counts.
+    if (new URLSearchParams(location.search).has("version")) {
+        return;
+    }
     const storageKey = "visit-counting";
     const yearInMilliseconds = 365 * 24 * 60 * 60 * 1000;
     // Holds the answer for this page alone when the browser refuses to store it.
