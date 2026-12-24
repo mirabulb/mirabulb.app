@@ -1,0 +1,103 @@
+/* The site's color test (docs/marketing/website.md, A color test by the clock). colors.js names the set on <html>; without
+   a name, every page keeps site.css's own colors. The first value of each light-dark() is for the light page. Each set
+   gives only what differs from today's: night is the page, paper its text, as in site.css. When the test ends, this file,
+   colors.js and the winter-*.svg pictures go, and the winner moves into design/brand/tokens.json and site.css. */
+
+/* Blue hour. :root is repeated to win over site.css's light and dark rules. */
+:root:root:root[data-colors="blue-hour"] {
+    --night: light-dark(#F1F4FE, #0B1036);
+    --surface: light-dark(#FFFFFF, #151C50);
+    --paper: light-dark(#161B3D, #F3F5FF);
+    --muted: light-dark(#565F86, #A3ACD6);
+    --brand: light-dark(#8F4A00, #FFC04D);
+    --on-brand: light-dark(#FFFFFF, #0B1036);
+    --sky: #191F3B;
+    --sky-light: #2A3460;
+    --sky-words: #E4E9FA;
+    --sky-bar: rgba(17, 23, 75, 0.6);
+    --sky-picture: radial-gradient(56% 40% at 50% 60%, rgba(17, 23, 75, 0.6), transparent), url("/media/winter-blue-hour.svg") 50% 100% / cover;
+    --always-night: #0B1036;
+    --always-surface: #151C50;
+    --always-paper: #F3F5FF;
+    --always-muted: #A3ACD6;
+    --always-brand: #FFC04D;
+    --brand-more-contrast: #6F3800;
+}
+
+/* Harbor teal. :root is repeated to win over site.css's light and dark rules. */
+:root:root:root[data-colors="harbor-teal"] {
+    --night: light-dark(#F1F6F6, #081B22);
+    --surface: light-dark(#FFFFFF, #102B35);
+    --paper: light-dark(#10242A, #F3F8F7);
+    --muted: light-dark(#4F646B, #9AB2BA);
+    --brand: light-dark(#934600, #FFB14A);
+    --on-brand: light-dark(#FFFFFF, #081B22);
+    --sky: #0C262A;
+    --sky-light: #143E46;
+    --sky-words: #DFECEF;
+    --sky-bar: rgba(0, 36, 42, 0.6);
+    --sky-picture: radial-gradient(56% 40% at 50% 60%, rgba(0, 36, 42, 0.6), transparent), url("/media/winter-harbor-teal.svg") 50% 100% / cover;
+    --always-night: #081B22;
+    --always-surface: #102B35;
+    --always-paper: #F3F8F7;
+    --always-muted: #9AB2BA;
+    --always-brand: #FFB14A;
+    --brand-more-contrast: #733500;
+}
+
+/* Plum dusk. :root is repeated to win over site.css's light and dark rules. */
+:root:root:root[data-colors="plum-dusk"] {
+    --night: light-dark(#FBF5F2, #1C0D1D);
+    --surface: light-dark(#FFFFFF, #2D1730);
+    --paper: light-dark(#2B1426, #FDF3F1);
+    --muted: light-dark(#735868, #BBA0B3);
+    --brand: light-dark(#7A2A60, #FFA376);
+    --on-brand: light-dark(#FFFFFF, #1C0D1D);
+    --sky: #2F1A26;
+    --sky-light: #4D2B3E;
+    --sky-words: #F3E5EC;
+    --sky-bar: rgba(53, 14, 38, 0.6);
+    --sky-picture: radial-gradient(56% 40% at 50% 60%, rgba(53, 14, 38, 0.6), transparent), url("/media/winter-plum-dusk.svg") 50% 100% / cover;
+    --always-night: #1C0D1D;
+    --always-surface: #2D1730;
+    --always-paper: #FDF3F1;
+    --always-muted: #BBA0B3;
+    --always-brand: #FFA376;
+    --brand-more-contrast: #78295F;
+}
+
+@media (prefers-contrast: more) {
+    :root:root:root[data-colors] {
+        --muted: var(--paper);
+        --brand: light-dark(var(--brand-more-contrast), var(--always-brand));
+    }
+}
+
+/* The parts that are night in both appearances: the first screen, the devices and the Christmas page's stage. */
+[data-colors] :is(.screen, .devices) {
+    --brand: var(--always-brand);
+    --on-brand: var(--always-night);
+    --paper: var(--always-paper);
+    --night: var(--always-night);
+}
+[data-colors] .screen { background: var(--sky); }
+[data-colors] .screen.drawn .picture { background: linear-gradient(var(--sky-light) var(--bar), var(--sky) 85%); }
+[data-colors] .screen.winter.drawn .picture { background: var(--sky-picture); }
+[data-colors] .screen.drawn .menu-bar { background: var(--sky-bar); }
+[data-colors] .day .screen :is(.fine, .also),
+[data-colors] .day .devices :is(.fine, p a) { color: var(--sky-words); }
+[data-colors] .devices { background: var(--sky) linear-gradient(var(--sky), var(--sky-light)); }
+[data-colors] :is(.clips, .frame) video + img,
+[data-colors] .day .device { background: var(--sky); }
+[data-colors] .film-controls > *,
+[data-colors] .screen .clips-pause { background: color-mix(in srgb, var(--always-night) 66%, transparent); color: var(--always-paper); }
+[data-colors] .home {
+    --stage: var(--always-night);
+    --stage-top: var(--always-surface);
+    --on-stage: var(--always-paper);
+    --on-stage-muted: var(--always-muted);
+    --candlelight: var(--always-brand);
+}
+
+.trial-strip { margin: 0; padding: 0.25rem 1rem; text-align: center; background: var(--paper); color: var(--night); }
+.trial-strip a { display: inline-block; padding: 0.5rem 0; color: inherit; }

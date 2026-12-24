@@ -54,6 +54,16 @@
     // only the group's top width is sent, and 1921 for anything larger.
     const screenGroup = () => [600, 1000, 1920].find(width => screen.width <= width) ?? 1921;
 
+    // While the color test runs, which color set the page wore (colors.js). Named as app-page-evolution's evolve.py reads it.
+    const colorTest = document.documentElement.dataset.colorTest;
+    const countedInTest = new Set();
+    const countInTest = what => {
+        if (colorTest && currentAnswer() === "yes" && !countedInTest.has(what)) {
+            countedInTest.add(what);
+            send({ p: `try ${page} ${colorTest} ${what}`, e: "true" });
+        }
+    };
+
     let isViewCounted = false;
     // Browsers load some pages before anyone looks at them.
     const countViewOnce = () => {
@@ -63,6 +73,7 @@
         isViewCounted = true;
         const from = document.referrer ? new URL(document.referrer).hostname : "";
         send({ p: page, r: from === location.hostname ? "" : from, s: screenGroup() });
+        countInTest("view");
     };
 
     // site.css shows the question, or the Privacy page's current answer, from this attribute.
@@ -92,6 +103,7 @@
         const name = link && events[link.hostname];
         if (name) {
             send({ p: name, r: page, e: "true" });
+            countInTest(name);
         }
     };
 
