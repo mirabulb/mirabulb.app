@@ -432,8 +432,9 @@ a:hover {
     .language summary { min-height: 2rem; }
 }
 
-/* The question about counting visits: a strip under the header, in the page's flow. count.js sets data-visits before the
-   body is drawn; without JavaScript nothing is counted, so nothing is asked. Accept and Decline look the same on purpose. */
+/* The question about counting visits: a strip in the page's flow, under the header or the first screen (ask_on in
+   build.py). count.js sets data-visits before the body is drawn; without JavaScript nothing is counted, so nothing is
+   asked. Accept and Decline look the same on purpose. */
 
 .visit-question,
 .visit-choice,

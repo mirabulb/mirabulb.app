@@ -1,7 +1,6 @@
-// The first screen's string: the app's bulbs (bulbs.js) in a slow pattern (patterns.js), changing theme every few seconds.
-// It sways a little when the pointer or a finger passes, or when the page scrolls: a hint of the app's Swing
-// (PointerSwing.swift), at about a third of its angle, so it never competes with the words. Without JavaScript the
-// picture under the canvas shows.
+// The first screen's string: the app's bulbs (bulbs.js) in the app's patterns (patterns.js), changing theme and pattern
+// every few seconds, or at once on a click, a tap or a swipe. It always stirs a little, and it runs from the pointer or a
+// finger: a playful take on the app's Swing (PointerSwing.swift). Without JavaScript the picture under the canvas shows.
 (function () {
   "use strict";
 
@@ -10,19 +9,30 @@
   if (!ctx) return;
   const button = screen.querySelector(".pause");
   const drawing = window.MirabulbBulbs;
-  const themes = screen.dataset.swing.split(" ");
+  // "holly:wave" hangs Holly in the Wave pattern.
+  const looks = screen.dataset.swing.split(" ").map(function (look) {
+    const parts = look.split(":");
+    return { theme: parts[0], pattern: parts[1] || "drift" };
+  });
 
   const FRAME_MS = 1000 / 30;             // The app's frame cap.
   const EARLY_MS = 1;                     // Refreshes can come a hair early; without this most frames wait for one more.
   const THEME_S = 6, FADE_S = 1;
+  const ASKED_PACE = 2;                   // A look asked for fades in twice as fast. Asking again waits for it, so the lights never flash.
   const EASE_S = 1;                       // Start steady and ease in, as the app does (branding.md, Motion), and back out.
-  const WIDEST = 16 * Math.PI / 180;      // The app's bulbs swing up to 42°.
+  const WIDEST = 28 * Math.PI / 180;      // The app's bulbs swing up to 42°.
+  const SAG = 0.14, SWAG_BULBS = 5.8;     // How deep a swag hangs, by its width, and how wide it is, in bulb sizes.
+  const BREEZE = 4 * Math.PI / 180;       // How far the bulbs stir with nobody near.
+  const RUN = 1.5, DROP = 0.3;            // How far the string runs from the pointer, and how far down at most, in bulb sizes.
+  const BULB_LENGTH = 1.5;                // Holder and glow included, in bulb sizes: a small screen has less room to drop.
+  const STARTLED_S = 0.6;                 // How long the string keeps away from a finger that has left.
+  const SWIPE = 40, TAP = 10;             // In CSS pixels.
   const REACH = 240;                      // How near the pointer has to come, in CSS pixels.
   const FULL_PUSH = 40;                   // Nearer than this it pushes as hard as it can.
   const SIDE_MARGIN = 0.15;               // How far past a bulb's middle, in bulb sizes, before it swings to the other side.
   const PUSH_PACE = 12, PUSH_DAMPING = 0.6;
   const PACE = 7, DAMPING = 0.16;         // A free pendulum: about 0.9 s a swing, keeping a third of each one.
-  const CORD_PACE = 5, CORD_DAMPING = 0.2;
+  const CORD_PACE = 7, CORD_DAMPING = 0.3;
   const SETTLING = 1;                     // The damping while Pause brings the string to rest: upright in about EASE_S, with no swing past it.
   const FLOOR = 0.6;                      // The pattern stays bright, so the first look at the lights is of lit ones.
   const STEP_S = 1 / 120;
@@ -34,9 +44,9 @@
   let motion = 0;                         // From 0, lit and still, to 1, the pattern in full.
   let onScreen = true, running = false, lastFrame = 0, clock = 0;
   let width = 0, height = 0, scale = 1, size = 0, step = 0, top = 0;
-  let current = 0, shownFor = 0, levels = [];
+  let current = 0, coming = 1 % looks.length, shownFor = 0, pace = 1, levels = [];
   let bulbs = [], swags = [], sprites = {};
-  let pointer = null, lastScroll = window.scrollY;
+  let pointer = null, leaving = 0, press = null, lastScroll = window.scrollY;
 
   function clamp(value, limit) { return Math.max(-limit, Math.min(limit, value)); }
 
@@ -49,17 +59,19 @@
     canvas.height = layer.height = Math.round(height * scale);
     top = parseFloat(getComputedStyle(screen).getPropertyValue("--bar")) * parseFloat(getComputedStyle(document.documentElement).fontSize);
     size = Math.max(44, Math.min(width / 17, height * 0.17));
-    const string = drawing.layout({ width: width, swagWidth: size * 7.6, sag: 0.13, top: top, perSwag: 3, seed: 20271006 });
+    const string = drawing.layout({ width: width, swagWidth: size * SWAG_BULBS, sag: SAG, top: top, perSwag: 3, seed: 20271006 });
     const count = string.points.length / 3;
     step = width / count;
-    swags = Array.from({ length: count }, function () { return { shift: 0, speed: 0 }; });
+    swags = Array.from({ length: count }, function () { return { shift: 0, speed: 0, lift: 0, liftSpeed: 0 }; });
     bulbs = string.points.map(function (point, index) {
       const share = (point.x % step) / step;
-      return { index: index, x: point.x, y: point.y, restX: point.x, lean: point.angle, cordAngle: point.cordAngle,
+      return { index: index, x: point.x, y: point.y, restX: point.x, restY: point.y, lean: point.angle, cordAngle: point.cordAngle,
                follow: 2 * share * (1 - share), swag: Math.floor(index / 3), swing: 0, speed: 0, side: 0, presence: 1, level: 1 };
     });
     sprites = {};
-    levels = window.MirabulbPatterns.builders.drift(bulbs, Math.max(0.4, width / 1440));
+    levels = looks.map(function (look) {
+      return window.MirabulbPatterns.builders[look.pattern](bulbs, Math.max(0.4, width / 1440));
+    });
     draw();
   }
 
@@ -77,9 +89,9 @@
 
   // A string moves only between its hooks, most at its belly.
   function cordPath() {
-    const path = new Path2D(), depth = 0.26 * step;
+    const path = new Path2D(), depth = 2 * SAG * step;
     path.moveTo(0, top);
-    swags.forEach(function (swag, i) { path.quadraticCurveTo((i + 0.5) * step + swag.shift, top + depth, (i + 1) * step, top); });
+    swags.forEach(function (swag, i) { path.quadraticCurveTo((i + 0.5) * step + swag.shift, top + depth + swag.lift, (i + 1) * step, top); });
     return path;
   }
 
@@ -109,16 +121,18 @@
 
   function draw() {
     const path = cordPath(), depth = eased(motion);
+    const into = fading() ? eased((shownFor - (THEME_S - FADE_S)) / FADE_S) : 0;
     bulbs.forEach(function (bulb) {
       bulb.x = bulb.restX + bulb.follow * swags[bulb.swag].shift;
-      bulb.level = 1 - depth * (1 - FLOOR) * (1 - levels[bulb.index](clock));
+      bulb.y = bulb.restY + bulb.follow * swags[bulb.swag].lift;
+      const now = levels[current][bulb.index](clock), next = into ? levels[coming][bulb.index](clock) : now;
+      bulb.level = 1 - depth * (1 - FLOOR) * (1 - (now + into * (next - now)));
     });
-    if (!fading()) return drawTheme(ctx, themes[current], path);
-    const into = eased((shownFor - (THEME_S - FADE_S)) / FADE_S);
+    if (!into) return drawTheme(ctx, looks[current].theme, path);
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
     ctx.clearRect(0, 0, width, height);
-    addTheme(themes[current], path, 1 - into);
-    addTheme(themes[(current + 1) % themes.length], path, into);
+    addTheme(looks[current].theme, path, 1 - into);
+    addTheme(looks[coming].theme, path, into);
   }
 
   // From 0 to 1, how hard the pointer pushes a bulb; it also picks the side the bulb leans to, as PointerSwing does.
@@ -134,18 +148,28 @@
 
   function swingOn(seconds) {
     const freeDamping = held ? SETTLING : DAMPING, cordDamping = held ? SETTLING : CORD_DAMPING;
+    const flat = -2 * SAG * step * 0.85, room = height - top - SAG * step - BULB_LENGTH * size;
+    const lowest = Math.max(0, Math.min(2 * DROP * size, 2 * room));
     for (let left = seconds; left > 0; left -= STEP_S) {
-      const dt = Math.min(left, STEP_S), tug = swags.map(function () { return 0; });
+      const dt = Math.min(left, STEP_S);
+      const aside = swags.map(function () { return 0; }), away = swags.map(function () { return 0; });
       bulbs.forEach(function (bulb) {
         const push = pushOn(bulb), pace = PACE + (PUSH_PACE - PACE) * push, damping = freeDamping + (PUSH_DAMPING - freeDamping) * push;
+        const breeze = motion * BREEZE * Math.sin(1.7 * clock - bulb.restX / 170) * (1 - push);
         // Clockwise is positive here, so a bulb pushed to the right turns the other way.
-        bulb.speed += dt * (pace * pace * (-WIDEST * push * bulb.side - bulb.swing) - 2 * damping * pace * bulb.speed);
+        bulb.speed += dt * (pace * pace * (breeze - WIDEST * push * bulb.side - bulb.swing) - 2 * damping * pace * bulb.speed);
         bulb.swing = clamp(bulb.swing + dt * bulb.speed, WIDEST);
-        tug[bulb.swag] -= bulb.swing * size * 0.6;
+        aside[bulb.swag] -= bulb.swing * size * 0.6;
+        if (!push) return;
+        const x = bulb.x - pointer.x, y = bulb.y + size * 0.75 - pointer.y, distance = Math.max(1, Math.hypot(x, y));
+        aside[bulb.swag] += push * RUN * size * x / distance;
+        away[bulb.swag] += push * RUN * size * y / distance;
       });
       swags.forEach(function (swag, i) {
-        swag.speed += dt * (CORD_PACE * CORD_PACE * (tug[i] - swag.shift) - 2 * cordDamping * CORD_PACE * swag.speed);
-        swag.shift = clamp(swag.shift + dt * swag.speed, step * 0.05);
+        swag.speed += dt * (CORD_PACE * CORD_PACE * (aside[i] - swag.shift) - 2 * cordDamping * CORD_PACE * swag.speed);
+        swag.shift = clamp(swag.shift + dt * swag.speed, step * 0.14);
+        swag.liftSpeed += dt * (CORD_PACE * CORD_PACE * (away[i] - swag.lift) - 2 * cordDamping * CORD_PACE * swag.liftSpeed);
+        swag.lift = Math.max(flat, Math.min(lowest, swag.lift + dt * swag.liftSpeed));
       });
     }
     bulbs.forEach(function (bulb) {
@@ -160,7 +184,7 @@
 
   function hangsStill() {
     return bulbs.every(function (bulb) { return !bulb.swing && !bulb.speed; })
-      && swags.every(function (swag) { return Math.abs(swag.shift) < STILL_SHIFT; });
+      && swags.every(function (swag) { return Math.abs(swag.shift) < STILL_SHIFT && Math.abs(swag.lift) < STILL_SHIFT; });
   }
 
   // Pause lets a change of theme finish, so the string never stops as a mix of two.
@@ -174,11 +198,14 @@
       clock += elapsed;
       const change = held && reduceMotion.matches ? 1 : elapsed / EASE_S;
       motion = held ? Math.max(0, motion - change) : Math.min(1, motion + change);
-      if (!held || fading()) shownFor += elapsed;
+      if (!held || fading()) shownFor += elapsed * pace;
       if (shownFor >= THEME_S) {
-        shownFor -= THEME_S;
-        current = (current + 1) % themes.length;
+        shownFor = 0;
+        pace = 1;
+        current = coming;
+        coming = (current + 1) % looks.length;
       }
+      if (leaving && (leaving -= elapsed) <= 0) { leaving = 0; pointer = null; }
       swingOn(elapsed);
       draw();
       if (settled()) { running = false; return; }
@@ -202,11 +229,35 @@
   function follow(event) {
     const rect = canvas.getBoundingClientRect();
     pointer = { x: event.clientX - rect.left, y: event.clientY - rect.top };
+    leaving = 0;
   }
+
+  // Fades to the look before or after this one.
+  function change(by) {
+    if (fading()) return;
+    coming = (current + by + looks.length) % looks.length;
+    shownFor = THEME_S - FADE_S * 0.99;
+    pace = ASKED_PACE;
+    update();
+  }
+
   screen.addEventListener("pointermove", follow);
-  screen.addEventListener("pointerdown", function (event) { if (event.pointerType !== "mouse") knock(0.8); });
-  ["pointerleave", "pointercancel"].forEach(function (name) { screen.addEventListener(name, function () { pointer = null; }); });
-  screen.addEventListener("pointerup", function (event) { if (event.pointerType !== "mouse") pointer = null; });
+  screen.addEventListener("pointerdown", function (event) {
+    follow(event);
+    knock(1.6);
+    // Links and buttons keep their own click, and dragging a mouse over the words selects them.
+    press = event.target.closest("a, button") || !event.isPrimary || event.button ? null : { x: event.clientX, y: event.clientY };
+  });
+  screen.addEventListener("pointerup", function (event) {
+    if (event.pointerType !== "mouse") leaving = STARTLED_S;
+    if (!press) return;
+    const x = event.clientX - press.x, y = event.clientY - press.y;
+    press = null;
+    if (Math.hypot(x, y) < TAP) change(1);
+    else if (Math.abs(x) > SWIPE && Math.abs(x) > 1.5 * Math.abs(y) && getSelection().isCollapsed) change(x < 0 ? 1 : -1);
+  });
+  screen.addEventListener("pointercancel", function () { press = null; leaving = STARTLED_S; });
+  screen.addEventListener("pointerleave", function (event) { if (event.pointerType === "mouse") pointer = press = null; });
   window.addEventListener("scroll", function () {
     knock(clamp((window.scrollY - lastScroll) / 120, 0.35));
     lastScroll = window.scrollY;

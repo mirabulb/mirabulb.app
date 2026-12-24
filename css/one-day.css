@@ -1,35 +1,60 @@
 /* One day: the window opens as a Mac's screen, with the lights along its top, then follows a day hour by hour down one
    line. A string that sways a little opens the page (swing.js); the three feature clips move only while on screen. Loaded after site.css, whose colour roles flip with the appearance. */
 
+/* Subsets of the brand's Fraunces with its optical sizes, which the shared file leaves out: without them a headline is
+   drawn in the small-text cut. Fraunces has no Cyrillic, so Vollkorn, a warm serif close to it, draws those letters. A
+   browser fetches the second and third file only for a page that uses their letters. */
 @font-face {
-  font-family: "Fraunces";
-  font-weight: 100 900;
+  font-family: "Fraunces Display";
+  font-weight: 500 650;
   font-display: swap;
-  src: url("/fonts/fraunces-latin-soft-normal.woff2") format("woff2-variations");
+  src: url("/fonts/fraunces-latin-display.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-20FF, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: "Fraunces Display";
+  font-weight: 500 650;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-ext-display.woff2") format("woff2");
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017F;
+}
+
+@font-face {
+  font-family: "Fraunces Display";
+  font-weight: 500 650;
+  font-display: swap;
+  src: url("/fonts/vollkorn-cyrillic.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491;
 }
 
 .day {
-    --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --display: "Fraunces Display", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
     --gutter: clamp(1rem, 5vw, 4.5rem);
-    --hour: 7.5rem;
+    --hour: 10rem;
     width: 100%;
 }
 
 .day :is(h1, h2, h3) {
     margin: 0;
     font-family: var(--display);
-    font-variation-settings: "SOFT" 0, "WONK" 0;
-    font-weight: 560;
-    letter-spacing: -0.015em;
-    line-height: 1.1;
+    font-weight: 600;
+    letter-spacing: -0.012em;
+    line-height: 1.12;
     overflow-wrap: break-word;
     text-wrap: balance;
 }
 
 .day p { margin: 0; }
-.day .fine { color: var(--muted); font-size: 0.9375rem; }
-/* Narrow enough to stay clear of the Pause button in the corner. */
-.day .screen .fine { max-width: calc(100% - 6rem); margin-inline: auto; color: #C5CBD8; }
+.day .fine { max-width: 36rem; color: var(--muted); font-size: 0.9375rem; text-wrap: balance; }
+/* A press answers at once. */
+.day :is(.button, .film-controls button) { transition: scale 0.14s cubic-bezier(0.23, 1, 0.32, 1); }
+.day :is(.button, .film-controls button):active { scale: 0.96; }
+@media (prefers-reduced-motion: reduce) {
+    .day :is(.button, .film-controls button) { transition: none; }
+    .day :is(.button, .film-controls button):active { scale: none; }
+}
+.day .screen .fine { max-width: calc(100% - 2rem); margin-inline: auto; color: #C5CBD8; }
 .day img { display: block; max-width: 100%; height: auto; }
 
 .day .button {
@@ -65,8 +90,25 @@
 /* Drawn by swing.js: a sky under a menu bar, --bar tall, that the string hangs from. */
 .screen.drawn .picture { background: linear-gradient(#26304A var(--bar), #2B3752 var(--bar), #1A2132 85%); }
 .screen.drawn .picture img { display: none; }
-.screen.drawn .picture canvas { display: block; touch-action: pan-y; }
-.screen .picture > * { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.screen.drawn .picture canvas { display: block; }
+/* A sideways swipe changes the lights; up and down still scrolls the page. */
+.screen.drawn { touch-action: pan-y; }
+.screen .picture > :is(img, canvas) { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.screen .picture canvas { position: relative; }
+
+/* The desktop behind the drawn string: a winter evening with no words, so every language shares it. The sky dims behind
+   the words, which end above the hills. */
+.menu-bar { display: none; }
+.screen.winter.drawn .picture { background: radial-gradient(56% 40% at 50% 60%, rgba(20, 28, 60, 0.6), transparent), url("/media/winter.svg") 50% 100% / cover; }
+.screen.drawn .menu-bar { position: absolute; inset: 0 0 auto; display: flex; align-items: center; gap: 1rem; height: var(--bar); padding-inline: 1.25rem; background: rgba(14, 20, 44, 0.6); }
+.menu-bar i { width: 2.5rem; height: 0.375rem; border-radius: 1rem; background: rgba(251, 246, 238, 0.5); }
+.menu-bar i:last-child { margin-inline-start: auto; }
+.screen.winter .words { padding: min(20vw, 33svh) var(--gutter) 9.25rem; }
+.screen.winter .fine,
+.screen.winter .also { color: #E6E9F4; }
+
+/* The question about counting visits keeps the site's own type under this page's first screen. */
+.day .visit-question h2 { font-family: inherit; font-weight: 700; line-height: inherit; letter-spacing: 0; }
 .screen .words {
     position: relative;
     align-self: end;
@@ -74,36 +116,51 @@
     display: grid;
     justify-items: center;
     gap: clamp(0.8rem, 1.6vw, 1.4rem);
-    padding: min(29vw, 46svh) var(--gutter) clamp(2.5rem, 4vw, 5rem);
-    max-width: 58rem;
+    padding: min(24vw, 40svh) var(--gutter) clamp(2.5rem, 4vw, 5rem);
+    max-width: 76rem;
     text-align: center;
 }
 
-.screen h1 { font-size: clamp(1.75rem, 0.8rem + 4vw, 4.25rem); }
-.screen .lede { font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.375rem); line-height: 1.5; max-width: 32rem; }
+.screen h1 { font-size: clamp(2.5rem, 1.5rem + 4.2vw, 5.75rem); line-height: 1; letter-spacing: -0.018em; }
+/* The translated headlines are longer and the iPhone page's share the row with a phone: a size down keeps the button in a
+   laptop's window. */
+@media (min-width: 241px) {
+    :root:not(:lang(en)) .screen h1 { font-size: clamp(2.25rem, 1.5rem + 3.2vw, 4.75rem); }
+    :root .screen.phone-screen h1 { font-size: clamp(2.25rem, 1.4rem + 2.6vw, 4rem); }
+}
+:root:lang(ja) .day :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.25; }
+.screen .lede { font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.375rem); line-height: 1.5; max-width: 32rem; text-wrap: balance; }
 .screen .clips-pause { position: absolute; right: 1rem; bottom: 1rem; border-color: rgba(251, 246, 238, 0.45); background: rgba(14, 22, 38, 0.6); }
+/* Out of sight, for keyboards and screen readers: people who need the lights still can still stop them (WCAG 2.2.2). */
+.screen .clips-pause:not(:focus-visible) { width: 1px; min-width: 0; height: 1px; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
 
 /* On a phone the window is taller than the clip, which closes in on one swag; the words stay on its empty sky. */
 @media (max-width: 700px) {
     .screen { min-height: min(36rem, calc(100svh - 9rem)); }
-    .screen .picture > * { height: 100%; object-position: 50% 0; }
-    .screen .words { padding-top: 15rem; }
+    .screen.winter .words { padding-top: 12.5rem; padding-bottom: 7rem; }
+    .screen .words { padding-top: 12rem; }
 }
 
-.day .heading { font-size: clamp(1.625rem, 1.1rem + 2vw, 2.75rem); text-align: center; }
+.day .heading,
+.devices h2 { font-size: clamp(1.875rem, 1.2rem + 2.6vw, 3.5rem); line-height: 1.05; letter-spacing: -0.016em; }
+.day .heading { text-align: center; }
 .day > .heading { padding: clamp(3rem, 8vw, 6.5rem) var(--gutter) clamp(1.5rem, 4vw, 3rem); }
 
 /* The day: hours on the left of one line, what happens then on its right. */
 
 .hours { margin: 0 auto; padding: 0 var(--gutter); list-style: none; width: 100%; max-width: 62rem; }
 .hours > li { display: grid; grid-template-columns: var(--hour) minmax(0, 1fr); }
-.time { padding-top: 0.2rem; color: var(--brand); font-weight: 600; font-variant-numeric: tabular-nums; }
-.hour { position: relative; display: grid; gap: 0.75rem; padding: 0 0 clamp(2.75rem, 6vw, 4.5rem) clamp(1.25rem, 4vw, 3rem); border-inline-start: 2px solid var(--line); }
+.time { padding-inline-end: 1.75rem; color: var(--brand); font: 600 2.5rem/1 var(--display); letter-spacing: -0.02em; text-align: end; }
+.time small { font: 600 0.9375rem/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0.01em; }
+.hour { position: relative; display: grid; gap: 0.6rem; padding: 0 0 clamp(2.75rem, 6vw, 4.5rem) clamp(1.25rem, 4vw, 3rem); border-inline-start: 2px solid var(--line); }
 /* Each hour is a bulb on the line. */
-.hour::before { content: ""; position: absolute; inset-inline-start: calc(-0.4375rem - 1px); top: 0.55rem; width: 0.875rem; height: 0.875rem; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 0.3rem var(--night); }
+.hour::before { content: ""; position: absolute; inset-inline-start: calc(-0.4375rem - 1px); top: 0.95rem; width: 0.875rem; height: 0.875rem; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 0.3rem var(--night); }
 .hours > li:last-child .hour { padding-bottom: 0; }
-.hour h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
-.hour p { max-width: 36rem; }
+.hour h3,
+.clips h3,
+.menu h3 { font-size: clamp(1.375rem, 1.25rem + 0.4vw, 1.625rem); }
+.hour h3 { padding-top: 0.45rem; }
+.hour p { max-width: 33rem; }
 .day .wide { width: 100%; margin-top: 0.75rem; border-radius: 0.875rem; }
 .panel { margin-top: 0.75rem; padding: 0; width: min(100%, 20rem); border-radius: 0.9rem; overflow: hidden; background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1.25rem 3rem var(--shadow); }
 .panel img { width: 100%; }
@@ -114,23 +171,32 @@
 /* Too narrow for two columns: the hour stands over its story, on the line's right. */
 @media (max-width: 700px) {
     .hours > li { grid-template-columns: minmax(0, 1fr); }
-    .time { padding: 0 0 0.25rem calc(1.25rem + 2px); border-inline-start: 2px solid var(--line); }
-    .hour::before { top: -1.35rem; }
+    .time { padding: 0 0 0.6rem calc(1.25rem + 2px); border-inline-start: 2px solid var(--line); text-align: start; }
+    /* Under the section title's size, so the title still comes first on a phone. */
+    .time { font-size: 1.75rem; }
+    .hour::before { top: -1.9rem; }
     .hour { padding-inline-start: 1.25rem; }
+    .hour h3 { padding-top: 0; }
 }
 
-/* What the lights do: three clips of one size, so no feature outweighs the others. A new feature's clip is one more figure here. */
+/* What the string does for the pointer: two clips of one size. */
 .moves { display: grid; justify-items: center; margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 74rem; }
 .clips { display: grid; gap: clamp(1.75rem, 4vw, 3rem) clamp(1rem, 2.5vw, 2rem); width: 100%; margin: clamp(1.5rem, 4vw, 3rem) 0 1.5rem; }
 .clips figure { margin: 0; }
 .clips video,
 .clips video + img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0.875rem; background: #1A2132; }
 .clips figcaption { padding-top: 0.9rem; }
-.clips h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
 .clips p { margin-top: 0.35rem; max-width: 36rem; }
+.moves .lead { margin-top: 1.1rem; max-width: 38rem; text-align: center; }
 .moves .fine { margin-top: 1rem; text-align: center; }
 @media (min-width: 760px) {
-    .clips { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.look { margin-top: 0.5rem; width: 100%; }
+.hour .frame { margin-top: 0.75rem; }
+/* videos.js gives a phone the tall cut; without it the wide one fills the same frame. */
+@media (max-width: 700px) {
+    .frame :is(video[data-tall], video[data-tall] + img) { aspect-ratio: 4 / 5; object-fit: cover; }
 }
 
 /* A video with a section of its own: one wide frame each. */
@@ -139,7 +205,20 @@
 .frame video,
 .frame video + img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0.875rem; background: #1A2132; }
 .film .fine { text-align: center; }
-.film .video-buttons { align-items: center; justify-content: center; }
+/* Small buttons on the picture, in a corner. Without JavaScript the browser's own controls are there, and the line on the voice stays under them. */
+.frame { position: relative; }
+.film-controls { display: flex; align-items: center; justify-content: end; gap: 0.375rem; }
+.frame.live .film-controls { position: absolute; right: 0.625rem; bottom: 0.625rem; }
+.film-controls > * { background: rgba(14, 22, 38, 0.66); color: #FBF6EE; }
+.film-controls .voice { margin: 0; padding: 0.375rem 0.75rem; border-radius: 999px; font-size: 0.8125rem; line-height: 1.25; }
+.film-controls [hidden] { display: none; }
+.film-controls button { --round: 2.25rem; flex: none; position: relative; display: flex; align-items: center; justify-content: center; width: var(--round); height: var(--round); padding: 0; border: 1px solid rgba(251, 246, 238, 0.35); border-radius: 50%; font-size: 0; cursor: pointer; }
+.film-controls button:hover { border-color: currentColor; }
+.film-controls button:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+/* The circle looks small, and a finger still gets 44 px down and all the room between the two. */
+.film-controls button::after { content: ""; position: absolute; inset: -0.3125rem -0.1875rem; }
+.mute::before { content: ""; width: 1rem; height: 1rem; background: currentColor; mask: url("/media/sound-off.svg") center / contain no-repeat; }
+.mute.sounding::before { mask-image: url("/media/sound-on.svg"); }
 
 .arrange,
 .season,
@@ -150,7 +229,6 @@
 .menu { margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 74rem; }
 .menu-parts { display: grid; gap: clamp(1.75rem, 5vw, 4rem); justify-content: center; align-items: center; margin-top: clamp(1.5rem, 4vw, 3rem); }
 .menu ul { display: grid; gap: clamp(1.75rem, 4vw, 3rem); margin: 0; padding: 0; list-style: none; }
-.menu h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
 .menu li p { margin-top: 0.35rem; max-width: 36rem; }
 .menu > .fine { margin-top: clamp(1.5rem, 4vw, 3rem); text-align: center; }
 .menu .film { padding-inline: 0; padding-top: clamp(2.5rem, 6vw, 4.5rem); }
@@ -158,7 +236,15 @@
 .strings { margin: 0.5rem 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: 1rem; width: 100%; }
 @media (min-width: 700px) { .strings { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .strings img { width: 100%; border-radius: 0.875rem; }
+@media (min-width: 900px) { .strings { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .strings p { margin-top: 0.4rem; font-weight: 600; }
+/* What's free and what the unlock adds, side by side, with the store button under both. */
+.offer { display: grid; justify-items: center; gap: clamp(1.5rem, 4vw, 2.5rem); margin: 0 auto; padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) 0; width: 100%; max-width: 62rem; }
+.offer-parts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; width: 100%; }
+.offer-parts > div { padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 0.875rem; background: var(--surface); }
+.offer h3 { hyphens: auto; font-size: clamp(1.375rem, 1.25rem + 0.4vw, 1.625rem); }
+.offer p { margin-top: 0.5rem; }
+@media (min-width: 700px) { .offer-parts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .end { padding-bottom: clamp(3.5rem, 9vw, 7rem); }
 
 /* The iPhone and iPad app: a night band on the home page, and the page about it. */
@@ -183,12 +269,11 @@
     --night: #0E1626;
     margin-top: clamp(3.5rem, 9vw, 7rem);
     padding: clamp(3rem, 7vw, 6rem) var(--gutter);
-    background: linear-gradient(#1A2132, #2B3752);
+    background: #1A2132 linear-gradient(#1A2132, #2B3752);
     color: var(--paper);
 }
 .devices-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); margin: 0 auto; max-width: 70rem; }
 .devices-words { display: grid; justify-items: start; gap: 1.1rem; }
-.devices h2 { font-size: clamp(1.625rem, 1.1rem + 2vw, 2.75rem); }
 .devices p { max-width: 34rem; }
 .day .devices :is(.fine, p a) { color: #C5CBD8; }
 .devices-pair { display: flex; justify-content: center; align-items: flex-end; }
@@ -231,9 +316,14 @@
     .screen h1 { font-size: 1.375rem; }
     .screen { min-height: 0; }
     .screen .picture { bottom: auto; height: 7rem; }
+    .screen.winter .words { padding: 7.75rem 0.5rem 5.5rem; }
+    .screen.winter.drawn .picture { height: auto; bottom: 0; }
+    .screen .picture canvas { height: 7rem; }
     .screen .words { padding: 7.75rem 0.5rem 4.25rem; }
     .screen .clips-pause { right: calc(50% - 1.375rem); bottom: 0.75rem; }
     .day .heading { font-size: 1.25rem; }
+    .offer-parts > div { padding: 0.75rem; }
+    .offer h3 { font-size: 1.0625rem; }
     .devices h2,
     .phone-rows h2 { font-size: 1.25rem; }
     .phone-screen .words { padding: 7.75rem 0.5rem 0; }

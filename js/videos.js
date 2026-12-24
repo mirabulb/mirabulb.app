@@ -3,6 +3,7 @@
 (function () {
   "use strict";
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const narrow = matchMedia("(max-width: 700px)").matches;
 
   // iPhone refuses to start any <video> before a tap in Low Power Mode, muted ones too, but still moves pictures, and
   // Safari shows an MP4 in an <img> as one. So a refused video hands over to a picture of the same file.
@@ -50,11 +51,32 @@
         video.loop = false;
         video.controls = true;
         video.focus();
-        // One voice at a time.
-        document.querySelectorAll("video").forEach(function (other) { if (other !== video && !other.muted) other.pause(); });
+        quietOthers(video);
         video.play();
+      },
+      // The same, but on the picture itself: the voice plays once from the start, then the film goes on silent.
+      unmute: function (source) {
+        useVideo();
+        if (video.getAttribute("src") !== source) video.src = source; else video.currentTime = 0;
+        video.muted = false;
+        video.loop = false;
+        wanted = true;
+        quietOthers(video);
+        video.play();
+      },
+      mute: function () {
+        video.muted = true;
+        video.loop = true;
       }
     };
+  }
+
+  // One voice at a time.
+  function quietOthers(video) {
+    document.querySelectorAll("video").forEach(function (other) {
+      if (other === video || other.muted) return;
+      if (other.controls) other.pause(); else other.muted = other.loop = true;
+    });
   }
 
   function group(videos, button) {
@@ -88,27 +110,57 @@
     const watcher = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) onScreen.add(entry.target); else onScreen.delete(entry.target);
+        if (!entry.isIntersecting) players.forEach(function (p) { if (p.element.parentNode === entry.target && !p.element.controls) p.mute(); });
       });
       update();
     }, { threshold: 0.25 });
     videos.forEach(function (video) { watcher.observe(video.parentNode); });
-    return players;
+    return { players: players, start: function () { setHeld(false); } };
+  }
+
+  // The speaker on the picture. The line on the voice shows while the voice plays.
+  function speaker(film, video, button, voice, source) {
+    function update() {
+      button.textContent = video.muted ? button.dataset.labelSound : button.dataset.labelMute;
+      button.title = button.textContent;
+      button.classList.toggle("sounding", !video.muted);
+      if (voice) voice.hidden = video.muted;
+    }
+    video.addEventListener("volumechange", update);
+    video.addEventListener("ended", function () { film.players[0].mute(); video.play(); });
+    button.addEventListener("click", function () {
+      if (!video.muted) { film.players[0].mute(); return; }
+      film.players[0].unmute(source);
+      film.start();
+    });
+    button.hidden = false;
+    update();
   }
 
   document.querySelectorAll("[data-plays]").forEach(function (box) {
     const videos = Array.from(box.querySelectorAll("video")), button = box.querySelector(".clips-pause");
     if (!videos.length || !button) return;
-    const players = group(videos, button), soundButton = box.querySelector(".with-sound");
+    // A phone gets the tall cut, which shows less of the desk and larger bulbs.
+    if (narrow) videos.filter(function (video) { return video.dataset.tall; }).forEach(function (video) {
+      video.src = video.dataset.tall;
+      video.poster = video.dataset.tallPoster;
+    });
+    if (button.closest(".film-controls")) videos[0].parentNode.classList.add("live");
+    const film = group(videos, button), soundButton = box.querySelector(".with-sound, .mute");
     if (soundButton) {
       const video = videos[0], full = video.getAttribute("src"), captions = video.textTracks[0], shown = captions && video.querySelector("track").default;
       if (video.dataset.silent) video.src = video.dataset.silent;
       // Without the sound, only a video with no words in its picture needs its captions, and its track says default.
       if (captions) captions.mode = shown ? "showing" : "disabled";
+      if (soundButton.matches(".mute")) {
+        speaker(film, video, soundButton, box.querySelector(".voice"), full);
+        return;
+      }
       soundButton.hidden = false;
       soundButton.addEventListener("click", function () {
         if (captions) captions.mode = "disabled";
         button.hidden = soundButton.hidden = true;
-        players[0].playWithSound(full);
+        film.players[0].playWithSound(full);
       });
     }
   });
