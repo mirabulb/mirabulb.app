@@ -1,5 +1,44 @@
 /* What this design changes on every page, its home page included. Loaded after site.css, whose colours it keeps. */
 
+/* Subsets of the brand's Fraunces with its optical sizes, which the shared file leaves out: without them a headline is
+   drawn in the small-text cut. Fraunces has no Cyrillic, so Vollkorn, a warm serif close to it, draws those letters. A
+   browser fetches the second and third file only for a page that uses their letters. */
+@font-face {
+  font-family: "Fraunces Display";
+  font-weight: 500 650;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-display.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-20FF, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: "Fraunces Display";
+  font-weight: 500 650;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-ext-display.woff2") format("woff2");
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017F;
+}
+
+@font-face {
+  font-family: "Fraunces Display";
+  font-weight: 500 650;
+  font-display: swap;
+  src: url("/fonts/vollkorn-cyrillic.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491;
+}
+
+/* Headings in the brand's letters on every page, as on the home page. The question about counting is small print, so it
+   keeps the body's font. The Christmas page takes the same file instead of its own cut of Fraunces. */
+:is(h1, h2):not(#visit-question-title) {
+    font-family: "Fraunces Display", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    font-weight: 600;
+    letter-spacing: -0.012em;
+}
+:root:lang(ja) :is(h1, h2) { letter-spacing: 0; line-height: 1.25; }
+body .home:not(:lang(ja)) { --display: "Fraunces Display", "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+.page h1 { line-height: 1.1; }
+.page h2 { font-size: 1.5rem; line-height: 1.2; }
+
 /* The header and footer stand on the same centre line as the day. */
 .site-header { border-bottom: 0; }
 .site-footer { justify-content: center; text-align: center; }

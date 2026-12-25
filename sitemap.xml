@@ -468,6 +468,83 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/"/>
   </url>
   <url>
+    <loc>https://mirabulb.app/iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/"/>
+  </url>
+  <url>
+    <loc>https://mirabulb.app/cs/iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/"/>
+  </url>
+  <url>
+    <loc>https://mirabulb.app/de/iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/"/>
+  </url>
+  <url>
+    <loc>https://mirabulb.app/es/iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/"/>
+  </url>
+  <url>
+    <loc>https://mirabulb.app/fr/iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/"/>
+  </url>
+  <url>
+    <loc>https://mirabulb.app/ja/iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/"/>
+  </url>
+  <url>
+    <loc>https://mirabulb.app/uk/iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mirabulb.app/de/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mirabulb.app/es/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirabulb.app/fr/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mirabulb.app/ja/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mirabulb.app/uk/iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/"/>
+  </url>
+  <url>
     <loc>https://mirabulb.app/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mirabulb.app/privacy/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/privacy/"/>
