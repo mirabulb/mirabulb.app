@@ -137,7 +137,6 @@
 .day .wide { width: 100%; margin-top: 0.75rem; border-radius: 0.875rem; }
 .panel { margin-top: 0.75rem; padding: 0; width: min(100%, 20rem); border-radius: 0.9rem; overflow: hidden; background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1.25rem 3rem var(--shadow); }
 .panel img { width: 100%; }
-.panel.three-ways { width: min(100%, 30rem); justify-self: start; margin-inline: 0; }
 .panel .for-light { display: var(--show-sun); }
 .panel .for-dark { display: var(--show-moon); }
 
@@ -185,6 +184,9 @@
 .frame { position: relative; }
 .film-controls { display: flex; align-items: center; justify-content: end; gap: 0.375rem; }
 .frame.live .film-controls { position: absolute; right: 0.625rem; bottom: 0.625rem; }
+/* Clear of the Dock and of the tray, which the films show in that corner. */
+.shows-dock .frame.live .film-controls { top: 0.625rem; bottom: auto; }
+.shows-tray .frame.live .film-controls { right: auto; left: 0.625rem; }
 .film-controls > * { background: rgba(14, 22, 38, 0.66); color: #FBF6EE; }
 .film-controls .voice { margin: 0; padding: 0.375rem 0.75rem; border-radius: 999px; font-size: 0.8125rem; line-height: 1.25; }
 .film-controls [hidden] { display: none; }

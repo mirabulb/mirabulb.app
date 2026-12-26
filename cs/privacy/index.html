@@ -73,8 +73,8 @@
     </header>
     <main id="main" class="page">
         <h1>Soukromí</h1>
-        <p class="updated">Naposledy aktualizováno 24. prosince 2026</p>
-        <p class="lede"><strong>Aplikace Mirabulb nesbírá žádná data, na Macu, iPhonu ani iPadu. Tento web nepoužívá cookies, nic nenačítá z jiných webů a vaše návštěvy počítá, jen když souhlasíte. Kromě této odpovědi do vašeho prohlížeče nic neukládá.</strong></p>
+        <p class="updated">Naposledy aktualizováno 26. prosince 2026</p>
+        <p class="lede"><strong>Aplikace Mirabulb nesbírá žádná data, na Macu, iPhonu ani iPadu. Pokud na iPhonu nebo iPadu zapnete Weather, Apple dostane vaši zaokrouhlenou polohu kvůli předpovědi a my ji nikdy neuvidíme. Tento web nepoužívá cookies, nic nenačítá z jiných webů a vaše návštěvy počítá, jen když souhlasíte. Kromě této odpovědi do vašeho prohlížeče nic neukládá.</strong></p>
 
         <h2>Aplikace</h2>
         <p>Mirabulb nemá účet ani sledování. Ve výchozím stavu se nikdy nepřipojuje k internetu.</p>
@@ -85,10 +85,11 @@
             <li>Diagnostické zprávy v systémovém protokolu Macu, které ho nikdy neopouštějí a skrývají podrobnosti.</li>
         </ul>
         <p>Pro See Through, Swing a Slide čte Mirabulb na vašem Macu polohu ukazatele, dokud světla svítí. Polohu nikdy neukládá ani nikam neposílá.</p>
+        <p>Pokud je v About <strong>Share Performance Report</strong> (macOS 26 a novější), uchovává Mirabulb denní zprávy, které o něm macOS vytváří: jak moc využíval procesor a grafiku, jak rychle se otevřel a kdy se zasekl, spolu s modelem vašeho Macu, vaším formátem oblasti, údajem, zda byl zapnutý Úsporný režim, a verzemi macOS a Mirabulbu. Na vašem Macu zůstávají 30 dní. Opustí ho, jen když kliknete na <strong>Share Performance Report</strong> a vyberete, kdo je dostane.</p>
         <p>Chcete-li odstranit vše, ukončete Mirabulb, smažte aplikaci a smažte její složku kontejneru v Knihovně.</p>
 
         <h2>Na iPhonu a iPadu</h2>
-        <p>Aplikace ani její widgety se nikdy nepřipojují k internetu. Aplikace funguje bez jakéhokoli oprávnění a žádá o něj, jen když použijete něco, co ho potřebuje: od verze 1.4, aby přidala uloženou tapetu do vašich fotek; od verze 1.5, aby přečetla vaše kalendáře, když klepnete na <strong>Add from Calendar…</strong>. Co si aplikace a její widgety ukládají, zůstává ve vašem zařízení:</p>
+        <p>Aplikace se připojuje k internetu jen kvůli funkci <strong>Weather</strong>, pokud ji vaše verze má a zapnete ji. Widgety se nepřipojují nikdy. Aplikace funguje bez jakéhokoli oprávnění a žádá o něj, jen když použijete něco, co ho potřebuje: pro Weather o vaši přibližnou polohu; od verze 1.4, aby přidala uloženou tapetu do vašich fotek; od verze 1.5, aby přečetla vaše kalendáře, když klepnete na <strong>Add from Calendar…</strong>. Kromě zaokrouhlené polohy, kterou Weather posílá společnosti Apple, zůstává vše, co si aplikace a její widgety ukládají, ve vašem zařízení:</p>
         <ul>
             <li>Motiv, vzor a odpočet, které jste vybrali, a ty, které jste nastavili jednotlivým widgetům.</li>
             <li>Pokud odpočítáváte do vlastních dnů, třeba do narozenin: název a datum každého z nich a to, co pro něj vyberete, například světla.</li>
@@ -97,7 +98,10 @@
         </ul>
         <p>Odpočet čte datum a oblast zařízení, aby našel nejbližší svátek, a nic z toho neukládá.</p>
         <p>Od verze 1.5: když klepnete na <strong>Add from Calendar…</strong>, iOS se zeptá, zda Mirabulb smí číst vaše kalendáře. Mirabulb pak ve vašem zařízení zobrazí vaše narozeniny a další každoroční dny a uloží jen ty, které přidáte. Přístup můžete zase odebrat v Nastavení zařízení.</p>
+        <p>Pokud vaše verze má <strong>Weather</strong>, je tato funkce vypnutá, dokud ji nezapnete ve <strong>Widgets</strong>. iOS se pak zeptá, zda Mirabulb smí používat vaši přibližnou polohu. Když je aplikace otevřená, Mirabulb zjistí vaši polohu, zaokrouhlí ji asi na 11 km a přibližně dvakrát denně ji pošle společnosti Apple kvůli předpovědi. Na pozadí místo toho použije poslední zaokrouhlenou polohu.</p>
+        <p>My vaši polohu nikdy nedostaneme. Apple vidí vaši IP adresu jako při každém připojení. <a href="https://developer.apple.com/weatherkit/get-started/">Apple uvádí</a>, že polohu používá jen pro předpověď, nespojuje ji s vámi a mezi požadavky ji nesleduje. Mirabulb uchovává poslední zaokrouhlenou polohu a předpověď ve vašem zařízení a obojí smaže, když Weather vypnete. Pokud přístup odeberete v Nastavení, Mirabulb přestane polohu posílat a obojí smaže, až by je příště potřeboval.</p>
         <p>Od verze 1.4 se uložená tapeta stane jednou z vašich fotek. Pokud používáte Fotky na iCloudu, Apple ji tam uchovává stejně jako ostatní.</p>
+        <p>Pokud má vaše verze v About <strong>Share Performance Report</strong>, uchovává Mirabulb denní zprávy, které o něm iOS vytváří: jak moc využíval procesor, grafiku a paměť, jak dlouho byl otevřený, jak rychle se otevřel a kdy se zasekl, spolu s modelem vašeho zařízení, vaším formátem oblasti, údajem, zda byl zapnutý Úsporný režim, a verzemi iOS a Mirabulbu. Na vašem zařízení zůstávají 30 dní a do jeho záloh se neukládají. Opustí ho, jen když klepnete na <strong>Share Performance Report</strong> a vyberete, kdo je dostane.</p>
         <p>Pokud iPhone nebo iPad zálohujete, obsahuje tato nastavení i záloha, ale kopii vaší fotky ne. Chcete-li odstranit vše, co si aplikace ukládá, smažte ji. Uložené tapety zůstanou ve vašich fotkách.</p>
 
         <h2>Odkazy v aplikaci</h2>
