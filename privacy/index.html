@@ -73,8 +73,8 @@
     </header>
     <main id="main" class="page">
         <h1>Privacy</h1>
-        <p class="updated">Last updated 28 December 2026</p>
-        <p class="lede"><strong>The Mirabulb app collects no data, on Mac, iPhone or iPad. If you turn on Weather, Apple gets your rounded location for the forecast, and we never see it. This website sets no cookies, loads nothing from other sites and counts your visits only if you say yes. It stores nothing in your browser but that answer.</strong></p>
+        <p class="updated">Last updated 30 December 2026</p>
+        <p class="lede"><strong>The Mirabulb app collects no data, on Mac, iPhone, iPad, Apple TV or Apple Vision Pro. If you turn on Weather, Apple gets your rounded location for the forecast, and we never see it. This website sets no cookies, loads nothing from other sites and counts your visits only if you say yes. It stores nothing in your browser but that answer.</strong></p>
 
         <h2>The app</h2>
         <p>Mirabulb has no account and no tracking. By default it never connects to the internet.</p>
@@ -82,11 +82,14 @@
         <ul>
             <li>Your settings, including each display’s ID, which lets the string hang its own way on each screen.</li>
             <li>Which Settings page you used last, and whether you have seen the welcome.</li>
+            <li>The days you add, such as a birthday: each one’s name, date and theme.</li>
             <li>Diagnostic messages in your Mac’s system log, which never leave it and hide their details.</li>
         </ul>
+        <p>Mirabulb works without any permission, and asks for one only when you use what needs it: for <strong>Add from Calendar…</strong>, to read your calendar, on your Mac, for birthdays and yearly days, of which it keeps only the days you pick; for <strong>Weather</strong>, if your version has it, your location.</p>
         <p>For See Through, Swing and Slide, Mirabulb reads where the pointer is, on your Mac, while the lights are on. It never stores the position or sends it anywhere.</p>
-        <p>If your version has <strong>Weather</strong>, it’s off until you turn it on in <strong>Settings ▸ Days</strong>. macOS then asks whether Mirabulb may use your location. While it’s on, Mirabulb takes your location about twice a day, rounds it to about 11 km and sends it to Apple for the forecast. We never receive it, and Mirabulb doesn’t keep it.</p>
+        <p>If your version has <strong>Weather</strong>, it’s off until you turn it on. macOS then asks whether Mirabulb may use your location. While it’s on, Mirabulb takes your location about twice a day, rounds it to about 11 km and sends it to Apple for the forecast. We never receive it, and Mirabulb doesn’t keep it.</p>
         <p>Apple sees your IP address, as with any connection. <a href="https://developer.apple.com/weatherkit/get-started/">Apple says</a> it uses the location only for the forecast, doesn’t link it to you and doesn’t track it between requests. The forecast stays on your Mac, in a folder only Mirabulb and its widget use, and is deleted when you turn Weather off.</p>
+        <p>If your version has <strong>Weather for</strong> under Weather, you can choose a city instead of sharing your location. Mirabulb then never asks for your location and sends Apple the city’s place instead. The city you chose stays on your device, and searching for one sends nothing.</p>
         <p>If About has <strong>Share Performance Report</strong> (macOS 26 and later), Mirabulb keeps the daily reports that macOS makes about it: how much it used the processor and graphics, how fast it opened and when it hung, with your Mac’s model, your region format, whether Low Power Mode was on, and the macOS and Mirabulb versions. They stay on your Mac for 30 days. They leave it only if you click <strong>Share Performance Report</strong> and choose who gets them.</p>
         <p>To remove everything, quit Mirabulb, delete the app and delete its container folder in your Library.</p>
 
@@ -101,10 +104,17 @@
         <p>The countdown reads your device’s date and region to find the next holiday, and stores neither.</p>
         <p>From version 1.5, if you tap <strong>Add from Calendar…</strong>, iOS asks whether Mirabulb may read your calendars. Mirabulb then lists your birthdays and other yearly days, on your device, and keeps only the ones you add. You can take the access back in the Settings app.</p>
         <p>If your version has <strong>Weather</strong>, it’s off until you turn it on in <strong>Widgets</strong>. iOS then asks whether Mirabulb may use your approximate location. While the app is open, Mirabulb takes your location, rounds it to about 11 km and sends it to Apple for the forecast, about twice a day. In the background it uses the last rounded location instead.</p>
+        <p>If your version has <strong>Weather for</strong> under Weather, you can choose a city instead of sharing your location. Mirabulb then never asks for your location and sends Apple the city’s place instead. The city you chose stays on your device, and searching for one sends nothing.</p>
         <p>We never receive your location. Apple sees your IP address, as with any connection. <a href="https://developer.apple.com/weatherkit/get-started/">Apple says</a> it uses the location only for the forecast, doesn’t link it to you and doesn’t track it between requests. Mirabulb keeps the last rounded location and the forecast on your device, and deletes both when you turn Weather off. If you take the access back in the Settings app, Mirabulb stops sending the location and deletes both the next time it would need them.</p>
         <p>From version 1.4, a wallpaper you save becomes one of your photos. If you use iCloud Photos, Apple keeps it there like the others.</p>
         <p>If your version has <strong>Share Performance Report</strong> in About, Mirabulb keeps the daily reports that iOS makes about it: how much it used the processor, graphics and memory, how long it was open, how fast it opened and when it hung, with your device’s model, your region format, whether Low Power Mode was on, and the iOS and Mirabulb versions. They stay on your device for 30 days and out of its backups. They leave it only if you tap <strong>Share Performance Report</strong> and choose who gets them.</p>
         <p>If you back up your iPhone or iPad, the backup holds these settings too, but not the copy of your photo. To remove everything the app keeps, delete the app. Wallpapers you saved stay in your photos.</p>
+
+        <h2>On Apple TV and Apple Vision Pro</h2>
+        <p>On both, the app contacts only the App Store, to show the unlock and to buy or restore it. What it keeps stays on your device: the lights, the scene and the other settings you chose and, on Vision Pro, the days you add: each one’s name, date and lights.</p>
+        <p>On Apple TV, the app never asks for a permission.</p>
+        <p>On Vision Pro, the app works without any permission. It asks for one only when you choose <strong>Light Up the Room</strong>: to find your walls, so it can hang lights along them. What it learns about your room stays on the device and is never saved.</p>
+        <p>To remove everything the app keeps, delete the app.</p>
 
         <h2>Links in the app</h2>
         <p>About links to this site, to Mirabulb’s page on the App Store and to a mail message for feedback. A link opens in your browser, the App Store or your mail app. What they do is covered by their own policies. Send Feedback fills in Mirabulb’s version, your macOS version and your Mac’s model, and you see the message before you send it.</p>
@@ -114,7 +124,7 @@
         <p>Apple sells and delivers the unlock and handles payment and refunds, under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. We receive sales totals, never who bought.</p>
 
         <h2>Reports from Apple</h2>
-        <p>If you choose to share analytics with app developers in the settings of your Mac, iPhone or iPad, Apple gives us crash reports and statistics that don’t identify you.</p>
+        <p>If you choose to share analytics with app developers in the settings of your Mac, iPhone, iPad, Apple TV or Apple Vision Pro, Apple gives us crash reports and statistics that don’t identify you.</p>
 
         <h2>TestFlight</h2>
         <p>If you test Mirabulb through Apple’s TestFlight, Apple gives us crash reports and shows us when you installed it, which version you have and how often you open it. If you joined through a public link, we don’t see your name or email address, unless you send feedback with it. We use this only to fix and improve Mirabulb. <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple’s TestFlight privacy page</a> explains its part.</p>

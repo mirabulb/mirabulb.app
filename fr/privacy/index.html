@@ -73,8 +73,8 @@
     </header>
     <main id="main" class="page">
         <h1>Confidentialité</h1>
-        <p class="updated">Dernière mise à jour le 28 décembre 2026</p>
-        <p class="lede"><strong>L’app Mirabulb ne collecte aucune donnée, sur Mac, iPhone ou iPad. Si vous activez Weather, Apple reçoit votre position arrondie pour les prévisions, et nous ne la voyons jamais. Ce site ne dépose aucun cookie, ne charge rien depuis d’autres sites et ne compte vos visites que si vous acceptez. À part cette réponse, il ne stocke rien dans votre navigateur.</strong></p>
+        <p class="updated">Dernière mise à jour le 30 décembre 2026</p>
+        <p class="lede"><strong>L’app Mirabulb ne collecte aucune donnée, sur Mac, iPhone, iPad, Apple TV ou Apple Vision Pro. Si vous activez Weather, Apple reçoit votre position arrondie pour les prévisions, et nous ne la voyons jamais. Ce site ne dépose aucun cookie, ne charge rien depuis d’autres sites et ne compte vos visites que si vous acceptez. À part cette réponse, il ne stocke rien dans votre navigateur.</strong></p>
 
         <h2>L’app</h2>
         <p>Mirabulb n’a ni compte ni suivi. Par défaut, il ne se connecte jamais à Internet.</p>
@@ -82,11 +82,14 @@
         <ul>
             <li>Vos réglages, y compris l’identifiant de chaque écran, qui permet à la guirlande de pendre à sa façon sur chaque écran.</li>
             <li>La dernière page des réglages que vous avez utilisée, et si vous avez vu l’écran d’accueil.</li>
+            <li>Les dates que vous ajoutez, comme un anniversaire : le nom, la date et le thème de chacune.</li>
             <li>Des messages de diagnostic dans le journal système de votre Mac, qui n’en sortent jamais et masquent leurs détails.</li>
         </ul>
+        <p>Mirabulb fonctionne sans aucune autorisation et n’en demande une que si vous utilisez une fonction qui en a besoin : pour <strong>Add from Calendar…</strong>, lire votre calendrier, sur votre Mac, à la recherche d’anniversaires et de dates annuelles, dont il ne garde que celles que vous choisissez ; pour <strong>Weather</strong>, si votre version l’a, votre position.</p>
         <p>Pour See Through, Swing et Slide, Mirabulb lit la position du pointeur, sur votre Mac, pendant que les lumières sont allumées. Il ne l’enregistre jamais et ne l’envoie nulle part.</p>
-        <p>Si votre version a <strong>Weather</strong>, cette fonction est désactivée jusqu’à ce que vous l’activiez dans <strong>Settings ▸ Days</strong>. macOS demande alors si Mirabulb peut utiliser votre position. Tant qu’elle est activée, Mirabulb relève votre position environ deux fois par jour, l’arrondit à environ 11 km et l’envoie à Apple pour les prévisions. Nous ne la recevons jamais, et Mirabulb ne la garde pas.</p>
+        <p>Si votre version a <strong>Weather</strong>, cette fonction est désactivée jusqu’à ce que vous l’activiez. macOS demande alors si Mirabulb peut utiliser votre position. Tant qu’elle est activée, Mirabulb relève votre position environ deux fois par jour, l’arrondit à environ 11 km et l’envoie à Apple pour les prévisions. Nous ne la recevons jamais, et Mirabulb ne la garde pas.</p>
         <p>Apple voit votre adresse IP, comme pour toute connexion. <a href="https://developer.apple.com/weatherkit/get-started/">Apple indique</a> n’utiliser la position que pour les prévisions, ne pas l’associer à vous et ne pas la suivre d’une requête à l’autre. Les prévisions restent sur votre Mac, dans un dossier que seuls Mirabulb et son widget utilisent, et sont supprimées quand vous désactivez Weather.</p>
+        <p>Si votre version a <strong>Weather for</strong> sous Weather, vous pouvez choisir une ville au lieu de partager votre position. Mirabulb ne demande alors jamais votre position et envoie à Apple celle de la ville. La ville choisie reste sur votre appareil, et en chercher une n’envoie rien.</p>
         <p>Si About contient <strong>Share Performance Report</strong> (macOS 26 ou version ultérieure), Mirabulb garde les rapports quotidiens que macOS établit sur l’app : combien elle a utilisé le processeur et la carte graphique, à quelle vitesse elle s’est ouverte et quand elle s’est bloquée, avec le modèle de votre Mac, votre format de région, si le mode Économie d’énergie était activé, et les versions de macOS et de Mirabulb. Ils restent 30 jours sur votre Mac. Ils n’en sortent que si vous cliquez sur <strong>Share Performance Report</strong> et choisissez qui les reçoit.</p>
         <p>Pour tout supprimer, quittez Mirabulb, supprimez l’app et supprimez son dossier conteneur dans votre Bibliothèque.</p>
 
@@ -101,10 +104,17 @@
         <p>Le compte à rebours lit la date et la région de votre appareil pour trouver la prochaine fête, et n’enregistre ni l’une ni l’autre.</p>
         <p>À partir de la version 1.5, si vous touchez <strong>Add from Calendar…</strong>, iOS demande si Mirabulb peut lire vos calendriers. Mirabulb affiche alors, sur votre appareil, vos anniversaires et autres dates annuelles, et ne garde que celles que vous ajoutez. Vous pouvez retirer cet accès dans les Réglages de l’appareil.</p>
         <p>Si votre version a <strong>Weather</strong>, cette fonction est désactivée jusqu’à ce que vous l’activiez dans <strong>Widgets</strong>. iOS demande alors si Mirabulb peut utiliser votre position approximative. Quand l’app est ouverte, Mirabulb relève votre position, l’arrondit à environ 11 km et l’envoie à Apple pour les prévisions, environ deux fois par jour. En arrière-plan, elle utilise à la place la dernière position arrondie.</p>
+        <p>Si votre version a <strong>Weather for</strong> sous Weather, vous pouvez choisir une ville au lieu de partager votre position. Mirabulb ne demande alors jamais votre position et envoie à Apple celle de la ville. La ville choisie reste sur votre appareil, et en chercher une n’envoie rien.</p>
         <p>Nous ne recevons jamais votre position. Apple voit votre adresse IP, comme pour toute connexion. <a href="https://developer.apple.com/weatherkit/get-started/">Apple indique</a> n’utiliser la position que pour les prévisions, ne pas l’associer à vous et ne pas la suivre d’une requête à l’autre. Mirabulb garde la dernière position arrondie et les prévisions sur votre appareil, et supprime les deux quand vous désactivez Weather. Si vous retirez l’accès dans les Réglages, Mirabulb cesse d’envoyer la position et supprime les deux la prochaine fois qu’elle en aurait besoin.</p>
         <p>À partir de la version 1.4, un fond d’écran enregistré devient l’une de vos photos. Si vous utilisez Photos iCloud, Apple l’y conserve comme les autres.</p>
         <p>Si votre version a <strong>Share Performance Report</strong> dans About, Mirabulb garde les rapports quotidiens qu’iOS établit sur l’app : combien elle a utilisé le processeur, la puce graphique et la mémoire, combien de temps elle a été ouverte, à quelle vitesse elle s’est ouverte et quand elle s’est bloquée, avec le modèle de votre appareil, votre format de région, si le mode Économie d’énergie était activé, et les versions d’iOS et de Mirabulb. Ils restent 30 jours sur votre appareil et ne sont pas inclus dans ses sauvegardes. Ils n’en sortent que si vous touchez <strong>Share Performance Report</strong> et choisissez qui les reçoit.</p>
         <p>Si vous sauvegardez votre iPhone ou iPad, la sauvegarde contient aussi ces réglages, mais pas la copie de votre photo. Pour supprimer tout ce que l’app garde, supprimez l’app. Les fonds d’écran enregistrés restent dans vos photos.</p>
+
+        <h2>Sur Apple TV et Apple Vision Pro</h2>
+        <p>Sur les deux, l’app ne contacte que l’App Store, pour présenter le déverrouillage et pour l’acheter ou le restaurer. Ce qu’elle garde reste sur votre appareil : les lumières, la scène et les autres réglages que vous avez choisis et, sur Vision Pro, les dates que vous ajoutez : le nom, la date et les lumières de chacun.</p>
+        <p>Sur Apple TV, l’app ne demande jamais d’autorisation.</p>
+        <p>Sur Vision Pro, l’app fonctionne sans aucune autorisation. Elle n’en demande une que lorsque vous choisissez <strong>Light Up the Room</strong> : pour trouver vos murs et y accrocher des lumières. Ce qu’elle apprend sur votre pièce reste sur l’appareil et n’est jamais enregistré.</p>
+        <p>Pour supprimer tout ce que l’app garde, supprimez l’app.</p>
 
         <h2>Liens dans l’app</h2>
         <p>« About » renvoie vers ce site, vers la page de Mirabulb sur l’App Store et vers un e-mail pour vos retours. Un lien s’ouvre dans votre navigateur, l’App Store ou votre app de messagerie, dont les pratiques relèvent de leurs propres politiques. « Send Feedback » renseigne la version de Mirabulb, votre version de macOS et le modèle de votre Mac, et vous voyez le message avant de l’envoyer.</p>
@@ -114,7 +124,7 @@
         <p>Apple vend et fournit le déverrouillage et gère le paiement et les remboursements, selon <a href="https://www.apple.com/legal/privacy/">la politique de confidentialité d’Apple</a>. Nous recevons les totaux des ventes, jamais l’identité des acheteurs.</p>
 
         <h2>Rapports d’Apple</h2>
-        <p>Si vous choisissez de partager des données d’analyse avec les développeurs dans les réglages de votre Mac, iPhone ou iPad, Apple nous transmet des rapports de plantage et des statistiques qui ne vous identifient pas.</p>
+        <p>Si vous choisissez de partager des données d’analyse avec les développeurs dans les réglages de votre Mac, iPhone, iPad, Apple TV ou Apple Vision Pro, Apple nous transmet des rapports de plantage et des statistiques qui ne vous identifient pas.</p>
 
         <h2>TestFlight</h2>
         <p>Si vous testez Mirabulb avec TestFlight d’Apple, Apple nous transmet les rapports de plantage et nous montre quand vous l’avez installé, votre version et la fréquence à laquelle vous l’ouvrez. Si vous participez par un lien public, nous ne voyons ni votre nom ni votre adresse e-mail, sauf si vous envoyez des commentaires avec elle. Nous n’utilisons cela que pour corriger et améliorer Mirabulb. <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">La page d’Apple sur la confidentialité de TestFlight</a> explique son rôle.</p>
