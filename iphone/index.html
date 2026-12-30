@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>Mirabulb for iPhone and iPad: holiday lights widgets</title>
+    <title>Mirabulb for iPhone and iPad: lights, widgets and wallpapers</title>
     <meta name="description" content="Real-looking holiday lights for your Home Screen, a countdown to the next holiday or a birthday, and a quiet night that fills the screen. Free, no ads, no tracking.">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/">
@@ -18,7 +18,7 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="Mirabulb for iPhone and iPad: holiday lights widgets">
+    <meta property="og:title" content="Mirabulb for iPhone and iPad: lights, widgets and wallpapers">
     <meta property="og:description" content="Real-looking holiday lights for your Home Screen, a countdown to the next holiday or a birthday, and a quiet night that fills the screen. Free, no ads, no tracking.">
     <meta property="og:url" content="https://mirabulb.app/iphone/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -45,7 +45,7 @@
         "@type": "SoftwareApplication",
         "name": "Mirabulb",
         "url": "https://mirabulb.app/iphone/",
-        "description": "Real-looking holiday lights for your Home Screen, a countdown to the next holiday or a birthday, and a quiet night that fills the screen. Free, no ads, no tracking.",
+        "description": "A string of real-looking holiday lights for your Home Screen, 46 cities and countries behind it, and a countdown to the days you care about. Free to try, no ads, no tracking.",
         "operatingSystem": "iOS 18 or later, iPadOS 18 or later",
         "applicationCategory": "LifestyleApplication",
         "installUrl": "https://apps.apple.com/app/id6849975157",
@@ -63,7 +63,6 @@
     <script src="/js/bulbs.js" defer></script>
     <script src="/js/patterns.js" defer></script>
     <script src="/js/swing.js" defer></script>
-    <script src="/js/videos.js" defer></script>
     <link rel="stylesheet" href="/css/colors.css">
     <script src="/js/colors.js" data-round="colors-1" data-starts="2026-12-28" data-ends="2027-02-22"></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
@@ -97,19 +96,20 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen phone-screen" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="A string of holiday lights changes from warm white to Holly, Candy Cane, then Gold and Silver"></canvas></div>
-            <div class="words">
-                <div class="phone-words">
-                    <h1 id="title">Holiday lights for your Home Screen</h1>
-                    <p class="lede">Glass bulbs across your widgets, and a countdown to the next holiday, or a birthday.</p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="A string of warm white bulbs sways over a cabin in the snow at night"></canvas>
+                <div class="words">
+                    <h1 id="title">Holiday lights for your iPhone and iPad</h1>
+                    <p class="lede">A string of glass bulbs for your Home Screen, your wallpaper and the whole screen at night, with a city behind it.</p>
                     <a class="button" href="https://apps.apple.com/app/id6849975157">Get it on the App Store</a>
-                    <p class="fine">Free, for iOS 18 and iPadOS 18 or later. Not in the EU yet</p>
+                    <p class="fine">Free to try. One-time unlock, no&nbsp;subscription. iOS 18 and iPadOS 18 or later. Not in the EU yet</p>
+                    <p class="fine review">You’re seeing version 1.11, which is with Apple for review. The App Store has 1.1 today.</p>
                 </div>
-                <img class="device phone" src="/media/iphone-widgets.webp" alt="An iPhone Home Screen with three Mirabulb widgets: a countdown to Christmas and two strings of lights" width="660" height="1434" decoding="async">
+                <button type="button" class="clips-pause pause" data-label-pause="Pause the lights" data-label-play="Play the lights" hidden>Pause the lights</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Pause the lights" data-label-play="Play the lights" hidden>Pause the lights</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -122,41 +122,50 @@
         <p data-reply="yes" tabindex="-1">Thank you. Your visits are counted from now on. <a href="/privacy/#visits">Change this</a></p>
         <p data-reply="no" tabindex="-1">OK, your visits aren’t counted. <a href="/privacy/#visits">Change this</a></p>
     </section>
-        <div class="phone-rows">
-            <section>
-                <div>
-                    <h2>Tap a widget, and it twinkles</h2>
-                    <p>String of Lights comes in small, medium and large, and extra large on iPad. Tap one on the Home Screen: its bulbs twinkle for a minute, then rest.</p>
-                    <p>There’s a <strong>Twinkle</strong> control for Control Center, the Lock Screen and the Action button too.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-widgets.webp" alt="An iPad Home Screen with Mirabulb widgets: a countdown to Christmas and strings of lights" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Fill the screen with a quiet night</h2>
-                    <p>Lights over a cabin in the dark, with the time and the days to go, and snow in winter. The screen stays on, so your iPhone or iPad can stand on a shelf. In Low Power Mode it sleeps as usual.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-holly.webp" alt="An iPhone filled by a snowy night under red and green bulbs, with the time and the days to Christmas" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Count down to Christmas, or a birthday</h2>
-                    <p>Halloween, Christmas, New Year or a day of your own, on the Home Screen and the Lock Screen. We never see the name or date you add.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-app.webp" alt="The Mirabulb app on an iPhone, with the Holly theme, the Twinkle pattern and a countdown to the next holiday" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Nine themes, seven patterns</h2>
-                    <p>From Classic Warm to Candy Cane, Gold and Silver and Pumpkin Patch. Widgets follow the theme you pick in the app, or each has its own.</p>
-                    <p>No bulb flashes more than twice a second. With Reduce Motion, the lights stay steady.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-app.webp" alt="The Mirabulb app on an iPad, with nine themes, the pattern, the countdown and pictures of the widgets" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-        </div>
+
+        <section class="row styles" aria-labelledby="widgets-title">
+            <div>
+                <h2 id="widgets-title">Lights on your Home Screen</h2>
+                <p>A string over your scene, a ring, a border or a jar that fills up: choose a style or make your own. Tap a widget and its bulbs twinkle for a minute, then rest.</p>
+                <p>They come in small, medium and large, and extra large on iPad.</p>
+                <p>There’s a <strong>Twinkle</strong> control for Control Center, the Lock Screen and the Action button too.</p>
+                <p class="fine">Every widget is free. A city behind the bulbs comes with the unlock.</p>
+            </div>
+            <img src="/media/iphone-widget-styles.webp" alt="Four Mirabulb widgets that count three days to New Year: a string over a bridge, a jar of lights, a ring of lights and a border of lights" width="454" height="654" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="night-title">
+            <div>
+                <h2 id="night-title">A night that fills the screen</h2>
+                <p>Stand your iPhone or iPad on a shelf, and it shows a scene or a city under the lights, with the time and the days to go.</p>
+                <p>The screen stays on while it shows. In Low Power Mode it sleeps as usual.</p>
+                <p class="fine">The general scenes are free. Cities and countries come with the one-time unlock, and you can preview each one first.</p>
+            </div>
+            <img src="/media/screen-iphone.webp" alt="An iPhone filled by a snowy lane in Tokyo at night under a string of red and white lanterns" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="days-title">
+            <div>
+                <h2 id="days-title">Count down to your day</h2>
+                <p>Christmas, New Year, a birthday or a trip, on the Home Screen and the Lock Screen. For the last 24 days, the Advent String lights up a little more each day.</p>
+                <p>We never see the names or dates you add.</p>
+                <p class="fine">Counting to any day is free, and one day of your own can change the lights. More days with their own lights come with the unlock.</p>
+            </div>
+            <img src="/media/screen-iphone-countdown.webp" alt="Mirabulb’s Countdown screen on iPhone: two days to New Year, with a calendar whose days light up" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row pad" aria-labelledby="wallpaper-title">
+            <div>
+                <h2 id="wallpaper-title">Keep it as your wallpaper</h2>
+                <p>Save a scene with your lights to Photos, still or as a Live Photo, and set it on your Lock Screen. Your own photo works too.</p>
+                <p class="fine">Wallpapers of cities and countries come with the unlock.</p>
+            </div>
+            <img src="/media/screen-ipad.webp" alt="An iPad filled by New York harbor at night, with the Statue of Liberty under a string of red, white and blue bulbs" width="1376" height="1032" loading="lazy" decoding="async">
+        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">On your Mac, they hang along the top</h2>
-            <p>Mirabulb for Mac puts a string on every display, and your clicks go straight through it. Free to try.</p>
+            <h2 id="end-title">On your Mac, they hang along the top</h2>
+            <p>One purchase unlocks Mirabulb on your Mac, iPhone, iPad, Apple TV and Vision Pro.</p>
             <a class="button" href="/">See Mirabulb for Mac</a>
             <p class="fine">No account, no ads and no tracking. <a href="/privacy/">Privacy policy</a></p>
         </section>

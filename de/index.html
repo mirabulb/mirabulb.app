@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -48,7 +48,7 @@
                 "name": "Mirabulb",
                 "url": "https://mirabulb.app/de/",
                 "description": "Echt wirkende Lichterkette oben an deinem Mac-Bildschirm. Menüleisten-App, Klicks gehen hindurch. Kostenlos ausprobieren.",
-                "operatingSystem": "macOS 15 or later",
+                "operatingSystem": "macOS 15, iOS 18, iPadOS 18 or later",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "installUrl": "https://apps.apple.com/app/id6849975157",
                 "image": "https://mirabulb.app/media/share.png",
@@ -109,19 +109,27 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen winter" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><div class="menu-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas role="img" aria-label="Lichter am oberen Rand eines Mac-Bildschirms wechseln von Warmweiß zu Holly, Candy Cane und dann Gold and Silver"></canvas></div>
-            <div class="words">
-                <h1 id="title">Eine Lichterkette für den oberen Rand deines Mac-Bildschirms</h1>
-                <p class="lede">Sie hängen da, während du arbeitest, und deine Klicks gehen einfach hindurch.</p>
-                <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Im App Store laden</a>
-                <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Im Mac App Store laden</a>
-                <p class="fine on-phone">Kostenlos auf iPhone und iPad (noch nicht in der EU), auf dem Mac kostenlos zum Ausprobieren</p>
-                <p class="fine">Kostenlos ausprobieren. Einmalige Freischaltung, kein&nbsp;Abo. macOS 15 oder neuer</p>
-                <p class="also">Auch für <a href="#iphone">iPhone und iPad</a></p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="Eine Kette warmweißer Birnen schwingt nachts über einer Hütte im Schnee"></canvas>
+                <div class="words">
+                    <h1 id="title">Festliche Lichter für jeden Bildschirm zu Hause</h1>
+                    <p class="lede">Glasbirnen hängen am oberen Rand deines Mac-Bildschirms. Dieselben Lichter füllen deinen Fernseher, dein iPhone und iPad und den Raum um deine Vision Pro.</p>
+                    <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Im App Store laden</a>
+                    <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Im Mac App Store laden</a>
+                    <p class="fine">Kostenlos ausprobieren. Einmalige Freischaltung für alle deine Geräte, kein&nbsp;Abo. Ab macOS 15</p>
+                    <p class="fine review">Du siehst Version 1.11, die Apple gerade prüft. Im App Store gibt es heute 1.5 für den Mac und 1.1 für iPhone und iPad.</p>
+                    <ul class="where" aria-label="Deine Geräte">
+                        <li><a href="#mac">Mac</a></li>
+                        <li><a href="#iphone">iPhone und iPad</a></li>
+                        <li><a href="#tv">Apple TV</a></li>
+                        <li><a href="#vision">Vision Pro</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Lichter anhalten" data-label-play="Lichter abspielen" hidden>Lichter anhalten</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Lichter anhalten" data-label-play="Lichter abspielen" hidden>Lichter anhalten</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -134,72 +142,129 @@
         <p data-reply="yes" tabindex="-1">Danke. Deine Besuche werden ab jetzt gezählt. <a href="/de/privacy/#visits">Ändern</a></p>
         <p data-reply="no" tabindex="-1">Okay, deine Besuche werden nicht gezählt. <a href="/de/privacy/#visits">Ändern</a></p>
     </section>
-        <section class="moves" id="film" aria-labelledby="moves-title">
-            <h2 id="moves-title" class="heading">Die Kette bewegt sich wie eine echte</h2>
+
+        <section class="moves" id="mac" aria-labelledby="moves-title">
+            <h2 id="moves-title">Auf deinem Mac bewegt sie sich wie eine echte Lichterkette</h2>
             <p class="lead">Birnen und Kette haben Gewicht. Fahr mit dem Zeiger hindurch: Sie weichen aus, schwingen und kommen zur Ruhe, und deine Klicks gehen an das Fenster darunter.</p>
             <div class="clips">
-                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Video: Rote und grüne Birnen schwingen dem Zeiger aus dem Weg und kommen dann zur Ruhe"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div><figcaption><h3>Swing</h3><p>Birnen weichen dem Zeiger aus, die Kette schwingt mit, und alles kommt wieder zur Ruhe.</p></figcaption></figure>
+                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Video: Rote und grüne Birnen schwingen dem Zeiger aus dem Weg und kommen dann zur Ruhe"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div><figcaption><h3>Swing</h3><p>Birnen weichen dem Zeiger aus, und die Kette schwingt mit.</p></figcaption></figure>
                 <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-slide.mp4" poster="/media/close-slide.webp" width="1280" height="720" aria-label="Video: Warmweiße Birnen gleiten an der Kette auseinander, wenn der Zeiger vorbeikommt"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div><figcaption><h3>Slide</h3><p>Birnen rücken an der Kette auseinander und lassen um den Zeiger eine Lücke.</p></figcaption></figure>
+                <figure class="shows-tray" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/arrange-wide.mp4" poster="/media/arrange-wide.webp" data-tall="/media/arrange-tall.mp4" data-tall-poster="/media/arrange-tall.webp" width="1280" height="720" aria-label="Video: Die Lichterkette wird tiefer gezogen, dann wird ein Stern aus der Palette gezogen und ersetzt eine Birne"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div><figcaption><h3>Von Hand anordnen</h3><p>Zieh die Kette tiefer oder zieh einen Stern darauf. Sie bleibt so, wie du sie lässt.</p></figcaption></figure>
             </div>
-            <p class="fine">Slide und Swing gehören zur einmaligen Freischaltung, und eine Minute lang kann sie jeder ausprobieren. Ohne sie werden Birnen nahe am Zeiger durchsichtig.</p>
+            <p class="fine">Swing, Slide und das Behalten deiner Anordnung gehören zur einmaligen Freischaltung. Ausprobieren kann sie jeder.</p>
         </section>
-        <section class="arrange" aria-labelledby="arrange-title" data-plays>
-            <h2 id="arrange-title" class="heading">Ordne sie von Hand an</h2>
-            <p>Zieh an der Kette, gib einer Birne eine neue Form oder Größe oder male Farben darauf. Was du änderst, wiederholt sich entlang der Kette. Ausprobieren kann es jeder; behalten kannst du es mit der Freischaltung.</p>
-            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="Video: Im Editor der Lichterkette wird eine Birne nach unten gezogen und vergrößert, dann werden Sterne und rosa Kugeln entlang der Kette gemalt"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div>
+
+        <section class="window" aria-labelledby="window-title">
+            <div class="window-words">
+                <h2 id="window-title">Erst ansehen, dann aufhängen</h2>
+                <p>In Mirabulbs eigenem Fenster hängt deine Kette live. Geh die Themen durch, wähle eine Stadt oder dimme die Birnen, und dein Bildschirm macht mit.</p>
+                <p>Für die kleinen Dinge klickst du auf die Birne in der Menüleiste.</p>
+                <p class="fine review">Ab Version 1.11, die Apple gerade prüft.</p>
+            </div>
+            <div class="mac"><img src="/media/window.webp" alt="Das Fenster von Mirabulb: links Themen zur Auswahl, rechts eine lebendige Kette warmer Birnen über einem verschneiten Marktplatz bei Nacht" width="898" height="490" loading="lazy" decoding="async"></div>
         </section>
-        <section class="season" aria-labelledby="season-title">
-            <h2 id="season-title" class="heading">Eine Kette für jede Zeit der Saison</h2>
-            <p>Warmweiß, Holly und Candy Cane für den Winter. Gold and Silver für Neujahr. Kürbisse, Fledermäuse und Geister für den Oktober. Insgesamt zwölf Themen, acht Birnenformen und elf Muster.</p>
-            <p>Von Steady, das sich nie bewegt, bis Twinkle und Chase. Keine Birne blinkt öfter als zweimal pro Sekunde.</p>
-            <div class="look" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look-wide.mp4" poster="/media/pick-a-look-wide.webp" width="1280" height="720" aria-label="Video: Eine Lichterkette wechselt von Classic Warm zu Holly, Candy Cane und dann Gold and Silver"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div></div>
-            <ul class="strings">
-                <li><img src="/media/shelf-classic-warm.webp" alt="Classic Warm: warmweiße Kerzenbirnen an einer grünen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Classic Warm</p></li>
-                <li><img src="/media/shelf-holly.webp" alt="Rote und grüne Kerzenbirnen an einer grünen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
-                <li><img src="/media/shelf-candy-cane.webp" alt="Rote und weiße Kugelbirnen an einer weißen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
-                <li><img src="/media/shelf-gold-and-silver.webp" alt="Goldene und silberne Kugelbirnen an einer schwarzen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
-                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Orange Kürbislaternen-Birnen an einer grünen Kette" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
-                <li><img src="/media/shelf-ghosts.webp" alt="Ghosts: fliederfarbene und limettengrüne Geisterbirnen an einer schwarzen Lichterkette" width="1400" height="575" loading="lazy" decoding="async"><p>Ghosts</p></li>
+
+        <section class="calm" aria-labelledby="calm-title">
+            <h2 id="calm-title">Ruhig genug für einen Arbeitstag</h2>
+            <div class="calm-parts">
+                <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Video: Bei gedrückter Wahltaste schaltet ein Klick auf die Birne in der Menüleiste die Lichter aus und ein weiterer wieder ein"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div></div>
+                <ul>
+                    <li><h3>Klicks gehen einfach hindurch</h3><p>Die Lichter nehmen deiner Arbeit nie einen Klick oder die Tastatur weg.</p></li>
+                    <li><h3>Aus für einen Anruf</h3><p>Beim Teilen des Bildschirms sind sie zu sehen. Klick <span class="keys">mit gedrückter Wahltaste</span> auf die Birne in der Menüleiste, und sie sind weg. Noch einmal, und sie sind wieder da.</p></li>
+                    <li><h3>Ruhig beim Film</h3><p>Über einer App im Vollbild halten die Lichter still, oder sie verschwinden, wenn dir das lieber ist.</p></li>
+                    <li><h3>Abends gedimmt</h3><p>Sie können um 21 Uhr dunkler werden und morgens zurückkommen, oder zu den Zeiten, die du einstellst.</p></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="pocket" id="iphone" aria-labelledby="devices-title">
+            <h2 id="devices-title">Dieselben Lichter auf iPhone und iPad</h2>
+            <p class="lead">Häng eine Kette als Widget über deinen Home-Bildschirm oder fülle den ganzen Bildschirm mit einer Stadt bei Nacht.</p>
+            <div class="group">
+                <figure class="pad"><img src="/media/screen-ipad.webp" alt="Ein iPad zeigt nachts den Hafen von New York mit der Freiheitsstatue unter einer Kette roter, weißer und blauer Birnen" width="1376" height="1032" loading="lazy" decoding="async"><figcaption>New York auf dem iPad</figcaption></figure>
+                <figure class="phone" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/screen-iphone.mp4" poster="/media/screen-iphone.webp" width="660" height="1434" aria-label="Ein iPhone zeigt nachts eine verschneite Gasse in Tokio unter einer Kette roter und weißer Laternen"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div><figcaption>Tokio auf dem iPhone</figcaption></figure>
+                <figure class="phone"><img src="/media/screen-iphone-countdown.webp" alt="Der Bildschirm „Countdown“ von Mirabulb auf dem iPhone: zwei Tage bis Neujahr und ein Kalender, dessen Tage aufleuchten" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Countdown auf dem iPhone</figcaption></figure>
+            </div>
+            <a class="button" href="https://apps.apple.com/app/id6849975157">Im App Store laden</a>
+            <p class="fine">Kostenlos ausprobieren. Städte und Länder gehören zur einmaligen Freischaltung, die für alle deine Geräte gilt. Ab iOS 18 und iPadOS 18. Noch nicht in der EU</p>
+            <p class="fine review">Ab Version 1.11, die Apple gerade prüft.</p>
+            <p class="more"><a href="/de/iphone/">Mehr über Mirabulb für iPhone und iPad</a></p>
+        </section>
+
+        <section class="stage" id="tv" aria-labelledby="tv-title">
+            <h2 id="tv-title">Für deinen Fernseher, wenn nichts läuft</h2>
+            <p class="lead">Fülle dein Apple TV mit einem See unter Nordlichtern, einem ruhigen Kaminfeuer oder einem Abend in Wien, oben entlang mit Lichtern. Auf Wunsch kommen die Uhrzeit und die Tage bis zum Fest dazu.</p>
+            <figure class="tv"><img src="/media/tv-lake.webp" alt="Ein Fernseher zeigt nachts einen See mit Hütte und Nordlichtern unter einer Kette warmweißer Birnen, dazu die Uhrzeit und die Tage bis Neujahr" width="1920" height="1080" loading="lazy" decoding="async"></figure>
+            <div class="pair">
+                <figure class="tv" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/tv-fireplace.mp4" poster="/media/tv-fireplace.webp" width="1280" height="720" aria-label="Ein Fernseher zeigt ein brennendes Kaminfeuer mit einer Kette bunter Birnen am Sims"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div><figcaption>Kamin</figcaption></figure>
+                <figure class="tv"><img src="/media/tv-vienna.webp" alt="Ein Fernseher zeigt das Riesenrad in Wien an einem Winterabend unter roten, grünen und goldenen Birnen" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Wien</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb für Apple TV wird gerade von Apple geprüft und ist noch nicht im App Store.</p>
+            <p class="fine">Der Kamin und die allgemeinen Szenen sind kostenlos. Städte und Länder gehören zur einmaligen Freischaltung. Ab tvOS 18</p>
+        </section>
+
+        <section class="stage" id="vision" aria-labelledby="vision-title">
+            <h2 id="vision-title">Mit der Vision Pro mitten im Raum</h2>
+            <p class="lead">Hänge eine Lichterkette oder einen ganzen Lichtervorhang an deine eigene Wand, und sie bleiben, wo du sie aufhängst. Öffne daneben eine Stadt wie ein Fenster.</p>
+            <div class="pair">
+                <figure><img src="/media/vision-curtain.webp" alt="Ein Wohnzimmer mit einem Vorhang warmweißer Lichter an der hinteren Wand" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Ein Vorhang aus Lichtern</figcaption></figure>
+                <figure><img src="/media/vision-prague.webp" alt="Dasselbe Wohnzimmer mit einem breiten Fenster auf eine Brücke in Prag bei Nacht" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Prag als Fenster</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb für Vision Pro wird gerade von Apple geprüft und ist noch nicht im App Store.</p>
+            <p class="fine">Kostenlos ausprobieren. Städte, Länder und weitere Looks gehören zur einmaligen Freischaltung. Ab visionOS 26</p>
+        </section>
+
+        <section class="shelf" aria-labelledby="shelf-title">
+            <h2 id="shelf-title">Häng eine Stadt hinter deine Lichter</h2>
+            <p class="lead">Jeder Ort ist für Mirabulb gezeichnet und bringt eine Kette in seinen eigenen Farben mit. Er folgt deinem Tag: Morgenlicht am Morgen, helle Fenster bei Nacht, Schnee im Winter.</p>
+            <figure class="cities" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/cities.mp4" poster="/media/cities.webp" width="1280" height="720" aria-label="Video: Prag, New York und Tokio bei Nacht auf einem Mac-Bildschirm, nacheinander, jede Stadt unter ihrer eigenen Lichterkette"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div><figcaption>Prag, New York und Tokio auf dem Mac, mit der Freischaltung</figcaption></figure>
+            <ul class="cards" tabindex="0" aria-labelledby="shelf-title">
+                <li><img src="/media/card-lisbon.webp" alt="Lissabon: Eine gelbe Straßenbahn fährt eine Straße mit gekachelten Häusern hinauf, unter Kerzenbirnen in Gelb, Weiß und Rot" width="660" height="880" loading="lazy" decoding="async"><h3>Lissabon</h3><p>Yellow Tram</p></li>
+                <li><img src="/media/card-cairopyramids.webp" alt="Kairo: Kamele rasten bei Sonnenuntergang an den Pyramiden, unter Kugeln in Sand, Rot und Violett" width="660" height="880" loading="lazy" decoding="async"><h3>Kairo</h3><p>Desert Evening</p></li>
+                <li><img src="/media/card-sanfranciscofog.webp" alt="San Francisco: Eine rote Brücke steht im Abendnebel, unter Kerzenbirnen in Orange, Weiß und Blau" width="660" height="880" loading="lazy" decoding="async"><h3>San Francisco</h3><p>Orange in the Fog</p></li>
+                <li><img src="/media/card-kyiv.webp" alt="Kyjiw: Eine blaue Standseilbahn fährt an Herbstbäumen vorbei bergauf, unter Kerzenbirnen in Orange, Gold und Weiß" width="660" height="880" loading="lazy" decoding="async"><h3>Kyjiw</h3><p>Chestnuts in Autumn</p></li>
+                <li><img src="/media/card-riosugar.webp" alt="Rio de Janeiro: Segelboote kreuzen in der Bucht unter einem hohen Felsen, unter Kerzenbirnen in vielen Farben" width="660" height="880" loading="lazy" decoding="async"><h3>Rio de Janeiro</h3><p>Sunset over the Bay</p></li>
+                <li><img src="/media/card-copenhagencanal.webp" alt="Kopenhagen: Bunte Häuser säumen nachts einen Kanal, unter Kugeln in Gelb, Rot und Blau" width="660" height="880" loading="lazy" decoding="async"><h3>Kopenhagen</h3><p>Harbor Houses</p></li>
+                <li><img src="/media/card-hongkongharbor.webp" alt="Hongkong: Eine Dschunke mit roten Segeln fährt durch den Hafen, unter Kugeln in Rot, Gold und Grün" width="660" height="880" loading="lazy" decoding="async"><h3>Hongkong</h3><p>Red Sail</p></li>
+                <li><img src="/media/card-edinburghcastle.webp" alt="Edinburgh: Eine Burg steht auf einem verschneiten Felsen, unter Kugeln in Violett, Grün und Silber" width="660" height="880" loading="lazy" decoding="async"><h3>Edinburgh</h3><p>Heather Hills</p></li>
             </ul>
-            <p class="fine">Classic Warm, Classic Multicolor und Classic Cool sind das ganze Jahr kostenlos, Pumpkin Patch, Bats und Ghosts den ganzen Oktober. Die anderen Themen gehören zur einmaligen Freischaltung.</p>
+            <ul class="names">
+                <li><strong>Europa</strong> <span>Charkiw, Kyjiw, Lwiw, Odesa, Chișinău, Prag, Warschau, Danzig, Wien, Budapest, Kopenhagen, Rom, Athen, Istanbul, Stockholm, Oslo, Berlin, München, Hamburg, Paris, London, Edinburgh, Dublin, Amsterdam, Brügge, Brüssel, Venedig, Barcelona, Madrid, Lissabon</span></li>
+                <li><strong>Amerika</strong> <span>New York, Chicago, San Francisco, Rio de Janeiro, Buenos Aires</span></li>
+                <li><strong>Asien</strong> <span>Tokio, Peking, Seoul, Hongkong, Singapur</span></li>
+                <li><strong>Afrika</strong> <span>Kairo, Kapstadt</span></li>
+                <li><strong>Länder</strong> <span>Ukraine, Tschechien, Deutschland, USA</span></li>
+            </ul>
+            <p class="fine">Städte und Länder gehören zur einmaligen Freischaltung, und alle kannst du vorher in der Vorschau sehen. Die allgemeinen Szenen, von der Hütte im Schnee bis zum Hafen, sind kostenlos.</p>
+            <p class="fine review">Ab Version 1.11, die Apple gerade prüft.</p>
         </section>
+
+        <section class="days" aria-labelledby="days-title">
+            <h2 id="days-title">Lichter für deine Tage, das ganze Jahr</h2>
+            <p class="lead">Die Szenen gehen mit der Jahreszeit, und die Kette kann mit deinen Tagen gehen.</p>
+            <div class="year"><picture><source media="(max-width: 700px)" srcset="/media/year-tall.webp" width="720" height="900"><img src="/media/year.webp" alt="Eine gezeichnete Straße mit Fachwerkhäusern in Frühling, Sommer, Herbst und Winter, nebeneinander unter einer warmweißen Lichterkette" width="1736" height="728" loading="lazy" decoding="async"></picture></div>
+            <ul class="facts">
+                <li><h3>Countdown</h3><p>Das Herunterzählen bis zu einem Feiertag, Geburtstag oder einer Reise ist kostenlos, und ein eigener Tag kann die Lichter wechseln. Weitere Tage mit eigenen Lichtern gehören zur Freischaltung.</p></li>
+                <li><h3>Weather</h3><p>Lass die Kette dem Wetter draußen folgen. Das ist aus, bis du es einschaltest, und gehört zur Freischaltung.</p></li>
+                <li><h3>Hours Ahead</h3><p>Ein Widget mit einer Birne für jede Stunde, gefärbt danach, wie warm es wird. Kostenlos.</p></li>
+            </ul>
+            <p class="fine review">Ab Version 1.11, die Apple gerade prüft.</p>
+        </section>
+
         <section class="offer" aria-labelledby="offer-title">
-            <h2 id="offer-title" class="heading">Kostenlos behalten, einmal zahlen für den Rest</h2>
+            <h2 id="offer-title">Kostenlos ausprobieren, einmal zahlen für den Rest</h2>
             <div class="offer-parts">
-                <div><h3>Kostenlos</h3><p>Drei klassische Looks mit Kerzenbirnen, die Muster Steady und Twinkle, alle Displays, See through und das Dimmen am Abend, so lange du willst. Das Halloween-Paket ist den ganzen Oktober kostenlos.</p></div>
-                <div><h3>Mit der einmaligen Freischaltung</h3><p>Alle Themen, Birnenformen und Muster, Slide und Swing und die Ketten, die du von Hand gestaltest. Du zahlst einmal, ohne Abo, und die Familienfreigabe ist dabei.</p></div>
+                <div><h3>Kostenlos</h3><ul><li>Drei klassische Themen, das ganze Jahr</li><li>Jede allgemeine Szene</li><li>Widgets für Mac, iPhone und iPad</li><li>Jeder Mac-Bildschirm und Dimmen am Abend</li><li>Countdowns bis zu jedem Tag</li><li>Eine Vorschau jeder Stadt und jedes Landes</li></ul></div>
+                <div><h3>Mit der einmaligen Freischaltung</h3><ul><li>Alle 46 Städte und Länder</li><li>Jedes Thema, jede Birnenform, jedes Muster</li><li>Lichter, die dem Wetter und all deinen Tagen folgen</li><li>Swing, Slide und die Ketten, die du anordnest</li><li>Auf allen deinen Geräten, mit Familienfreigabe</li></ul></div>
             </div>
-            <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Im Mac App Store laden</a>
+            <p class="fine review">Ab Version 1.11, die Apple gerade prüft.</p>
         </section>
-        <h2 class="heading">Ein Tag unter den Lichtern</h2>
-        <ol class="hours">
-            <li><p class="time"><time datetime="09:00">9<small> Uhr</small></time></p> <div class="hour"> <h3>Öffnen, und sie hängen</h3> <p>Die Lichter hängen, sobald Mirabulb geöffnet ist. Klicke auf die kleine Birne in der Menüleiste, um ein anderes Thema zu wählen. Kein Account, keine besonderen Berechtigungen.</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="Das schnelle Menü: Lights und Brightness, sechs Themen, drei Dichten, Bulb size und Pattern" width="680" height="1150" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="Das schnelle Menü: Lights und Brightness, sechs Themen, drei Dichten, Bulb size und Pattern" width="680" height="1150" loading="lazy" decoding="async"></div> </div></li>
-            <li><p class="time"><time datetime="16:00">16<small> Uhr</small></time></p> <div class="hour"> <h3>Schließ ein zweites Display an</h3> <p>Die Lichter hängen auf jedem Display und in jedem Space. Willst du sie nur auf einem Bildschirm, wähle ihn in Settings.</p> <img class="wide" src="/media/displays.webp" alt="Zwei Displays nebeneinander, jedes mit einer warmweißen Lichterkette am oberen Rand" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
-            <li><p class="time"><time datetime="17:00">17<small> Uhr</small></time></p> <div class="hour"> <h3>Für einen Anruf ausschalten</h3> <p>Beim Teilen des Bildschirms sind die Lichter zu sehen. Klicke bei gedrückter Wahltaste auf die Birne in der Menüleiste, und sie sind aus; noch einmal, und sie sind wieder da.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Video: Ein Klick mit gedrückter Wahltaste auf die Birne in der Menüleiste schaltet die Lichter aus, ein weiterer wieder ein"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div></div> </div></li>
-            <li><p class="time"><time datetime="20:00">20<small> Uhr</small></time></p> <div class="hour"> <h3>Schau einen Film</h3> <p>Über einer Vollbild-App bleiben die Lichter ruhig. Wähle <strong>Hide</strong>, und sie verschwinden, bis du fertig bist.</p> </div></li>
-            <li><p class="time"><time datetime="21:00">21<small> Uhr</small></time></p> <div class="hour"> <h3>Lass sie am Abend dunkler werden</h3> <p>Schalte <strong>Dim in the evening</strong> ein, und die Lichter werden um 21 Uhr dunkler und um 7 Uhr wieder heller, oder zu den Zeiten, die du festlegst.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/evening-dim-wide.mp4" poster="/media/evening-dim-wide.webp" width="1280" height="720" aria-label="Video: Um 21 Uhr werden die Lichter über einem abendlichen Schreibtisch dunkler, um 7 Uhr sind sie wieder hell"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Video anhalten" data-label-play="Video abspielen" hidden>Video anhalten</button></div></div></div> </div></li>
-        </ol>
-        <section class="devices" id="iphone" aria-labelledby="iphone-title">
-            <div class="devices-row">
-                <div class="devices-words">
-                    <h2 id="iphone-title">Dieselben Lichter auf deinem iPhone und iPad</h2>
-                    <p>Häng dir eine Lichterkette als Widget auf den Home-Bildschirm oder lass sie über einer stillen Nacht den ganzen Bildschirm füllen. Tippe auf ein Widget, und seine Birnen funkeln und ruhen dann.</p>
-                    <a class="button" href="https://apps.apple.com/app/id6849975157">Im App Store laden</a>
-                    <p class="fine">Kostenlos, für iOS 18 und iPadOS 18 oder neuer. Noch nicht in der EU</p>
-                    <p><a href="/de/iphone/">Mehr über Mirabulb für iPhone und iPad</a></p>
-                </div>
-                <div class="devices-pair">
-                    <img class="device pad" src="/media/ipad-night.webp" alt="Ein iPad, gefüllt von einer verschneiten Nacht unter einer Kette warmweißer Birnen, mit der Uhrzeit und den Tagen bis Weihnachten" width="1000" height="1333" loading="lazy" decoding="async">
-                    <img class="device phone" src="/media/iphone-widgets.webp" alt="Ein iPhone-Home-Bildschirm mit drei Mirabulb-Widgets: ein Countdown bis Weihnachten und zwei Lichterketten" width="660" height="1434" loading="lazy" decoding="async">
-                </div>
-            </div>
-        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Häng deine noch heute auf</h2>
-            <p>Du kannst Mirabulb kostenlos ausprobieren; es braucht macOS 15 Sequoia oder neuer. Ein einziger Kauf schaltet den Rest frei. Kein Abo.</p>
+            <h2 id="end-title">Häng deine noch heute auf</h2>
             <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Im App Store laden</a>
             <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Im Mac App Store laden</a>
-            <p class="fine">Kein Account, kein Tracking. Standardmäßig verlässt nichts deinen Mac. <a href="/de/privacy/">Datenschutz</a></p>
+            <p class="fine">Funktioniert ohne jede Berechtigung. Mirabulb fragt nur, wenn du Tage aus deinem Kalender hinzufügst, ein Hintergrundbild sicherst, dem Wetter draußen folgst oder Lichter an die Wände um dich hängst. Kein Account und kein Tracking. <a href="/de/privacy/">Datenschutz</a></p>
         </section>
     </main>
     <footer class="site-footer">

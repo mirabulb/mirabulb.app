@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>Mirabulb для iPhone та iPad: віджети зі святковими вогниками</title>
+    <title>Mirabulb для iPhone та iPad: вогники, віджети й шпалери</title>
     <meta name="description" content="Реалістичні святкові вогники для початкового екрана, зворотний відлік до найближчого свята чи дня народження й тиха ніч на весь екран. Безкоштовно, без реклами й відстеження.">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/">
@@ -18,7 +18,7 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="Mirabulb для iPhone та iPad: віджети зі святковими вогниками">
+    <meta property="og:title" content="Mirabulb для iPhone та iPad: вогники, віджети й шпалери">
     <meta property="og:description" content="Реалістичні святкові вогники для початкового екрана, зворотний відлік до найближчого свята чи дня народження й тиха ніч на весь екран. Безкоштовно, без реклами й відстеження.">
     <meta property="og:url" content="https://mirabulb.app/uk/iphone/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -63,7 +63,6 @@
     <script src="/js/bulbs.js" defer></script>
     <script src="/js/patterns.js" defer></script>
     <script src="/js/swing.js" defer></script>
-    <script src="/js/videos.js" defer></script>
     <link rel="stylesheet" href="/css/colors.css">
     <script src="/js/colors.js" data-round="colors-1" data-starts="2026-12-28" data-ends="2027-02-22"></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
@@ -97,19 +96,20 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen phone-screen" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Гірлянда святкових вогників змінюється з теплої білої на Holly, Candy Cane, а потім Gold and Silver"></canvas></div>
-            <div class="words">
-                <div class="phone-words">
-                    <h1 id="title">Святкові вогники на вашому початковому екрані</h1>
-                    <p class="lede">Скляні лампочки на ваших віджетах і зворотний відлік до найближчого свята чи дня народження.</p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="Гірлянда з теплих білих лампочок гойдається вночі над хатинкою в снігу"></canvas>
+                <div class="words">
+                    <h1 id="title">Святкові вогники для iPhone та iPad</h1>
+                    <p class="lede">Гірлянда зі скляних лампочок для початкового екрана, шпалер і всього екрана вночі, а за нею місто.</p>
                     <a class="button" href="https://apps.apple.com/app/id6849975157">Завантажити з App Store</a>
-                    <p class="fine">Безкоштовно, для iOS 18 та iPadOS 18 або новіших версій. Поки не в ЄС</p>
+                    <p class="fine">Спробуйте безкоштовно. Одноразове розблокування, без&nbsp;підписки. iOS 18 та iPadOS 18 або новіші версії. Поки що не в ЄС</p>
+                    <p class="fine review">Ви бачите версію 1.11, яку зараз перевіряє Apple. Сьогодні в App Store є 1.1.</p>
                 </div>
-                <img class="device phone" src="/media/iphone-widgets.webp" alt="Початковий екран iPhone з трьома віджетами Mirabulb: зворотний відлік до Різдва та дві гірлянди" width="660" height="1434" decoding="async">
+                <button type="button" class="clips-pause pause" data-label-pause="Призупинити вогники" data-label-play="Запустити вогники" hidden>Призупинити вогники</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Призупинити вогники" data-label-play="Запустити вогники" hidden>Призупинити вогники</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -122,41 +122,50 @@
         <p data-reply="yes" tabindex="-1">Дякуємо. Відтепер ваші відвідування рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
         <p data-reply="no" tabindex="-1">Гаразд, ваші відвідування не рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
     </section>
-        <div class="phone-rows">
-            <section>
-                <div>
-                    <h2>Торкніться віджета, і він замерехтить</h2>
-                    <p>String of Lights буває малим, середнім і великим, а на iPad ще й дуже великим. Торкніться його на початковому екрані: лампочки мерехтітимуть хвилину, а потім заспокояться.</p>
-                    <p>Є також елемент керування <strong>Twinkle</strong> для Центру керування, замкненого екрана та кнопки дії.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-widgets.webp" alt="Початковий екран iPad із віджетами Mirabulb: зворотний відлік до Різдва та гірлянди" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Заповніть екран тихою ніччю</h2>
-                    <p>Вогники над хатинкою в темряві, із часом і кількістю днів, що залишилися, а взимку ще й зі снігом. Екран не гасне, тож iPhone або iPad може стояти на полиці. У режимі низького енергоспоживання він гасне, як звичайно.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-holly.webp" alt="iPhone, на весь екран якого засніжена ніч під червоними й зеленими лампочками, із часом і кількістю днів до Різдва" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Рахуйте дні до Різдва чи дня народження</h2>
-                    <p>Геловін, Різдво, Новий рік або ваш власний день, на початковому й замкненому екранах. Ми ніколи не бачимо назви й дати, які ви додаєте.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-app.webp" alt="Програма Mirabulb на iPhone з темою Holly, візерунком Twinkle і зворотним відліком до найближчого свята" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Дев’ять тем, сім візерунків</h2>
-                    <p>Від Classic Warm до Candy Cane, Gold and Silver і Pumpkin Patch. Віджети повторюють тему, вибрану в програмі, або кожен має свою.</p>
-                    <p>Жодна лампочка не блимає частіше ніж двічі на секунду. Коли «Зменшення руху» ввімкнено, вогники світять нерухомо.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-app.webp" alt="Програма Mirabulb на iPad із дев’ятьма темами, візерунком, зворотним відліком і зображеннями віджетів" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-        </div>
+
+        <section class="row styles" aria-labelledby="widgets-title">
+            <div>
+                <h2 id="widgets-title">Вогники на початковому екрані</h2>
+                <p>Гірлянда над вашою сценою, кільце, рамка або банка, що наповнюється: виберіть стиль або створіть власний. Торкніться віджета, і його лампочки мерехтітимуть хвилину, а потім відпочинуть.</p>
+                <p>Вони бувають малі, середні й великі, а на iPad ще й дуже великі.</p>
+                <p>Є також елемент керування <strong>Twinkle</strong> для Центру керування, замкненого екрана та кнопки дії.</p>
+                <p class="fine">Усі віджети безкоштовні. Місто за лампочками входить до розблокування.</p>
+            </div>
+            <img src="/media/iphone-widget-styles.webp" alt="Чотири віджети Mirabulb рахують три дні до Нового року: гірлянда над мостом, банка вогників, кільце з вогників і рамка з вогників" width="454" height="654" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="night-title">
+            <div>
+                <h2 id="night-title">Ніч на весь екран</h2>
+                <p>Поставте iPhone або iPad на полицю, і він покаже сцену чи місто під вогниками, з часом і кількістю днів, що залишилися.</p>
+                <p>Екран при цьому не гасне. У режимі низького енергоспоживання він засинає, як завжди.</p>
+                <p class="fine">Загальні сцени безкоштовні. Міста й країни входять до одноразового розблокування, і кожне місце можна спершу переглянути.</p>
+            </div>
+            <img src="/media/screen-iphone.webp" alt="iPhone із засніженою вуличкою нічного Токіо під гірляндою з червоних і білих ліхтариків" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="days-title">
+            <div>
+                <h2 id="days-title">Відлік до вашого дня</h2>
+                <p>Різдво, Новий рік, день народження чи подорож, на початковому та замкненому екранах. Останні 24 дні Advent String щодня світиться трохи більше.</p>
+                <p>Ми ніколи не бачимо імен і дат, які ви додаєте.</p>
+                <p class="fine">Відлік до будь-якого дня безкоштовний, і один ваш власний день може змінити вогники. Інші дні зі своїми вогниками входять до розблокування.</p>
+            </div>
+            <img src="/media/screen-iphone-countdown.webp" alt="Екран Countdown у Mirabulb на iPhone: два дні до Нового року й календар, дні якого засвічуються" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row pad" aria-labelledby="wallpaper-title">
+            <div>
+                <h2 id="wallpaper-title">Залиште як шпалери</h2>
+                <p>Збережіть сцену зі своїми вогниками у Фото, як зображення або Live Photo, і встановіть її на замкнений екран. Ваше власне фото теж підійде.</p>
+                <p class="fine">Шпалери міст і країн входять до розблокування.</p>
+            </div>
+            <img src="/media/screen-ipad.webp" alt="iPad із нічною гаванню Нью-Йорка та статуєю Свободи під гірляндою з червоних, білих і синіх лампочок" width="1376" height="1032" loading="lazy" decoding="async">
+        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">На Mac вони висять уздовж верхнього краю</h2>
-            <p>Mirabulb для Mac вішає гірлянду на кожен дисплей, а ваші кліки проходять крізь неї. Спробуйте безкоштовно.</p>
+            <h2 id="end-title">На Mac вони висять уздовж верхнього краю</h2>
+            <p>Одна покупка розблоковує Mirabulb на Mac, iPhone, iPad, Apple TV і Vision Pro.</p>
             <a class="button" href="/uk/">Переглянути Mirabulb для Mac</a>
             <p class="fine">Без облікового запису, реклами й відстеження. <a href="/uk/privacy/">Політика приватності</a></p>
         </section>

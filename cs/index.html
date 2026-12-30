@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -48,7 +48,7 @@
                 "name": "Mirabulb",
                 "url": "https://mirabulb.app/cs/",
                 "description": "Sváteční světýlka na horním okraji obrazovky Macu. Aplikace pro řádek nabídek, která propouští kliknutí. Vyzkoušení je zdarma.",
-                "operatingSystem": "macOS 15 or later",
+                "operatingSystem": "macOS 15, iOS 18, iPadOS 18 or later",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "installUrl": "https://apps.apple.com/app/id6849975157",
                 "image": "https://mirabulb.app/media/share.png",
@@ -109,19 +109,27 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen winter" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><div class="menu-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas role="img" aria-label="Sváteční světýlka na horním okraji obrazovky Macu se mění z teplé bílé na Holly, Candy Cane a pak Gold and Silver"></canvas></div>
-            <div class="words">
-                <h1 id="title">Sváteční světýlka na horní okraj obrazovky Macu</h1>
-                <p class="lede">Visí tam, zatímco pracujete, a vaše kliknutí jimi projdou.</p>
-                <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Stáhnout v App Storu</a>
-                <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Stáhnout v Mac App Storu</a>
-                <p class="fine on-phone">Zdarma na iPhonu a iPadu (zatím ne v EU), na Macu si je zdarma vyzkoušíte</p>
-                <p class="fine">Vyzkoušení zdarma. Jednorázové odemčení, bez&nbsp;předplatného. macOS 15 nebo novější</p>
-                <p class="also">Také na <a href="#iphone">iPhonu a iPadu</a></p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="Řetěz teple bílých žárovek se v noci houpe nad chatou ve sněhu"></canvas>
+                <div class="words">
+                    <h1 id="title">Sváteční světla pro každou obrazovku doma</h1>
+                    <p class="lede">Skleněné žárovky visí podél horního okraje obrazovky vašeho Macu. Stejná světla zaplní televizi, iPhone a iPad i místnost kolem vašeho Vision Pro.</p>
+                    <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Stáhnout v App Storu</a>
+                    <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Stáhnout v Mac App Storu</a>
+                    <p class="fine">Vyzkoušení zdarma. Jednorázové odemčení pro všechna vaše zařízení, bez&nbsp;předplatného. macOS 15 nebo novější</p>
+                    <p class="fine review">Prohlížíte si verzi 1.11, kterou teď posuzuje Apple. V App Storu je dnes verze 1.5 pro Mac a 1.1 pro iPhone a iPad.</p>
+                    <ul class="where" aria-label="Vaše zařízení">
+                        <li><a href="#mac">Mac</a></li>
+                        <li><a href="#iphone">iPhone a iPad</a></li>
+                        <li><a href="#tv">Apple TV</a></li>
+                        <li><a href="#vision">Vision Pro</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Pozastavit světýlka" data-label-play="Spustit světýlka" hidden>Pozastavit světýlka</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Pozastavit světýlka" data-label-play="Spustit světýlka" hidden>Pozastavit světýlka</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -134,72 +142,129 @@
         <p data-reply="yes" tabindex="-1">Děkujeme. Vaše návštěvy se od teď počítají. <a href="/cs/privacy/#visits">Změnit</a></p>
         <p data-reply="no" tabindex="-1">Dobře, vaše návštěvy se nepočítají. <a href="/cs/privacy/#visits">Změnit</a></p>
     </section>
-        <section class="moves" id="film" aria-labelledby="moves-title">
-            <h2 id="moves-title" class="heading">Řetěz se hýbe jako opravdový</h2>
+
+        <section class="moves" id="mac" aria-labelledby="moves-title">
+            <h2 id="moves-title">Na Macu se hýbe jako opravdový řetěz</h2>
             <p class="lead">Žárovky i řetěz mají svou váhu. Projeďte mezi nimi ukazatelem: uhnou, zhoupnou se a zase se ustálí, zatímco kliknutí projdou do okna pod nimi.</p>
             <div class="clips">
-                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Video: červené a zelené žárovky se vyhoupnou z cesty ukazateli a pak se ustálí"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div><figcaption><h3>Swing</h3><p>Žárovky se odkloní od ukazatele, řetěz se zhoupne s nimi a vše se zase ustálí.</p></figcaption></figure>
+                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Video: červené a zelené žárovky se vyhoupnou z cesty ukazateli a pak se ustálí"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div><figcaption><h3>Swing</h3><p>Žárovky uhýbají ukazateli a řetěz se houpe s nimi.</p></figcaption></figure>
                 <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-slide.mp4" poster="/media/close-slide.webp" width="1280" height="720" aria-label="Video: teple bílé žárovky se po řetězu rozestoupí, když kolem projede ukazatel"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div><figcaption><h3>Slide</h3><p>Žárovky se po řetězu rozestoupí a nechají kolem ukazatele mezeru.</p></figcaption></figure>
+                <figure class="shows-tray" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/arrange-wide.mp4" poster="/media/arrange-wide.webp" data-tall="/media/arrange-tall.mp4" data-tall-poster="/media/arrange-tall.webp" width="1280" height="720" aria-label="Video: řetěz se stáhne níž, pak se ze zásobníku přetáhne hvězda a zaujme místo žárovky"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div><figcaption><h3>Uspořádejte si ho ručně</h3><p>Stáhněte řetěz níž nebo na něj přetáhněte hvězdu. Zůstane tak, jak ho necháte.</p></figcaption></figure>
             </div>
-            <p class="fine">Slide a Swing patří k jednorázovému odemčení a na minutu si je může vyzkoušet každý. Bez něj žárovky u ukazatele zprůhlední.</p>
+            <p class="fine">Swing, Slide a uložení vlastního uspořádání patří k jednorázovému odemčení. Vyzkoušet si je může každý.</p>
         </section>
-        <section class="arrange" aria-labelledby="arrange-title" data-plays>
-            <h2 id="arrange-title" class="heading">Uspořádejte je ručně</h2>
-            <p>Táhněte za řetěz, dejte jedné žárovce nový tvar nebo velikost, nebo po něm malujte barvy. Co změníte, se po řetězu opakuje. Vyzkoušet to může každý, uložení patří k odemčení.</p>
-            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="Video: v editoru řetězu se jedna žárovka stáhne dolů a zvětší, pak se po řetězu malují hvězdy a růžové koule"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div>
+
+        <section class="window" aria-labelledby="window-title">
+            <div class="window-words">
+                <h2 id="window-title">Prohlédněte si ho, než ho pověsíte</h2>
+                <p>Váš řetěz visí živě přímo v okně Mirabulbu. Projděte motivy, vyberte město nebo ztlumte žárovky a obrazovka se přidá.</p>
+                <p>Na drobnosti stačí kliknout na žárovku v řádku nabídek.</p>
+                <p class="fine review">Od verze 1.11, kterou teď posuzuje Apple.</p>
+            </div>
+            <div class="mac"><img src="/media/window.webp" alt="Okno Mirabulb: vlevo motivy na výběr, vpravo živý řetěz teplých žárovek nad zasněženým náměstím v noci" width="898" height="490" loading="lazy" decoding="async"></div>
         </section>
-        <section class="season" aria-labelledby="season-title">
-            <h2 id="season-title" class="heading">Řetěz pro každou část sezóny</h2>
-            <p>Teplá bílá, Holly a Candy Cane na zimu. Gold and Silver na Nový rok. Dýně, netopýři a duchové na říjen. Celkem dvanáct motivů, osm tvarů žárovek a jedenáct vzorů.</p>
-            <p>Od Steady, který se nehýbe, po Twinkle a Chase. Žádná žárovka neblikne víc než dvakrát za sekundu.</p>
-            <div class="look" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look-wide.mp4" poster="/media/pick-a-look-wide.webp" width="1280" height="720" aria-label="Video: jeden řetěz se mění z Classic Warm na Holly, Candy Cane a pak Gold and Silver"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div></div>
-            <ul class="strings">
-                <li><img src="/media/shelf-classic-warm.webp" alt="Classic Warm: teple bílé svíčkové žárovky na zelené šňůře" width="1400" height="575" loading="lazy" decoding="async"><p>Classic Warm</p></li>
-                <li><img src="/media/shelf-holly.webp" alt="Červené a zelené svíčkové žárovky na zeleném kabelu" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
-                <li><img src="/media/shelf-candy-cane.webp" alt="Červené a bílé kulaté žárovky na bílém kabelu" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
-                <li><img src="/media/shelf-gold-and-silver.webp" alt="Zlaté a stříbrné kulaté žárovky na černém kabelu" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
-                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Oranžové žárovky ve tvaru vyřezaných dýní na zeleném kabelu" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
-                <li><img src="/media/shelf-ghosts.webp" alt="Ghosts: šeříkové a limetkově zelené žárovky ve tvaru duchů na černé šňůře" width="1400" height="575" loading="lazy" decoding="async"><p>Ghosts</p></li>
+
+        <section class="calm" aria-labelledby="calm-title">
+            <h2 id="calm-title">Dost klidná i na pracovní den</h2>
+            <div class="calm-parts">
+                <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Video: s podrženou klávesou Option kliknutí na žárovku v řádku nabídek světla zhasne a další je rozsvítí"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div></div>
+                <ul>
+                    <li><h3>Kliknutí projdou skrz</h3><p>Světla vaší práci nikdy neseberou kliknutí ani klávesnici.</p></li>
+                    <li><h3>Vypnutá na hovor</h3><p>Při sdílení obrazovky jsou vidět, takže <span class="keys">s klávesou Option</span> klikněte na žárovku v řádku nabídek a jsou pryč. Udělejte to znovu a jsou zpátky.</p></li>
+                    <li><h3>V klidu u filmu</h3><p>Nad aplikací na celou obrazovku světla stojí, nebo se schovají, pokud chcete.</p></li>
+                    <li><h3>Večer tlumenější</h3><p>Mohou se ztlumit ve 21 hodin a ráno se vrátit, nebo v časech, které si nastavíte.</p></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="pocket" id="iphone" aria-labelledby="devices-title">
+            <h2 id="devices-title">Stejná světla na iPhonu a iPadu</h2>
+            <p class="lead">Pověste si řetěz přes plochu jako widget nebo vyplňte celou obrazovku nočním městem.</p>
+            <div class="group">
+                <figure class="pad"><img src="/media/screen-ipad.webp" alt="iPad s nočním přístavem New Yorku a sochou Svobody pod řetězem červených, bílých a modrých žárovek" width="1376" height="1032" loading="lazy" decoding="async"><figcaption>New York na iPadu</figcaption></figure>
+                <figure class="phone" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/screen-iphone.mp4" poster="/media/screen-iphone.webp" width="660" height="1434" aria-label="iPhone se zasněženou uličkou v nočním Tokiu pod řetězem červených a bílých lampionů"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div><figcaption>Tokio na iPhonu</figcaption></figure>
+                <figure class="phone"><img src="/media/screen-iphone-countdown.webp" alt="Obrazovka Countdown na iPhonu: dva dny do Nového roku a kalendář, jehož dny se rozsvěcují" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Odpočet na iPhonu</figcaption></figure>
+            </div>
+            <a class="button" href="https://apps.apple.com/app/id6849975157">Stáhnout v App Storu</a>
+            <p class="fine">Vyzkoušení zdarma. Města a země patří k jednorázovému odemčení, které platí na všech vašich zařízeních. Pro iOS 18 a iPadOS 18 nebo novější. Zatím ne v EU</p>
+            <p class="fine review">Od verze 1.11, kterou teď posuzuje Apple.</p>
+            <p class="more"><a href="/cs/iphone/">Více o Mirabulbu pro iPhone a iPad</a></p>
+        </section>
+
+        <section class="stage" id="tv" aria-labelledby="tv-title">
+            <h2 id="tv-title">Pro televizi, když zrovna nic nedávají</h2>
+            <p class="lead">Zaplňte svou Apple TV jezerem pod polární září, klidným ohněm nebo večerem ve Vídni, se světly podél horního okraje. Když chcete, přidejte čas a dny, které zbývají.</p>
+            <figure class="tv"><img src="/media/tv-lake.webp" alt="Televize s nočním jezerem, chatou a polární září pod řetězem teple bílých žárovek, s časem a dny do Nového roku" width="1920" height="1080" loading="lazy" decoding="async"></figure>
+            <div class="pair">
+                <figure class="tv" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/tv-fireplace.mp4" poster="/media/tv-fireplace.webp" width="1280" height="720" aria-label="Televize s hořícím krbem a řetězem barevných žárovek podél římsy"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div><figcaption>Krb</figcaption></figure>
+                <figure class="tv"><img src="/media/tv-vienna.webp" alt="Televize s velkým kolem ve Vídni za zimního večera pod červenými, zelenými a zlatými žárovkami" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Vídeň</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb pro Apple TV teď posuzuje Apple a v App Storu zatím není.</p>
+            <p class="fine">Krb a obecné scény jsou zdarma. Města a země patří k jednorázovému odemčení. Pro tvOS 18 nebo novější</p>
+        </section>
+
+        <section class="stage" id="vision" aria-labelledby="vision-title">
+            <h2 id="vision-title">Přímo v místnosti s Vision Pro</h2>
+            <p class="lead">Pověste si řetěz nebo celý závěs světel na vlastní zeď a zůstane tam, kam ho dáte. Vedle něj otevřete město jako okno.</p>
+            <div class="pair">
+                <figure><img src="/media/vision-curtain.webp" alt="Obývací pokoj se závěsem teple bílých světel podél protější zdi" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Závěs ze světel</figcaption></figure>
+                <figure><img src="/media/vision-prague.webp" alt="Stejný obývací pokoj se širokým oknem na most v noční Praze" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Praha jako okno</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb pro Vision Pro teď posuzuje Apple a v App Storu zatím není.</p>
+            <p class="fine">Vyzkoušení zdarma. Města, země a další vzhledy patří k jednorázovému odemčení. Pro visionOS 26 nebo novější</p>
+        </section>
+
+        <section class="shelf" aria-labelledby="shelf-title">
+            <h2 id="shelf-title">Pověste si za světla město</h2>
+            <p class="lead">Každé místo je nakreslené pro Mirabulb a má řetěz ve vlastních barvách. Drží krok s vaším dnem: ráno ranní světlo, v noci rozsvícená okna, v zimě sníh.</p>
+            <figure class="cities" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/cities.mp4" poster="/media/cities.webp" width="1280" height="720" aria-label="Video: noční Praha, New York a Tokio na obrazovce Macu, jedno město po druhém, každé pod vlastním světelným řetězem"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div><figcaption>Praha, New York a Tokio na Macu, po odemknutí</figcaption></figure>
+            <ul class="cards" tabindex="0" aria-labelledby="shelf-title">
+                <li><img src="/media/card-lisbon.webp" alt="Lisabon: žlutá tramvaj stoupá ulicí s kachlíkovými domy, pod svíčkovými žárovkami ve žluté, bílé a červené" width="660" height="880" loading="lazy" decoding="async"><h3>Lisabon</h3><p>Yellow Tram</p></li>
+                <li><img src="/media/card-cairopyramids.webp" alt="Káhira: velbloudi odpočívají při západu slunce u pyramid, pod koulemi v pískové, červené a fialové" width="660" height="880" loading="lazy" decoding="async"><h3>Káhira</h3><p>Desert Evening</p></li>
+                <li><img src="/media/card-sanfranciscofog.webp" alt="San Francisco: červený most stojí ve večerní mlze, pod svíčkovými žárovkami v oranžové, bílé a modré" width="660" height="880" loading="lazy" decoding="async"><h3>San Francisco</h3><p>Orange in the Fog</p></li>
+                <li><img src="/media/card-kyiv.webp" alt="Kyjev: modrá lanovka stoupá kolem podzimních stromů, pod svíčkovými žárovkami v oranžové, zlaté a bílé" width="660" height="880" loading="lazy" decoding="async"><h3>Kyjev</h3><p>Chestnuts in Autumn</p></li>
+                <li><img src="/media/card-riosugar.webp" alt="Rio de Janeiro: plachetnice plují zátokou pod vysokou skálou, pod svíčkovými žárovkami v mnoha barvách" width="660" height="880" loading="lazy" decoding="async"><h3>Rio de Janeiro</h3><p>Sunset over the Bay</p></li>
+                <li><img src="/media/card-copenhagencanal.webp" alt="Kodaň: pestré domy lemují v noci kanál, pod koulemi ve žluté, červené a modré" width="660" height="880" loading="lazy" decoding="async"><h3>Kodaň</h3><p>Harbor Houses</p></li>
+                <li><img src="/media/card-hongkongharbor.webp" alt="Hongkong: džunka s červenými plachtami pluje přístavem, pod koulemi v červené, zlaté a zelené" width="660" height="880" loading="lazy" decoding="async"><h3>Hongkong</h3><p>Red Sail</p></li>
+                <li><img src="/media/card-edinburghcastle.webp" alt="Edinburgh: hrad stojí na zasněžené skále, pod koulemi ve fialové, zelené a stříbrné" width="660" height="880" loading="lazy" decoding="async"><h3>Edinburgh</h3><p>Heather Hills</p></li>
             </ul>
-            <p class="fine">Classic Warm, Classic Multicolor a Classic Cool jsou zdarma celý rok a Pumpkin Patch, Bats a Ghosts celý říjen. Ostatní motivy přinese jednorázové odemčení.</p>
+            <ul class="names">
+                <li><strong>Evropa</strong> <span>Charkov, Kyjev, Lvov, Oděsa, Kišiněv, Praha, Varšava, Gdaňsk, Vídeň, Budapešť, Kodaň, Řím, Athény, Istanbul, Stockholm, Oslo, Berlín, Mnichov, Hamburk, Paříž, Londýn, Edinburgh, Dublin, Amsterdam, Bruggy, Brusel, Benátky, Barcelona, Madrid, Lisabon</span></li>
+                <li><strong>Amerika</strong> <span>New York, Chicago, San Francisco, Rio de Janeiro, Buenos Aires</span></li>
+                <li><strong>Asie</strong> <span>Tokio, Peking, Soul, Hongkong, Singapur</span></li>
+                <li><strong>Afrika</strong> <span>Káhira, Kapské Město</span></li>
+                <li><strong>Země</strong> <span>Ukrajina, Česko, Německo, Spojené státy</span></li>
+            </ul>
+            <p class="fine">Města a země patří k jednorázovému odemčení a každé místo si můžete předem prohlédnout. Obecné scény, od chaty ve sněhu po přístav, jsou zdarma.</p>
+            <p class="fine review">Od verze 1.11, kterou teď posuzuje Apple.</p>
         </section>
+
+        <section class="days" aria-labelledby="days-title">
+            <h2 id="days-title">Světla pro vaše dny, po celý rok</h2>
+            <p class="lead">Scény drží krok s ročním obdobím a řetěz může držet krok s vašimi dny.</p>
+            <div class="year"><picture><source media="(max-width: 700px)" srcset="/media/year-tall.webp" width="720" height="900"><img src="/media/year.webp" alt="Jedna nakreslená ulice hrázděných domů na jaře, v létě, na podzim a v zimě, vedle sebe pod jedním řetězem teple bílých světel" width="1736" height="728" loading="lazy" decoding="async"></picture></div>
+            <ul class="facts">
+                <li><h3>Countdown</h3><p>Odpočítávání do svátku, narozenin nebo cesty je zdarma a jeden váš vlastní den může změnit světla. Další dny s vlastními světly patří k odemčení.</p></li>
+                <li><h3>Weather</h3><p>Nechte řetěz řídit se počasím venku. Je to vypnuté, dokud to nezapnete, a patří to k odemčení.</p></li>
+                <li><h3>Hours Ahead</h3><p>Widget s žárovkou pro každou hodinu, obarvenou podle toho, jak bude teplo. Je zdarma.</p></li>
+            </ul>
+            <p class="fine review">Od verze 1.11, kterou teď posuzuje Apple.</p>
+        </section>
+
         <section class="offer" aria-labelledby="offer-title">
-            <h2 id="offer-title" class="heading">Základ napořád zdarma, zbytek za jednu platbu</h2>
+            <h2 id="offer-title">Vyzkoušení zdarma, zbytek za jednu platbu</h2>
             <div class="offer-parts">
-                <div><h3>Zdarma</h3><p>Tři klasické vzhledy se svíčkovými žárovkami, vzory Steady a Twinkle, všechny displeje, See through a večerní ztlumení, jak dlouho budete chtít. Halloweenský balíček je zdarma celý říjen.</p></div>
-                <div><h3>S jednorázovým odemčením</h3><p>Všechny motivy, tvary žárovek a vzory, Slide a Swing a řetězy, které si naaranžujete ručně. Platíte jednou, bez předplatného, a Rodinné sdílení je v ceně.</p></div>
+                <div><h3>Zdarma</h3><ul><li>Tři klasické motivy po celý rok</li><li>Všechny obecné scény</li><li>Widgety pro Mac, iPhone a iPad</li><li>Každý displej Macu a ztlumení na večer</li><li>Odpočítávání do libovolného dne</li><li>Náhled každého města a země</li></ul></div>
+                <div><h3>S jednorázovým odemčením</h3><ul><li>Všech 46 měst a zemí</li><li>Všechny motivy, tvary žárovek a vzory</li><li>Světla podle počasí a všech vašich dnů</li><li>Swing, Slide a řetězy, které si uspořádáte</li><li>Na každém vašem zařízení, s Rodinným sdílením</li></ul></div>
             </div>
-            <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Stáhnout v Mac App Storu</a>
+            <p class="fine review">Od verze 1.11, kterou teď posuzuje Apple.</p>
         </section>
-        <h2 class="heading">Jeden den pod světýlky</h2>
-        <ol class="hours">
-            <li><p class="time"><time datetime="09:00">9:00<small></small></time></p> <div class="hour"> <h3>Otevřete a už visí</h3> <p>Světla visí, jakmile se Mirabulb otevře. Jiný motiv vyberete kliknutím na malou žárovku na řádku nabídek. Bez účtu a bez zvláštních oprávnění.</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="Rychlý panel: Lights a Brightness, šest motivů, tři hustoty, Bulb size a Pattern" width="680" height="1150" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="Rychlý panel: Lights a Brightness, šest motivů, tři hustoty, Bulb size a Pattern" width="680" height="1150" loading="lazy" decoding="async"></div> </div></li>
-            <li><p class="time"><time datetime="16:00">16:00<small></small></time></p> <div class="hour"> <h3>Připojte druhý displej</h3> <p>Světla visí na každém displeji a na každé ploše. Chcete-li je jen na jedné obrazovce, vyberte ji v Settings.</p> <img class="wide" src="/media/displays.webp" alt="Dva displeje vedle sebe, každý s řetězem teple bílých světel na horním okraji" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
-            <li><p class="time"><time datetime="17:00">17:00<small></small></time></p> <div class="hour"> <h3>Na hovor je vypněte</h3> <p>Při sdílení obrazovky jsou světla vidět. Klikněte s Option na žárovku v řádku nabídek a zhasnou, klikněte tak znovu a jsou zpátky.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Video: kliknutí s klávesou Option na žárovku v řádku nabídek světýlka zhasne a další je rozsvítí"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div></div> </div></li>
-            <li><p class="time"><time datetime="20:00">20:00<small></small></time></p> <div class="hour"> <h3>Pusťte si film</h3> <p>Nad aplikací na celou obrazovku se světla nehýbou. Zvolte <strong>Hide</strong> a zmizí, dokud neskončíte.</p> </div></li>
-            <li><p class="time"><time datetime="21:00">21:00<small></small></time></p> <div class="hour"> <h3>Večer je ztlumte</h3> <p>Zapněte <strong>Dim in the evening</strong> a světla se ve 21:00 ztlumí a v 7:00 zase rozjasní, nebo v časech, které nastavíte.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/evening-dim-wide.mp4" poster="/media/evening-dim-wide.webp" width="1280" height="720" aria-label="Video: ve 21:00 světýlka nad večerní plochou zeslábnou a v 7:00 zase svítí naplno"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pozastavit video" data-label-play="Přehrát video" hidden>Pozastavit video</button></div></div></div> </div></li>
-        </ol>
-        <section class="devices" id="iphone" aria-labelledby="iphone-title">
-            <div class="devices-row">
-                <div class="devices-words">
-                    <h2 id="iphone-title">Stejná světýlka na vašem iPhonu a iPadu</h2>
-                    <p>Zavěste řetěz na plochu jako widget, nebo jím nechte zaplnit celou obrazovku nad tichou nocí. Klepněte na widget a jeho žárovky budou blikat, pak se zklidní.</p>
-                    <a class="button" href="https://apps.apple.com/app/id6849975157">Stáhnout v App Storu</a>
-                    <p class="fine">Zdarma, pro iOS 18 a iPadOS 18 nebo novější. Zatím ne v EU</p>
-                    <p><a href="/cs/iphone/">Více o Mirabulbu pro iPhone a iPad</a></p>
-                </div>
-                <div class="devices-pair">
-                    <img class="device pad" src="/media/ipad-night.webp" alt="iPad vyplněný zasněženou nocí pod řetězem teplých bílých žárovek, s časem a počtem dní do Vánoc" width="1000" height="1333" loading="lazy" decoding="async">
-                    <img class="device phone" src="/media/iphone-widgets.webp" alt="Plocha iPhonu se třemi widgety Mirabulb: odpočet do Vánoc a dva světelné řetězy" width="660" height="1434" loading="lazy" decoding="async">
-                </div>
-            </div>
-        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Pověste si je ještě dnes</h2>
-            <p>Mirabulb si vyzkoušíte zdarma a vyžaduje macOS 15 Sequoia nebo novější. Jeden nákup odemkne zbytek. Bez předplatného.</p>
+            <h2 id="end-title">Pověste si je ještě dnes</h2>
             <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Stáhnout v App Storu</a>
             <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Stáhnout v Mac App Storu</a>
-            <p class="fine">Bez účtu a bez sledování. Ve výchozím nastavení nic neopouští váš Mac. <a href="/cs/privacy/">Zásady ochrany soukromí</a></p>
+            <p class="fine">Funguje bez jakéhokoli oprávnění. Mirabulb se ptá, jen když přidáváte dny z kalendáře, ukládáte tapetu, necháte světla řídit počasím venku nebo je věšíte na zdi kolem sebe. Bez účtu a bez sledování. <a href="/cs/privacy/">Zásady ochrany soukromí</a></p>
         </section>
     </main>
     <footer class="site-footer">

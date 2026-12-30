@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>Mirabulb für iPhone und iPad: Lichterketten als Widgets</title>
+    <title>Mirabulb für iPhone und iPad: Lichter, Widgets, Hintergründe</title>
     <meta name="description" content="Echt wirkende Lichterketten für deinen Home-Bildschirm, ein Countdown zum nächsten Feiertag oder Geburtstag und eine stille Nacht im Vollbild. Kostenlos, ohne Werbung und Tracking.">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/">
@@ -18,7 +18,7 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="Mirabulb für iPhone und iPad: Lichterketten als Widgets">
+    <meta property="og:title" content="Mirabulb für iPhone und iPad: Lichter, Widgets, Hintergründe">
     <meta property="og:description" content="Echt wirkende Lichterketten für deinen Home-Bildschirm, ein Countdown zum nächsten Feiertag oder Geburtstag und eine stille Nacht im Vollbild. Kostenlos, ohne Werbung und Tracking.">
     <meta property="og:url" content="https://mirabulb.app/de/iphone/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -63,7 +63,6 @@
     <script src="/js/bulbs.js" defer></script>
     <script src="/js/patterns.js" defer></script>
     <script src="/js/swing.js" defer></script>
-    <script src="/js/videos.js" defer></script>
     <link rel="stylesheet" href="/css/colors.css">
     <script src="/js/colors.js" data-round="colors-1" data-starts="2026-12-28" data-ends="2027-02-22"></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
@@ -97,19 +96,20 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen phone-screen" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Eine Lichterkette wechselt von Warmweiß zu Holly, Candy Cane und dann Gold and Silver"></canvas></div>
-            <div class="words">
-                <div class="phone-words">
-                    <h1 id="title">Eine Lichterkette für deinen Home-Bildschirm</h1>
-                    <p class="lede">Glasbirnen auf deinen Widgets und ein Countdown zum nächsten Feiertag oder zu einem Geburtstag.</p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="Eine Kette warmweißer Birnen schwingt nachts über einer Hütte im Schnee"></canvas>
+                <div class="words">
+                    <h1 id="title">Festliche Lichter für iPhone und iPad</h1>
+                    <p class="lede">Eine Kette aus Glasbirnen für deinen Home-Bildschirm, dein Hintergrundbild und nachts den ganzen Bildschirm, mit einer Stadt dahinter.</p>
                     <a class="button" href="https://apps.apple.com/app/id6849975157">Im App Store laden</a>
-                    <p class="fine">Kostenlos, für iOS 18 und iPadOS 18 oder neuer. Noch nicht in der EU</p>
+                    <p class="fine">Kostenlos ausprobieren. Einmalige Freischaltung, kein&nbsp;Abo. Ab iOS 18 und iPadOS 18. Noch nicht in der EU</p>
+                    <p class="fine review">Du siehst Version 1.11, die Apple gerade prüft. Im App Store gibt es heute 1.1.</p>
                 </div>
-                <img class="device phone" src="/media/iphone-widgets.webp" alt="Ein iPhone-Home-Bildschirm mit drei Mirabulb-Widgets: ein Countdown bis Weihnachten und zwei Lichterketten" width="660" height="1434" decoding="async">
+                <button type="button" class="clips-pause pause" data-label-pause="Lichter anhalten" data-label-play="Lichter abspielen" hidden>Lichter anhalten</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Lichter anhalten" data-label-play="Lichter abspielen" hidden>Lichter anhalten</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -122,41 +122,50 @@
         <p data-reply="yes" tabindex="-1">Danke. Deine Besuche werden ab jetzt gezählt. <a href="/de/privacy/#visits">Ändern</a></p>
         <p data-reply="no" tabindex="-1">Okay, deine Besuche werden nicht gezählt. <a href="/de/privacy/#visits">Ändern</a></p>
     </section>
-        <div class="phone-rows">
-            <section>
-                <div>
-                    <h2>Tippe auf ein Widget, und es funkelt</h2>
-                    <p>String of Lights gibt es klein, mittel und groß, auf dem iPad auch extragroß. Tippe auf dem Home-Bildschirm darauf: Die Birnen funkeln eine Minute lang und ruhen dann.</p>
-                    <p>Für das Kontrollzentrum, den Sperrbildschirm und die Aktionstaste gibt es außerdem das Steuerelement <strong>Twinkle</strong>.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-widgets.webp" alt="Ein iPad-Home-Bildschirm mit Mirabulb-Widgets: ein Countdown bis Weihnachten und Lichterketten" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Füll den Bildschirm mit einer stillen Nacht</h2>
-                    <p>Lichter über einer Hütte im Dunkeln, mit der Uhrzeit und den Tagen, die noch bleiben, im Winter auch mit Schnee. Der Bildschirm bleibt an, sodass dein iPhone oder iPad auf einem Regal stehen kann. Im Stromsparmodus geht er wie gewohnt aus.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-holly.webp" alt="Ein iPhone, gefüllt von einer verschneiten Nacht unter roten und grünen Birnen, mit der Uhrzeit und den Tagen bis Weihnachten" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Zähl die Tage bis Weihnachten oder zu einem Geburtstag</h2>
-                    <p>Halloween, Weihnachten, Neujahr oder ein eigener Tag, auf dem Home-Bildschirm und dem Sperrbildschirm. Name und Datum, die du eingibst, sehen wir nie.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-app.webp" alt="Die Mirabulb-App auf einem iPhone, mit dem Thema Holly, dem Muster Twinkle und einem Countdown zum nächsten Feiertag" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Neun Themen, sieben Muster</h2>
-                    <p>Von Classic Warm bis Candy Cane, Gold and Silver und Pumpkin Patch. Widgets folgen dem Thema, das du in der App wählst, oder jedes hat sein eigenes.</p>
-                    <p>Keine Birne blinkt öfter als zweimal pro Sekunde. Mit „Bewegung reduzieren“ bleiben die Lichter ruhig.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-app.webp" alt="Die Mirabulb-App auf einem iPad, mit neun Themen, dem Muster, dem Countdown und Bildern der Widgets" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-        </div>
+
+        <section class="row styles" aria-labelledby="widgets-title">
+            <div>
+                <h2 id="widgets-title">Lichter auf deinem Home-Bildschirm</h2>
+                <p>Eine Kette über deiner Szene, ein Ring, ein Rahmen oder ein Glas, das sich füllt: Wähle einen Stil oder gestalte deinen eigenen. Tippe auf ein Widget, und seine Birnen funkeln eine Minute lang und ruhen dann.</p>
+                <p>Es gibt sie klein, mittel und groß, auf dem iPad auch extragroß.</p>
+                <p>Für das Kontrollzentrum, den Sperrbildschirm und die Aktionstaste gibt es außerdem das Steuerelement <strong>Twinkle</strong>.</p>
+                <p class="fine">Jedes Widget ist kostenlos. Eine Stadt hinter den Birnen gehört zur Freischaltung.</p>
+            </div>
+            <img src="/media/iphone-widget-styles.webp" alt="Vier Mirabulb-Widgets zählen drei Tage bis Neujahr: eine Kette über einer Brücke, ein Glas voller Lichter, ein Ring aus Lichtern und ein Rahmen aus Lichtern" width="454" height="654" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="night-title">
+            <div>
+                <h2 id="night-title">Eine Nacht, die den Bildschirm füllt</h2>
+                <p>Stell dein iPhone oder iPad ins Regal, und es zeigt eine Szene oder eine Stadt unter den Lichtern, mit der Uhrzeit und den Tagen, die noch bleiben.</p>
+                <p>Der Bildschirm bleibt dabei an. Im Stromsparmodus geht er wie gewohnt aus.</p>
+                <p class="fine">Die allgemeinen Szenen sind kostenlos. Städte und Länder gehören zur einmaligen Freischaltung, und alle kannst du vorher in der Vorschau sehen.</p>
+            </div>
+            <img src="/media/screen-iphone.webp" alt="Ein iPhone zeigt nachts eine verschneite Gasse in Tokio unter einer Kette roter und weißer Laternen" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="days-title">
+            <div>
+                <h2 id="days-title">Zähl herunter bis zu deinem Tag</h2>
+                <p>Weihnachten, Neujahr, ein Geburtstag oder eine Reise, auf dem Home-Bildschirm und dem Sperrbildschirm. In den letzten 24 Tagen leuchtet der Advent String jeden Tag ein Stück mehr.</p>
+                <p>Die Namen und Daten, die du hinzufügst, sehen wir nie.</p>
+                <p class="fine">Das Herunterzählen bis zu jedem Tag ist kostenlos, und ein eigener Tag kann die Lichter wechseln. Weitere Tage mit eigenen Lichtern gehören zur Freischaltung.</p>
+            </div>
+            <img src="/media/screen-iphone-countdown.webp" alt="Der Bildschirm „Countdown“ von Mirabulb auf dem iPhone: zwei Tage bis Neujahr und ein Kalender, dessen Tage aufleuchten" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row pad" aria-labelledby="wallpaper-title">
+            <div>
+                <h2 id="wallpaper-title">Behalte es als Hintergrundbild</h2>
+                <p>Sichere eine Szene mit deinen Lichtern in Fotos, als Bild oder als Live Photo, und leg sie auf deinen Sperrbildschirm. Dein eigenes Foto geht auch.</p>
+                <p class="fine">Hintergrundbilder von Städten und Ländern gehören zur Freischaltung.</p>
+            </div>
+            <img src="/media/screen-ipad.webp" alt="Ein iPad zeigt nachts den Hafen von New York mit der Freiheitsstatue unter einer Kette roter, weißer und blauer Birnen" width="1376" height="1032" loading="lazy" decoding="async">
+        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Auf deinem Mac hängen sie am oberen Rand</h2>
-            <p>Mirabulb für den Mac hängt eine Kette an jedes Display, und deine Klicks gehen einfach hindurch. Kostenlos ausprobieren.</p>
+            <h2 id="end-title">Auf deinem Mac hängen sie am oberen Rand</h2>
+            <p>Ein Kauf schaltet Mirabulb auf Mac, iPhone, iPad, Apple TV und Vision Pro frei.</p>
             <a class="button" href="/de/">Mirabulb für den Mac ansehen</a>
             <p class="fine">Kein Account, keine Werbung und kein Tracking. <a href="/de/privacy/">Datenschutz</a></p>
         </section>

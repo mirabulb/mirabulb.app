@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>iPhoneとiPad用のMirabulb：ホリデーライトのウィジェット</title>
+    <title>iPhoneとiPadのMirabulb：ライト、ウィジェット、壁紙</title>
     <meta name="description" content="ホーム画面に本物のようなホリデーライト。次の祝日や誕生日までのカウントダウンと、画面いっぱいの静かな夜も。無料で、広告もトラッキングもありません。">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/">
@@ -18,7 +18,7 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="iPhoneとiPad用のMirabulb：ホリデーライトのウィジェット">
+    <meta property="og:title" content="iPhoneとiPadのMirabulb：ライト、ウィジェット、壁紙">
     <meta property="og:description" content="ホーム画面に本物のようなホリデーライト。次の祝日や誕生日までのカウントダウンと、画面いっぱいの静かな夜も。無料で、広告もトラッキングもありません。">
     <meta property="og:url" content="https://mirabulb.app/ja/iphone/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -63,7 +63,6 @@
     <script src="/js/bulbs.js" defer></script>
     <script src="/js/patterns.js" defer></script>
     <script src="/js/swing.js" defer></script>
-    <script src="/js/videos.js" defer></script>
     <link rel="stylesheet" href="/css/colors.css">
     <script src="/js/colors.js" data-round="colors-1" data-starts="2026-12-28" data-ends="2027-02-22"></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
@@ -97,19 +96,20 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen phone-screen" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="ホリデーライトが、電球色からHolly、Candy Cane、Gold and Silverへと変わる"></canvas></div>
-            <div class="words">
-                <div class="phone-words">
-                    <h1 id="title">ホーム画面に灯るホリデーライト</h1>
-                    <p class="lede">ウィジェットに並ぶガラスの電球と、次の祝日や誕生日までのカウントダウン。</p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="雪の中の山小屋の上で、温かな白の電球のライトが夜に揺れています"></canvas>
+                <div class="words">
+                    <h1 id="title">iPhoneとiPadを飾るホリデーライト</h1>
+                    <p class="lede">ガラスの電球を、ホーム画面に、壁紙に、夜は画面いっぱいに。後ろには街を飾れます。</p>
                     <a class="button" href="https://apps.apple.com/app/id6849975157">App Storeで入手</a>
-                    <p class="fine">無料。iOS 18、iPadOS 18以降に対応。EUではまだ提供していません</p>
+                    <p class="fine">無料で試せます。ロック解除は一度の購入だけ、サブスクなし。iOS 18とiPadOS 18以降に対応。EUではまだ提供していません</p>
+                    <p class="fine review">ここで紹介しているのは、Appleが審査中のバージョン1.11です。現在App Storeにあるのは1.1です。</p>
                 </div>
-                <img class="device phone" src="/media/iphone-widgets.webp" alt="Mirabulbのウィジェットが3つあるiPhoneのホーム画面。クリスマスまでのカウントダウンと2本のライト" width="660" height="1434" decoding="async">
+                <button type="button" class="clips-pause pause" data-label-pause="ライトを一時停止" data-label-play="ライトを再生" hidden>ライトを一時停止</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="ライトを一時停止" data-label-play="ライトを再生" hidden>ライトを一時停止</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -122,41 +122,50 @@
         <p data-reply="yes" tabindex="-1">ありがとうございます。これから訪問を数えます。 <a href="/ja/privacy/#visits">変更する</a></p>
         <p data-reply="no" tabindex="-1">わかりました。訪問は数えません。 <a href="/ja/privacy/#visits">変更する</a></p>
     </section>
-        <div class="phone-rows">
-            <section>
-                <div>
-                    <h2>ウィジェットをタップすると、きらめく</h2>
-                    <p>String of Lightsには小、中、大があり、iPadには特大もあります。ホーム画面でタップすると、電球が1分間きらめいてから落ち着きます。</p>
-                    <p>コントロールセンター、ロック画面、アクションボタンで使える<strong>Twinkle</strong>コントロールもあります。</p>
-                </div>
-                <img class="device pad" src="/media/ipad-widgets.webp" alt="Mirabulbのウィジェットが並ぶiPadのホーム画面。クリスマスまでのカウントダウンとライト" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>画面いっぱいに静かな夜を</h2>
-                    <p>夜の小屋の上に灯るライトと、時刻、残りの日数。冬には雪も積もります。画面はついたままなので、iPhoneやiPadを棚に飾っておけます。低電力モードでは、いつもどおり消えます。</p>
-                </div>
-                <img class="device phone" src="/media/iphone-holly.webp" alt="赤と緑の電球の下に雪の夜が画面いっぱいに広がるiPhone。時刻とクリスマスまでの日数が表示されている" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>クリスマスや誕生日までカウントダウン</h2>
-                    <p>ハロウィン、クリスマス、新年、または自分だけの日を、ホーム画面とロック画面で。追加した名前と日付を、私たちが見ることはありません。</p>
-                </div>
-                <img class="device phone" src="/media/iphone-app.webp" alt="iPhoneのMirabulb。テーマはHolly、パターンはTwinkleで、次の祝日までのカウントダウンが表示されている" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>9つのテーマ、7つのパターン</h2>
-                    <p>Classic WarmからCandy Cane、Gold and Silver、Pumpkin Patchまで。ウィジェットはAppで選んだテーマに合わせることも、それぞれ別のテーマにすることもできます。</p>
-                    <p>どの電球も点滅は1秒に2回までです。「視差効果を減らす」がオンなら、ライトは静止したままです。</p>
-                </div>
-                <img class="device pad" src="/media/ipad-app.webp" alt="iPadのMirabulb。9つのテーマ、パターン、カウントダウン、ウィジェットの画像が並ぶ" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-        </div>
+
+        <section class="row styles" aria-labelledby="widgets-title">
+            <div>
+                <h2 id="widgets-title">ホーム画面にライトを</h2>
+                <p>シーンの上のライト、輪、ふちどり、少しずつ満ちるびん。スタイルを選ぶか、自分で作れます。ウィジェットをタップすると電球が1分間きらめき、そのあと休みます。</p>
+                <p>サイズは小、中、大、iPadでは特大もあります。</p>
+                <p>コントロールセンター、ロック画面、アクションボタンで使える<strong>Twinkle</strong>コントロールもあります。</p>
+                <p class="fine">ウィジェットはすべて無料です。電球の後ろの街は、ロック解除に含まれます。</p>
+            </div>
+            <img src="/media/iphone-widget-styles.webp" alt="新年まで3日を数える4つのMirabulbのウィジェット：橋の上のライト、ライトのびん、ライトの輪、ライトのふちどり" width="454" height="654" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="night-title">
+            <div>
+                <h2 id="night-title">画面いっぱいの夜</h2>
+                <p>iPhoneやiPadを棚に立てると、ライトの下にシーンや街が広がり、時刻と残りの日数も表示されます。</p>
+                <p>表示している間、画面はついたままです。低電力モードでは、いつもどおりスリープします。</p>
+                <p class="fine">一般のシーンは無料です。都市と国は一度きりの購入によるロック解除に含まれ、どれも先にプレビューできます。</p>
+            </div>
+            <img src="/media/screen-iphone.webp" alt="赤と白の提灯のライトの下、雪の積もった夜の東京の路地を映したiPhone" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="days-title">
+            <div>
+                <h2 id="days-title">あなたの日までカウントダウン</h2>
+                <p>クリスマス、新年、誕生日、旅行までを、ホーム画面とロック画面に。最後の24日間は、Advent Stringが毎日少しずつ灯っていきます。</p>
+                <p>追加した名前や日付を、私たちが見ることはありません。</p>
+                <p class="fine">どの日までのカウントダウンも無料で、自分の日ひとつでライトを変えられます。ほかの日にもそれぞれのライトを使うには、ロック解除が必要です。</p>
+            </div>
+            <img src="/media/screen-iphone-countdown.webp" alt="iPhoneのMirabulbのCountdown画面：新年まであと2日、日付が灯るカレンダー" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row pad" aria-labelledby="wallpaper-title">
+            <div>
+                <h2 id="wallpaper-title">そのまま壁紙に</h2>
+                <p>ライトを飾ったシーンを、静止画かLive Photoで写真に保存して、ロック画面に設定できます。自分の写真も使えます。</p>
+                <p class="fine">都市と国の壁紙は、ロック解除に含まれます。</p>
+            </div>
+            <img src="/media/screen-ipad.webp" alt="赤、白、青の電球のライトの下、自由の女神が立つ夜のニューヨーク港を映したiPad" width="1376" height="1032" loading="lazy" decoding="async">
+        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Macでは、画面の上部に吊るします</h2>
-            <p>Mac用のMirabulbは、すべてのディスプレイにライトを吊るし、クリックはそのまま通り抜けます。無料で試せます。</p>
+            <h2 id="end-title">Macでは、画面の上部に吊るします</h2>
+            <p>一度の購入で、Mac、iPhone、iPad、Apple TV、Vision ProのMirabulbがロック解除されます。</p>
             <a class="button" href="/ja/">Mac用のMirabulbを見る</a>
             <p class="fine">アカウントも広告もトラッキングもありません。<a href="/ja/privacy/">プライバシーポリシー</a></p>
         </section>

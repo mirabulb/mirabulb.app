@@ -1,6 +1,7 @@
 // The first screen's string: the app's bulbs (bulbs.js) in the app's patterns (patterns.js), changing theme and pattern
 // every few seconds, or at once on a click, a tap or a swipe. It always stirs a little, and it runs from the pointer or a
 // finger: a playful take on the app's Swing (PointerSwing.swift). Without JavaScript the picture under the canvas shows.
+// It says "lookchange" with a look's number as that look starts to fade in, and hangs the one a "looktake" event names.
 (function () {
   "use strict";
 
@@ -17,11 +18,13 @@
 
   const FRAME_MS = 1000 / 30;             // The app's frame cap.
   const EARLY_MS = 1;                     // Refreshes can come a hair early; without this most frames wait for one more.
-  const THEME_S = 6, FADE_S = 1;
+  const THEME_S = Number(screen.dataset.seconds) || 6, FADE_S = 1;
   const ASKED_PACE = 2;                   // A look asked for fades in twice as fast. Asking again waits for it, so the lights never flash.
   const EASE_S = 1;                       // Start steady and ease in, as the app does (branding.md, Motion), and back out.
   const WIDEST = 28 * Math.PI / 180;      // The app's bulbs swing up to 42°.
-  const SAG = 0.14, SWAG_BULBS = 5.8;     // How deep a swag hangs, by its width, and how wide it is, in bulb sizes.
+  // How deep a swag hangs, by its width, how wide it is, in bulb sizes, and its bulbs. Version 1.11's drawing has its own.
+  const HANG = drawing.HANG || { sag: 0.14, swagBulbs: 5.8, perSwag: 3 };
+  const SAG = HANG.sag;
   const BREEZE = 4 * Math.PI / 180;       // How far the bulbs stir with nobody near.
   const RUN = 1.5, DROP = 0.3;            // How far the string runs from the pointer, and how far down at most, in bulb sizes.
   const BULB_LENGTH = 1.5;                // Holder and glow included, in bulb sizes: a small screen has less room to drop.
@@ -44,7 +47,7 @@
   let motion = 0;                         // From 0, lit and still, to 1, the pattern in full.
   let onScreen = true, running = false, lastFrame = 0, clock = 0;
   let width = 0, height = 0, scale = 1, size = 0, step = 0, top = 0;
-  let current = 0, coming = 1 % looks.length, shownFor = 0, pace = 1, levels = [];
+  let current = 0, coming = 1 % looks.length, shownFor = 0, told = 0, pace = 1, levels = [];
   let bulbs = [], swags = [], sprites = {};
   let pointer = null, leaving = 0, press = null, lastScroll = window.scrollY;
 
@@ -59,14 +62,15 @@
     canvas.height = layer.height = Math.round(height * scale);
     top = parseFloat(getComputedStyle(screen).getPropertyValue("--bar")) * parseFloat(getComputedStyle(document.documentElement).fontSize);
     size = Math.max(44, Math.min(width / 17, height * 0.17));
-    const string = drawing.layout({ width: width, swagWidth: size * SWAG_BULBS, sag: SAG, top: top, perSwag: 3, seed: 20271006 });
-    const count = string.points.length / 3;
+    if (drawing.loopHeight) top += drawing.loopHeight(size / 7) + 2;
+    const string = drawing.layout({ width: width, swagWidth: size * HANG.swagBulbs, sag: SAG, top: top, perSwag: HANG.perSwag, cordWidth: size / 7, seed: 20271006 });
+    const count = string.points.length / HANG.perSwag;
     step = width / count;
     swags = Array.from({ length: count }, function () { return { shift: 0, speed: 0, lift: 0, liftSpeed: 0 }; });
     bulbs = string.points.map(function (point, index) {
       const share = (point.x % step) / step;
       return { index: index, x: point.x, y: point.y, restX: point.x, restY: point.y, lean: point.angle, cordAngle: point.cordAngle,
-               follow: 2 * share * (1 - share), swag: Math.floor(index / 3), swing: 0, speed: 0, side: 0, presence: 1, level: 1 };
+               follow: 2 * share * (1 - share), swag: Math.floor(index / HANG.perSwag), swing: 0, speed: 0, side: 0, presence: 1, level: 1 };
     });
     sprites = {};
     levels = looks.map(function (look) {
@@ -89,7 +93,11 @@
 
   // A string moves only between its hooks, most at its belly.
   function cordPath() {
-    const path = new Path2D(), depth = 2 * SAG * step;
+    const depth = 2 * SAG * step;
+    if (drawing.cordOf) {
+      return drawing.cordOf(swags.map(function (swag, i) { return { x: (i + 0.5) * step + swag.shift, y: top + depth + swag.lift }; }), step, top, size / 7);
+    }
+    const path = new Path2D();
     path.moveTo(0, top);
     swags.forEach(function (swag, i) { path.quadraticCurveTo((i + 0.5) * step + swag.shift, top + depth + swag.lift, (i + 1) * step, top); });
     return path;
@@ -97,7 +105,7 @@
 
   function eased(share) { return share * share * (3 - 2 * share); }
 
-  function fading() { return shownFor > THEME_S - FADE_S; }
+  function fading() { return looks.length > 1 && shownFor > THEME_S - FADE_S; }
 
   function drawTheme(context, name, path) {
     const theme = spritesOf(name);
@@ -199,7 +207,8 @@
       const change = held && reduceMotion.matches ? 1 : elapsed / EASE_S;
       motion = held ? Math.max(0, motion - change) : Math.min(1, motion + change);
       if (!held || fading()) shownFor += elapsed * pace;
-      if (shownFor >= THEME_S) {
+      tell();
+      if (looks.length > 1 && shownFor >= THEME_S) {
         shownFor = 0;
         pace = 1;
         current = coming;
@@ -232,10 +241,19 @@
     leaving = 0;
   }
 
+  // Says once per change which look is coming.
+  function tell() {
+    if (!fading() || told === coming) return;
+    told = coming;
+    screen.dispatchEvent(new CustomEvent("lookchange", { detail: coming }));
+  }
+
   // Fades to the look before or after this one.
-  function change(by) {
-    if (fading()) return;
-    coming = (current + by + looks.length) % looks.length;
+  function change(by) { take((current + by + looks.length) % looks.length); }
+
+  function take(look) {
+    if (fading() || look === current) return;
+    coming = look;
     shownFor = THEME_S - FADE_S * 0.99;
     pace = ASKED_PACE;
     update();
@@ -256,6 +274,7 @@
     if (Math.hypot(x, y) < TAP) change(1);
     else if (Math.abs(x) > SWIPE && Math.abs(x) > 1.5 * Math.abs(y) && getSelection().isCollapsed) change(x < 0 ? 1 : -1);
   });
+  screen.addEventListener("looktake", function (event) { take(event.detail); });
   screen.addEventListener("pointercancel", function () { press = null; leaving = STARTLED_S; });
   screen.addEventListener("pointerleave", function (event) { if (event.pointerType === "mouse") pointer = press = null; });
   window.addEventListener("scroll", function () {

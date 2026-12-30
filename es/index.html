@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -48,7 +48,7 @@
                 "name": "Mirabulb",
                 "url": "https://mirabulb.app/es/",
                 "description": "Luces festivas realistas en la parte superior de tu Mac. App de barra de menús que no bloquea tus clics. Pruébala gratis.",
-                "operatingSystem": "macOS 15 or later",
+                "operatingSystem": "macOS 15, iOS 18, iPadOS 18 or later",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "installUrl": "https://apps.apple.com/app/id6849975157",
                 "image": "https://mirabulb.app/media/share.png",
@@ -109,19 +109,27 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen winter" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><div class="menu-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas role="img" aria-label="Las luces en la parte superior de la pantalla de un Mac pasan de blanco cálido a Holly, Candy Cane y, por último, Gold and Silver"></canvas></div>
-            <div class="words">
-                <h1 id="title">Luces festivas en la parte superior de tu Mac</h1>
-                <p class="lede">Cuelgan ahí mientras trabajas, y tus clics las atraviesan.</p>
-                <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Consíguelo en el App Store</a>
-                <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Consíguelo en el Mac App Store</a>
-                <p class="fine on-phone">Gratis en el iPhone y el iPad (aún no en la UE), gratis para probar en el Mac</p>
-                <p class="fine">Gratis para probar. Desbloqueo con un solo pago, sin&nbsp;suscripción. macOS 15 o posterior</p>
-                <p class="also">También para <a href="#iphone">iPhone y iPad</a></p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="Una guirnalda de bombillas de blanco cálido se balancea de noche sobre una cabaña en la nieve"></canvas>
+                <div class="words">
+                    <h1 id="title">Luces festivas para todas las pantallas de casa</h1>
+                    <p class="lede">Bombillas de cristal cuelgan en la parte superior de la pantalla de tu Mac. Las mismas luces llenan tu tele, tu iPhone y tu iPad, y la habitación alrededor de tu Vision Pro.</p>
+                    <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Consíguelo en el App Store</a>
+                    <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Consíguelo en el Mac App Store</a>
+                    <p class="fine">Gratis para probar. Desbloqueo con un solo pago para todos tus dispositivos, sin&nbsp;suscripción. macOS 15 o posterior</p>
+                    <p class="fine review">Estás viendo la versión 1.11, que Apple está revisando. Hoy el App Store tiene la 1.5 para Mac y la 1.1 para iPhone y iPad.</p>
+                    <ul class="where" aria-label="Tus dispositivos">
+                        <li><a href="#mac">Mac</a></li>
+                        <li><a href="#iphone">iPhone y iPad</a></li>
+                        <li><a href="#tv">Apple TV</a></li>
+                        <li><a href="#vision">Vision Pro</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Pausar las luces" data-label-play="Reanudar las luces" hidden>Pausar las luces</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Pausar las luces" data-label-play="Reanudar las luces" hidden>Pausar las luces</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -134,72 +142,129 @@
         <p data-reply="yes" tabindex="-1">Gracias. Tus visitas se cuentan a partir de ahora. <a href="/es/privacy/#visits">Cambiar</a></p>
         <p data-reply="no" tabindex="-1">De acuerdo, tus visitas no se cuentan. <a href="/es/privacy/#visits">Cambiar</a></p>
     </section>
-        <section class="moves" id="film" aria-labelledby="moves-title">
-            <h2 id="moves-title" class="heading">La guirnalda se mueve como una de verdad</h2>
+
+        <section class="moves" id="mac" aria-labelledby="moves-title">
+            <h2 id="moves-title">En tu Mac, se mueve como una guirnalda de verdad</h2>
             <p class="lead">Las bombillas y la guirnalda tienen peso. Pasa el puntero entre ellas: se apartan, se balancean y se asientan, mientras tus clics llegan a la ventana de debajo.</p>
             <div class="clips">
-                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Vídeo: bombillas rojas y verdes se balancean para apartarse del puntero y luego se calman"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div><figcaption><h3>Swing</h3><p>Las bombillas se apartan del puntero, la guirnalda se mece con ellas y todo vuelve a la calma.</p></figcaption></figure>
+                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Vídeo: bombillas rojas y verdes se balancean para apartarse del puntero y luego se calman"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div><figcaption><h3>Swing</h3><p>Las bombillas se apartan del puntero y la guirnalda se mece con ellas.</p></figcaption></figure>
                 <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-slide.mp4" poster="/media/close-slide.webp" width="1280" height="720" aria-label="Vídeo: bombillas blancas cálidas se separan a lo largo del cable cuando pasa el puntero"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div><figcaption><h3>Slide</h3><p>Las bombillas se separan a lo largo del cable y dejan un hueco alrededor del puntero.</p></figcaption></figure>
+                <figure class="shows-tray" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/arrange-wide.mp4" poster="/media/arrange-wide.webp" data-tall="/media/arrange-tall.mp4" data-tall-poster="/media/arrange-tall.webp" width="1280" height="720" aria-label="Vídeo: se tira de la guirnalda hacia abajo y luego se arrastra una estrella desde la bandeja, que ocupa el lugar de una bombilla"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div><figcaption><h3>Colócala a mano</h3><p>Baja la guirnalda o arrastra una estrella hasta ella. Se queda como la dejas.</p></figcaption></figure>
             </div>
-            <p class="fine">Slide y Swing vienen con el desbloqueo de pago único, y cualquiera puede probarlos durante un minuto. Sin él, las bombillas cercanas al puntero se vuelven transparentes.</p>
+            <p class="fine">Swing, Slide y conservar lo que colocas vienen con el desbloqueo de pago único. Cualquiera puede probarlos.</p>
         </section>
-        <section class="arrange" aria-labelledby="arrange-title" data-plays>
-            <h2 id="arrange-title" class="heading">Colócalas a mano</h2>
-            <p>Arrastra la guirnalda, dale a una bombilla otra forma o tamaño, o pinta colores a lo largo. Lo que cambies se repite por toda la guirnalda. Cualquiera puede probarlo; conservarlo viene con el desbloqueo.</p>
-            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="Vídeo: en el editor de la guirnalda, una bombilla se baja y se agranda, y luego se pintan estrellas y globos rosas a lo largo"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div>
+
+        <section class="window" aria-labelledby="window-title">
+            <div class="window-words">
+                <h2 id="window-title">Mírala antes de colgarla</h2>
+                <p>Tu guirnalda cuelga en vivo en la propia ventana de Mirabulb. Recorre los temas, elige una ciudad o atenúa las bombillas, y tu pantalla hace lo mismo.</p>
+                <p>Para las cosas pequeñas, haz clic en la bombilla de la barra de menús.</p>
+                <p class="fine review">Desde la versión 1.11, que Apple está revisando.</p>
+            </div>
+            <div class="mac"><img src="/media/window.webp" alt="La ventana de Mirabulb: temas para elegir a la izquierda y, a la derecha, una guirnalda viva de bombillas cálidas sobre una plaza nevada de noche" width="898" height="490" loading="lazy" decoding="async"></div>
         </section>
-        <section class="season" aria-labelledby="season-title">
-            <h2 id="season-title" class="heading">Una guirnalda para cada momento de la temporada</h2>
-            <p>Blanco cálido, Holly y Candy Cane para el invierno. Gold and Silver para Año Nuevo. Calabazas, murciélagos y fantasmas para octubre. En total, doce temas, ocho formas de bombilla y once patrones.</p>
-            <p>Desde Steady, que nunca se mueve, hasta Twinkle y Chase. Ninguna bombilla parpadea más de dos veces por segundo.</p>
-            <div class="look" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look-wide.mp4" poster="/media/pick-a-look-wide.webp" width="1280" height="720" aria-label="Vídeo: una guirnalda cambia de Classic Warm a Holly, Candy Cane y luego Gold and Silver"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div></div>
-            <ul class="strings">
-                <li><img src="/media/shelf-classic-warm.webp" alt="Classic Warm: bombillas de vela en blanco cálido en un cable verde" width="1400" height="575" loading="lazy" decoding="async"><p>Classic Warm</p></li>
-                <li><img src="/media/shelf-holly.webp" alt="Bombillas de vela rojas y verdes en un cable verde" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
-                <li><img src="/media/shelf-candy-cane.webp" alt="Bombillas redondas rojas y blancas en un cable blanco" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
-                <li><img src="/media/shelf-gold-and-silver.webp" alt="Bombillas redondas doradas y plateadas en un cable negro" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
-                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Bombillas naranjas en forma de calabaza tallada en un cable verde" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
-                <li><img src="/media/shelf-ghosts.webp" alt="Ghosts: bombillas de fantasma lila y verde lima en un cable negro" width="1400" height="575" loading="lazy" decoding="async"><p>Ghosts</p></li>
+
+        <section class="calm" aria-labelledby="calm-title">
+            <h2 id="calm-title">Tranquilas para un día de trabajo</h2>
+            <div class="calm-parts">
+                <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Vídeo: con la tecla Opción pulsada, un clic en la bombilla de la barra de menús apaga las luces, y otro las enciende"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div></div>
+                <ul>
+                    <li><h3>Los clics pasan a través</h3><p>Las luces nunca le quitan un clic ni el teclado a tu trabajo.</p></li>
+                    <li><h3>Apagadas para una llamada</h3><p>Se ven cuando compartes la pantalla, así que haz <span class="keys">Opción-clic</span> en la bombilla de la barra de menús y desaparecen. Hazlo otra vez y vuelven.</p></li>
+                    <li><h3>Quietas durante una película</h3><p>Sobre una app a pantalla completa, las luces se quedan quietas, o se ocultan si lo prefieres.</p></li>
+                    <li><h3>Más tenues por la noche</h3><p>Pueden bajar a las 21:00 y volver por la mañana, o a las horas que elijas.</p></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="pocket" id="iphone" aria-labelledby="devices-title">
+            <h2 id="devices-title">Las mismas luces en tu iPhone y tu iPad</h2>
+            <p class="lead">Cuelga una guirnalda en tu pantalla de inicio como widget, o llena toda la pantalla con una ciudad de noche.</p>
+            <div class="group">
+                <figure class="pad"><img src="/media/screen-ipad.webp" alt="Un iPad con el puerto de Nueva York de noche y la Estatua de la Libertad bajo una guirnalda de bombillas rojas, blancas y azules" width="1376" height="1032" loading="lazy" decoding="async"><figcaption>Nueva York en el iPad</figcaption></figure>
+                <figure class="phone" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/screen-iphone.mp4" poster="/media/screen-iphone.webp" width="660" height="1434" aria-label="Un iPhone con una callejuela nevada de Tokio de noche bajo una guirnalda de farolillos rojos y blancos"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div><figcaption>Tokio en el iPhone</figcaption></figure>
+                <figure class="phone"><img src="/media/screen-iphone-countdown.webp" alt="La pantalla Countdown de Mirabulb en el iPhone: dos días para Año Nuevo y un calendario cuyos días se iluminan" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Cuenta atrás en el iPhone</figcaption></figure>
+            </div>
+            <a class="button" href="https://apps.apple.com/app/id6849975157">Consíguelo en el App Store</a>
+            <p class="fine">Gratis para probar. Las ciudades y los países vienen con el desbloqueo de pago único, que vale para todos tus dispositivos. Para iOS 18 y iPadOS 18 o posterior. Aún no en la UE</p>
+            <p class="fine review">Desde la versión 1.11, que Apple está revisando.</p>
+            <p class="more"><a href="/es/iphone/">Más sobre Mirabulb para iPhone y iPad</a></p>
+        </section>
+
+        <section class="stage" id="tv" aria-labelledby="tv-title">
+            <h2 id="tv-title">Para tu tele, cuando no hay nada puesto</h2>
+            <p class="lead">Llena tu Apple TV con un lago bajo la aurora boreal, un fuego tranquilo o una noche en Viena, con luces en la parte superior. Si quieres, añade la hora y los días que faltan.</p>
+            <figure class="tv"><img src="/media/tv-lake.webp" alt="Una tele con un lago de noche, una cabaña y la aurora boreal bajo una guirnalda de bombillas de blanco cálido, con la hora y los días para Año Nuevo" width="1920" height="1080" loading="lazy" decoding="async"></figure>
+            <div class="pair">
+                <figure class="tv" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/tv-fireplace.mp4" poster="/media/tv-fireplace.webp" width="1280" height="720" aria-label="Una tele con una chimenea encendida y una guirnalda de bombillas de colores a lo largo de la repisa"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div><figcaption>Chimenea</figcaption></figure>
+                <figure class="tv"><img src="/media/tv-vienna.webp" alt="Una tele con la gran noria de Viena en una noche de invierno, bajo bombillas rojas, verdes y doradas" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Viena</figcaption></figure>
+            </div>
+            <p class="fine review">Apple está revisando Mirabulb para Apple TV y todavía no está en el App Store.</p>
+            <p class="fine">La chimenea y las escenas generales son gratis. Las ciudades y los países vienen con el desbloqueo de pago único. Para tvOS 18 o posterior</p>
+        </section>
+
+        <section class="stage" id="vision" aria-labelledby="vision-title">
+            <h2 id="vision-title">En la habitación con Vision Pro</h2>
+            <p class="lead">Cuelga una guirnalda o toda una cortina de luces en tu propia pared, y se queda donde la pones. Abre una ciudad a su lado, como una ventana.</p>
+            <div class="pair">
+                <figure><img src="/media/vision-curtain.webp" alt="Una sala de estar con una cortina de luces de blanco cálido en la pared del fondo" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Una cortina de luces</figcaption></figure>
+                <figure><img src="/media/vision-prague.webp" alt="La misma sala de estar con una ventana ancha a un puente de Praga de noche" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Praga como ventana</figcaption></figure>
+            </div>
+            <p class="fine review">Apple está revisando Mirabulb para Vision Pro y todavía no está en el App Store.</p>
+            <p class="fine">Gratis para probar. Las ciudades, los países y más estilos vienen con el desbloqueo de pago único. Para visionOS 26 o posterior</p>
+        </section>
+
+        <section class="shelf" aria-labelledby="shelf-title">
+            <h2 id="shelf-title">Cuelga una ciudad detrás de tus luces</h2>
+            <p class="lead">Cada lugar está dibujado para Mirabulb y trae una guirnalda con sus propios colores. Sigue tu día: luz de mañana por la mañana, ventanas encendidas de noche, nieve en invierno.</p>
+            <figure class="cities" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/cities.mp4" poster="/media/cities.webp" width="1280" height="720" aria-label="Vídeo: Praga, Nueva York y Tokio de noche en la pantalla de un Mac, una tras otra, cada una bajo su propia guirnalda de luces"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div><figcaption>Praga, Nueva York y Tokio en un Mac, con el desbloqueo</figcaption></figure>
+            <ul class="cards" tabindex="0" aria-labelledby="shelf-title">
+                <li><img src="/media/card-lisbon.webp" alt="Lisboa: un tranvía amarillo sube por una calle de casas con azulejos, bajo bombillas de vela en amarillo, blanco y rojo" width="660" height="880" loading="lazy" decoding="async"><h3>Lisboa</h3><p>Yellow Tram</p></li>
+                <li><img src="/media/card-cairopyramids.webp" alt="El Cairo: unos camellos descansan junto a las pirámides al atardecer, bajo globos en arena, rojo y violeta" width="660" height="880" loading="lazy" decoding="async"><h3>El Cairo</h3><p>Desert Evening</p></li>
+                <li><img src="/media/card-sanfranciscofog.webp" alt="San Francisco: un puente rojo entre la niebla de la tarde, bajo bombillas de vela en naranja, blanco y azul" width="660" height="880" loading="lazy" decoding="async"><h3>San Francisco</h3><p>Orange in the Fog</p></li>
+                <li><img src="/media/card-kyiv.webp" alt="Kyiv: un funicular azul sube entre árboles de otoño, bajo bombillas de vela en naranja, dorado y blanco" width="660" height="880" loading="lazy" decoding="async"><h3>Kyiv</h3><p>Chestnuts in Autumn</p></li>
+                <li><img src="/media/card-riosugar.webp" alt="Río de Janeiro: unos veleros cruzan la bahía bajo una roca alta, con bombillas de vela de muchos colores" width="660" height="880" loading="lazy" decoding="async"><h3>Río de Janeiro</h3><p>Sunset over the Bay</p></li>
+                <li><img src="/media/card-copenhagencanal.webp" alt="Copenhague: casas de colores bordean un canal de noche, bajo globos en amarillo, rojo y azul" width="660" height="880" loading="lazy" decoding="async"><h3>Copenhague</h3><p>Harbor Houses</p></li>
+                <li><img src="/media/card-hongkongharbor.webp" alt="Hong Kong: un junco de velas rojas cruza el puerto, bajo globos en rojo, dorado y verde" width="660" height="880" loading="lazy" decoding="async"><h3>Hong Kong</h3><p>Red Sail</p></li>
+                <li><img src="/media/card-edinburghcastle.webp" alt="Edimburgo: un castillo sobre una roca nevada, bajo globos en violeta, verde y plata" width="660" height="880" loading="lazy" decoding="async"><h3>Edimburgo</h3><p>Heather Hills</p></li>
             </ul>
-            <p class="fine">Classic Warm, Classic Multicolor y Classic Cool son gratis todo el año, y Pumpkin Patch, Bats y Ghosts, todo octubre. Los demás temas vienen con el desbloqueo de pago único.</p>
+            <ul class="names">
+                <li><strong>Europa</strong> <span>Járkiv, Kyiv, Leópolis, Odesa, Chisináu, Praga, Varsovia, Gdansk, Viena, Budapest, Copenhague, Roma, Atenas, Estambul, Estocolmo, Oslo, Berlín, Múnich, Hamburgo, París, Londres, Edimburgo, Dublín, Ámsterdam, Brujas, Bruselas, Venecia, Barcelona, Madrid, Lisboa</span></li>
+                <li><strong>América</strong> <span>Nueva York, Chicago, San Francisco, Río de Janeiro, Buenos Aires</span></li>
+                <li><strong>Asia</strong> <span>Tokio, Pekín, Seúl, Hong Kong, Singapur</span></li>
+                <li><strong>África</strong> <span>El Cairo, Ciudad del Cabo</span></li>
+                <li><strong>Países</strong> <span>Ucrania, Chequia, Alemania, Estados Unidos</span></li>
+            </ul>
+            <p class="fine">Las ciudades y los países vienen con el desbloqueo de pago único, y antes puedes ver una vista previa de cada uno. Las escenas generales, de una cabaña en la nieve a un puerto, son gratis.</p>
+            <p class="fine review">Desde la versión 1.11, que Apple está revisando.</p>
         </section>
+
+        <section class="days" aria-labelledby="days-title">
+            <h2 id="days-title">Luces para tus días, todo el año</h2>
+            <p class="lead">Las escenas siguen la estación, y la guirnalda puede seguir tus días.</p>
+            <div class="year"><picture><source media="(max-width: 700px)" srcset="/media/year-tall.webp" width="720" height="900"><img src="/media/year.webp" alt="Una misma calle dibujada, con casas de entramado de madera, en primavera, verano, otoño e invierno, bajo una guirnalda de luz blanca cálida" width="1736" height="728" loading="lazy" decoding="async"></picture></div>
+            <ul class="facts">
+                <li><h3>Countdown</h3><p>La cuenta atrás para una fiesta, un cumpleaños o un viaje es gratis, y un día tuyo puede cambiar las luces. Más días con sus propias luces vienen con el desbloqueo.</p></li>
+                <li><h3>Weather</h3><p>Deja que la guirnalda siga el tiempo que hace fuera. Está desactivado hasta que lo actives, y viene con el desbloqueo.</p></li>
+                <li><h3>Hours Ahead</h3><p>Un widget con una bombilla por hora, coloreada según el calor que hará. Es gratis.</p></li>
+            </ul>
+            <p class="fine review">Desde la versión 1.11, que Apple está revisando.</p>
+        </section>
+
         <section class="offer" aria-labelledby="offer-title">
-            <h2 id="offer-title" class="heading">Gratis para siempre, un solo pago por el resto</h2>
+            <h2 id="offer-title">Gratis para probar, un solo pago por el resto</h2>
             <div class="offer-parts">
-                <div><h3>Gratis</h3><p>Tres estilos clásicos con bombillas de vela, los patrones Steady y Twinkle, todas las pantallas, See through y la atenuación por la noche, todo el tiempo que quieras. El paquete de Halloween es gratis todo octubre.</p></div>
-                <div><h3>Con el desbloqueo de pago único</h3><p>Todos los temas, formas de bombilla y patrones, Slide y Swing, y las guirnaldas que arregles a mano. Pagas una vez, sin suscripción, y En familia está incluido.</p></div>
+                <div><h3>Gratis</h3><ul><li>Tres temas clásicos, todo el año</li><li>Todas las escenas generales</li><li>Widgets para Mac, iPhone y iPad</li><li>Todas las pantallas del Mac, y luz más tenue por la noche</li><li>Cuentas atrás para cualquier día</li><li>Una vista previa de cada ciudad y país</li></ul></div>
+                <div><h3>Con el desbloqueo de pago único</h3><ul><li>Las 46 ciudades y países</li><li>Todos los temas, formas de bombilla y patrones</li><li>Luces que siguen el tiempo y todos tus días</li><li>Swing, Slide y las guirnaldas que colocas</li><li>En todos tus dispositivos, con En familia</li></ul></div>
             </div>
-            <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Consíguelo en el Mac App Store</a>
+            <p class="fine review">Desde la versión 1.11, que Apple está revisando.</p>
         </section>
-        <h2 class="heading">Un día bajo las luces</h2>
-        <ol class="hours">
-            <li><p class="time"><time datetime="09:00">9:00<small></small></time></p> <div class="hour"> <h3>Ábrelo y ya están puestas</h3> <p>Las luces cuelgan en cuanto se abre Mirabulb. Haz clic en la bombillita de la barra de menús para elegir otro tema. Sin cuenta y sin permisos especiales.</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="El panel rápido: Lights y Brightness, seis temas, tres densidades, Bulb size y Pattern" width="680" height="1150" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="El panel rápido: Lights y Brightness, seis temas, tres densidades, Bulb size y Pattern" width="680" height="1150" loading="lazy" decoding="async"></div> </div></li>
-            <li><p class="time"><time datetime="16:00">16:00<small></small></time></p> <div class="hour"> <h3>Conecta una segunda pantalla</h3> <p>Las luces cuelgan en todas las pantallas y en todos los Spaces. Si las quieres en una sola pantalla, elígela en Settings.</p> <img class="wide" src="/media/displays.webp" alt="Dos pantallas una al lado de la otra, cada una con una guirnalda de luces blancas cálidas en la parte superior" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
-            <li><p class="time"><time datetime="17:00">17:00<small></small></time></p> <div class="hour"> <h3>Apágalas para una llamada</h3> <p>Las luces se ven cuando compartes la pantalla. Haz Opción-clic en la bombilla de la barra de menús y se apagan; hazlo otra vez y vuelven.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Vídeo: con la tecla Opción pulsada, un clic en la bombilla de la barra de menús apaga las luces y otro las enciende"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div></div> </div></li>
-            <li><p class="time"><time datetime="20:00">20:00<small></small></time></p> <div class="hour"> <h3>Ponte una película</h3> <p>Sobre una app a pantalla completa, las luces se quedan quietas. Elige <strong>Hide</strong> y desaparecen hasta que termines.</p> </div></li>
-            <li><p class="time"><time datetime="21:00">21:00<small></small></time></p> <div class="hour"> <h3>Deja que se atenúen por la noche</h3> <p>Activa <strong>Dim in the evening</strong> y las luces se atenúan a las 21:00 y vuelven a las 7:00, o a las horas que tú elijas.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/evening-dim-wide.mp4" poster="/media/evening-dim-wide.webp" width="1280" height="720" aria-label="Vídeo: a las 21:00 las luces se atenúan sobre un escritorio al anochecer y a las 7:00 vuelven a brillar"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pausar el vídeo" data-label-play="Reproducir el vídeo" hidden>Pausar el vídeo</button></div></div></div> </div></li>
-        </ol>
-        <section class="devices" id="iphone" aria-labelledby="iphone-title">
-            <div class="devices-row">
-                <div class="devices-words">
-                    <h2 id="iphone-title">Las mismas luces, en tu iPhone y tu iPad</h2>
-                    <p>Cuelga una guirnalda en tu pantalla de inicio como widget, o deja que llene toda la pantalla sobre una noche tranquila. Toca un widget y sus bombillas centellean y luego descansan.</p>
-                    <a class="button" href="https://apps.apple.com/app/id6849975157">Consíguelo en el App Store</a>
-                    <p class="fine">Gratis, para iOS 18 y iPadOS 18 o posterior. Aún no en la UE</p>
-                    <p><a href="/es/iphone/">Más sobre Mirabulb para iPhone y iPad</a></p>
-                </div>
-                <div class="devices-pair">
-                    <img class="device pad" src="/media/ipad-night.webp" alt="Un iPad con una noche nevada a pantalla completa bajo una guirnalda de bombillas blanco cálido, con la hora y los días que faltan para Navidad" width="1000" height="1333" loading="lazy" decoding="async">
-                    <img class="device phone" src="/media/iphone-widgets.webp" alt="La pantalla de inicio de un iPhone con tres widgets de Mirabulb: una cuenta atrás hasta Navidad y dos guirnaldas de luces" width="660" height="1434" loading="lazy" decoding="async">
-                </div>
-            </div>
-        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Cuelga las tuyas hoy</h2>
-            <p>Puedes probar Mirabulb gratis; necesita macOS 15 Sequoia o posterior. Una sola compra desbloquea el resto. Sin suscripción.</p>
+            <h2 id="end-title">Cuelga las tuyas hoy</h2>
             <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Consíguelo en el App Store</a>
             <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Consíguelo en el Mac App Store</a>
-            <p class="fine">Sin cuenta ni rastreo. De forma predeterminada, nada sale de tu Mac. <a href="/es/privacy/">Política de privacidad</a></p>
+            <p class="fine">Funciona sin ningún permiso. Mirabulb solo pregunta cuando añades días de tu calendario, guardas un fondo de pantalla, sigues el tiempo que hace fuera o cuelgas luces en las paredes que te rodean. Sin cuenta y sin rastreo. <a href="/es/privacy/">Política de privacidad</a></p>
         </section>
     </main>
     <footer class="site-footer">

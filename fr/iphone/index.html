@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="disabled-adaptations" content="watch">
-    <title>Mirabulb pour iPhone et iPad : widgets de guirlandes lumineuses</title>
+    <title>Mirabulb pour iPhone et iPad : lumières, widgets, fonds d’écran</title>
     <meta name="description" content="Des lumières de fête réalistes pour votre écran d’accueil, un compte à rebours jusqu’à la prochaine fête ou un anniversaire et une nuit calme en plein écran. Gratuit, sans pub ni suivi.">
     <link rel="alternate" hreflang="en" href="https://mirabulb.app/iphone/">
     <link rel="alternate" hreflang="cs" href="https://mirabulb.app/cs/iphone/">
@@ -18,7 +18,7 @@
     <link rel="alternate" hreflang="x-default" href="https://mirabulb.app/iphone/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mirabulb">
-    <meta property="og:title" content="Mirabulb pour iPhone et iPad : widgets de guirlandes lumineuses">
+    <meta property="og:title" content="Mirabulb pour iPhone et iPad : lumières, widgets, fonds d’écran">
     <meta property="og:description" content="Des lumières de fête réalistes pour votre écran d’accueil, un compte à rebours jusqu’à la prochaine fête ou un anniversaire et une nuit calme en plein écran. Gratuit, sans pub ni suivi.">
     <meta property="og:url" content="https://mirabulb.app/fr/iphone/">
     <meta property="og:image" content="https://mirabulb.app/media/share.png">
@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -63,7 +63,6 @@
     <script src="/js/bulbs.js" defer></script>
     <script src="/js/patterns.js" defer></script>
     <script src="/js/swing.js" defer></script>
-    <script src="/js/videos.js" defer></script>
     <link rel="stylesheet" href="/css/colors.css">
     <script src="/js/colors.js" data-round="colors-1" data-starts="2026-12-28" data-ends="2027-02-22"></script>
     <script src="/js/count.js" data-host="mirabulb.goatcounter.com"></script>
@@ -97,19 +96,20 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen phone-screen" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><canvas role="img" aria-label="Une guirlande lumineuse passe du blanc chaud à Holly, Candy Cane, puis Gold and Silver"></canvas></div>
-            <div class="words">
-                <div class="phone-words">
-                    <h1 id="title">Des lumières de fête sur votre écran d’accueil</h1>
-                    <p class="lede">Des ampoules de verre sur vos widgets, et un compte à rebours jusqu’à la prochaine fête ou un anniversaire.</p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="Une guirlande d’ampoules blanc chaud se balance la nuit au-dessus d’un chalet sous la neige"></canvas>
+                <div class="words">
+                    <h1 id="title">Des lumières de fête pour votre iPhone et votre iPad</h1>
+                    <p class="lede">Une guirlande d’ampoules de verre pour votre écran d’accueil, votre fond d’écran et tout l’écran la nuit, avec une ville derrière.</p>
                     <a class="button" href="https://apps.apple.com/app/id6849975157">Télécharger dans l’App Store</a>
-                    <p class="fine">Gratuit, pour iOS 18 et iPadOS 18 ou une version ultérieure. Pas encore dans l’UE</p>
+                    <p class="fine">Essai gratuit. Déverrouillage en un seul achat, sans&nbsp;abonnement. iOS 18 et iPadOS 18 ou versions ultérieures. Pas encore dans l’UE</p>
+                    <p class="fine review">Vous voyez la version 1.11, en cours d’examen par Apple. L’App Store propose aujourd’hui la 1.1.</p>
                 </div>
-                <img class="device phone" src="/media/iphone-widgets.webp" alt="L’écran d’accueil d’un iPhone avec trois widgets Mirabulb : un compte à rebours jusqu’à Noël et deux guirlandes lumineuses" width="660" height="1434" decoding="async">
+                <button type="button" class="clips-pause pause" data-label-pause="Mettre les lumières en pause" data-label-play="Relancer les lumières" hidden>Mettre les lumières en pause</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Mettre les lumières en pause" data-label-play="Relancer les lumières" hidden>Mettre les lumières en pause</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -122,41 +122,50 @@
         <p data-reply="yes" tabindex="-1">Merci. Vos visites sont comptées à partir de maintenant. <a href="/fr/privacy/#visits">Modifier</a></p>
         <p data-reply="no" tabindex="-1">D’accord, vos visites ne sont pas comptées. <a href="/fr/privacy/#visits">Modifier</a></p>
     </section>
-        <div class="phone-rows">
-            <section>
-                <div>
-                    <h2>Touchez un widget, et il scintille</h2>
-                    <p>String of Lights existe en petit, moyen et grand, et en très grand sur iPad. Touchez-le sur l’écran d’accueil : ses ampoules scintillent pendant une minute, puis se reposent.</p>
-                    <p>Il y a aussi une commande <strong>Twinkle</strong> pour le centre de contrôle, l’écran verrouillé et le bouton Action.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-widgets.webp" alt="L’écran d’accueil d’un iPad avec des widgets Mirabulb : un compte à rebours jusqu’à Noël et des guirlandes lumineuses" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Remplissez l’écran d’une nuit calme</h2>
-                    <p>Des lumières au-dessus d’un chalet dans la nuit, avec l’heure et les jours restants, et de la neige en hiver. L’écran reste allumé : votre iPhone ou iPad peut trôner sur une étagère. En mode économie d’énergie, il s’éteint comme d’habitude.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-holly.webp" alt="Un iPhone rempli par une nuit enneigée sous des ampoules rouges et vertes, avec l’heure et les jours avant Noël" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Comptez les jours jusqu’à Noël ou un anniversaire</h2>
-                    <p>Halloween, Noël, le Nouvel An ou un jour à vous, sur l’écran d’accueil et l’écran verrouillé. Nous ne voyons jamais le nom ni la date que vous ajoutez.</p>
-                </div>
-                <img class="device phone" src="/media/iphone-app.webp" alt="L’app Mirabulb sur un iPhone, avec le thème Holly, le motif Twinkle et un compte à rebours jusqu’à la prochaine fête" width="660" height="1434" loading="lazy" decoding="async">
-            </section>
-            <section>
-                <div>
-                    <h2>Neuf thèmes, sept motifs</h2>
-                    <p>De Classic Warm à Candy Cane, Gold and Silver et Pumpkin Patch. Les widgets suivent le thème choisi dans l’app, ou chacun a le sien.</p>
-                    <p>Aucune ampoule ne clignote plus de deux fois par seconde. Avec « Réduire les animations » activé, les lumières restent fixes.</p>
-                </div>
-                <img class="device pad" src="/media/ipad-app.webp" alt="L’app Mirabulb sur un iPad, avec neuf thèmes, le motif, le compte à rebours et des images des widgets" width="1000" height="1333" loading="lazy" decoding="async">
-            </section>
-        </div>
+
+        <section class="row styles" aria-labelledby="widgets-title">
+            <div>
+                <h2 id="widgets-title">Des lumières sur votre écran d’accueil</h2>
+                <p>Une guirlande au-dessus de votre scène, un anneau, une bordure ou un bocal qui se remplit : choisissez un style ou créez le vôtre. Touchez un widget et ses ampoules scintillent une minute, puis se reposent.</p>
+                <p>Ils existent en petit, moyen et grand, et en très grand sur iPad.</p>
+                <p>Il y a aussi une commande <strong>Twinkle</strong> pour le centre de contrôle, l’écran verrouillé et le bouton Action.</p>
+                <p class="fine">Tous les widgets sont gratuits. Une ville derrière les ampoules fait partie du déverrouillage.</p>
+            </div>
+            <img src="/media/iphone-widget-styles.webp" alt="Quatre widgets Mirabulb qui comptent trois jours avant le Nouvel An : une guirlande au-dessus d’un pont, un bocal de lumières, un anneau de lumières et une bordure de lumières" width="454" height="654" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="night-title">
+            <div>
+                <h2 id="night-title">Une nuit qui remplit l’écran</h2>
+                <p>Posez votre iPhone ou votre iPad sur une étagère : il montre une scène ou une ville sous les lumières, avec l’heure et les jours qui restent.</p>
+                <p>L’écran reste allumé pendant ce temps. En mode économie d’énergie, il se met en veille comme d’habitude.</p>
+                <p class="fine">Les scènes générales sont gratuites. Les villes et les pays font partie du déverrouillage, à acheter une seule fois, et vous pouvez d’abord voir un aperçu de chacun.</p>
+            </div>
+            <img src="/media/screen-iphone.webp" alt="Un iPhone rempli par une ruelle enneigée de Tokyo la nuit, sous une guirlande de lanternes rouges et blanches" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row phone" aria-labelledby="days-title">
+            <div>
+                <h2 id="days-title">Comptez les jours jusqu’au vôtre</h2>
+                <p>Noël, le Nouvel An, un anniversaire ou un voyage, sur l’écran d’accueil et l’écran verrouillé. Les 24 derniers jours, Advent String s’illumine un peu plus chaque jour.</p>
+                <p>Nous ne voyons jamais les noms ni les dates que vous ajoutez.</p>
+                <p class="fine">Compter jusqu’à n’importe quel jour est gratuit, et un jour à vous peut changer les lumières. D’autres jours avec leurs propres lumières font partie du déverrouillage.</p>
+            </div>
+            <img src="/media/screen-iphone-countdown.webp" alt="L’écran Countdown de Mirabulb sur iPhone : deux jours avant le Nouvel An, et un calendrier dont les jours s’allument" width="660" height="1434" loading="lazy" decoding="async">
+        </section>
+
+        <section class="row pad" aria-labelledby="wallpaper-title">
+            <div>
+                <h2 id="wallpaper-title">Gardez-la en fond d’écran</h2>
+                <p>Enregistrez une scène avec vos lumières dans Photos, en image fixe ou en Live Photo, et placez-la sur votre écran verrouillé. Votre propre photo convient aussi.</p>
+                <p class="fine">Les fonds d’écran des villes et des pays font partie du déverrouillage.</p>
+            </div>
+            <img src="/media/screen-ipad.webp" alt="Un iPad rempli par le port de New York la nuit, avec la statue de la Liberté sous une guirlande d’ampoules rouges, blanches et bleues" width="1376" height="1032" loading="lazy" decoding="async">
+        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Sur votre Mac, elles pendent en haut de l’écran</h2>
-            <p>Mirabulb pour Mac accroche une guirlande à chaque écran, et vos clics passent au travers. Essai gratuit.</p>
+            <h2 id="end-title">Sur votre Mac, elles pendent en haut de l’écran</h2>
+            <p>Un seul achat déverrouille Mirabulb sur Mac, iPhone, iPad, Apple TV et Vision Pro.</p>
             <a class="button" href="/fr/">Voir Mirabulb pour Mac</a>
             <p class="fine">Ni compte, ni publicité, ni suivi. <a href="/fr/privacy/">Politique de confidentialité</a></p>
         </section>

@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -48,7 +48,7 @@
                 "name": "Mirabulb",
                 "url": "https://mirabulb.app/uk/",
                 "description": "Реалістичні святкові вогники вгорі екрана Mac. Програма зі смуги меню, кліки проходять крізь вогники. Спробуйте безкоштовно.",
-                "operatingSystem": "macOS 15 or later",
+                "operatingSystem": "macOS 15, iOS 18, iPadOS 18 or later",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "installUrl": "https://apps.apple.com/app/id6849975157",
                 "image": "https://mirabulb.app/media/share.png",
@@ -109,19 +109,27 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen winter" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><div class="menu-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas role="img" aria-label="Святкові вогники вгорі екрана Mac змінюються з теплих білих на Holly, Candy Cane, а потім Gold and Silver"></canvas></div>
-            <div class="words">
-                <h1 id="title">Святкові вогники вгорі екрана вашого Mac</h1>
-                <p class="lede">Вони висять, поки ви працюєте, а ваші кліки проходять крізь них.</p>
-                <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Завантажити з App Store</a>
-                <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Завантажити з Mac App Store</a>
-                <p class="fine on-phone">Безкоштовно на iPhone та iPad (поки не в ЄС), на Mac можна спробувати безкоштовно</p>
-                <p class="fine">Спробуйте безкоштовно. Одноразове розблокування, без&nbsp;підписки. macOS 15 або новіша версія</p>
-                <p class="also">Також на <a href="#iphone">iPhone та iPad</a></p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="Гірлянда з теплих білих лампочок гойдається вночі над хатинкою в снігу"></canvas>
+                <div class="words">
+                    <h1 id="title">Святкові вогники для кожного екрана вдома</h1>
+                    <p class="lede">Скляні лампочки висять уздовж верхнього краю екрана вашого Mac. Ті самі вогники заповнюють телевізор, iPhone та iPad і кімнату навколо вашого Vision Pro.</p>
+                    <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Завантажити з App Store</a>
+                    <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Завантажити з Mac App Store</a>
+                    <p class="fine">Спробуйте безкоштовно. Одноразове розблокування для всіх ваших пристроїв, без&nbsp;підписки. macOS 15 або новіша версія</p>
+                    <p class="fine review">Ви бачите версію 1.11, яку зараз перевіряє Apple. Сьогодні в App Store є 1.5 для Mac і 1.1 для iPhone та iPad.</p>
+                    <ul class="where" aria-label="Ваші пристрої">
+                        <li><a href="#mac">Mac</a></li>
+                        <li><a href="#iphone">iPhone та iPad</a></li>
+                        <li><a href="#tv">Apple TV</a></li>
+                        <li><a href="#vision">Vision Pro</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Призупинити вогники" data-label-play="Запустити вогники" hidden>Призупинити вогники</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Призупинити вогники" data-label-play="Запустити вогники" hidden>Призупинити вогники</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -134,72 +142,129 @@
         <p data-reply="yes" tabindex="-1">Дякуємо. Відтепер ваші відвідування рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
         <p data-reply="no" tabindex="-1">Гаразд, ваші відвідування не рахуються. <a href="/uk/privacy/#visits">Змінити</a></p>
     </section>
-        <section class="moves" id="film" aria-labelledby="moves-title">
-            <h2 id="moves-title" class="heading">Гірлянда рухається, як справжня</h2>
+
+        <section class="moves" id="mac" aria-labelledby="moves-title">
+            <h2 id="moves-title">На вашому Mac вона рухається, як справжня гірлянда</h2>
             <p class="lead">Лампочки й гірлянда мають вагу. Проведіть крізь них вказівником: вони відхиляться, погойдаються й заспокояться, а кліки потраплять у вікно під ними.</p>
             <div class="clips">
-                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Відео: червоні й зелені лампочки відхитуються від вказівника, а потім заспокоюються"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div><figcaption><h3>Swing</h3><p>Лампочки відхиляються від вказівника, гірлянда гойдається з ними, і все знову заспокоюється.</p></figcaption></figure>
+                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Відео: червоні й зелені лампочки відхитуються від вказівника, а потім заспокоюються"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div><figcaption><h3>Swing</h3><p>Лампочки відхиляються від вказівника, і гірлянда гойдається разом із ними.</p></figcaption></figure>
                 <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-slide.mp4" poster="/media/close-slide.webp" width="1280" height="720" aria-label="Відео: теплі білі лампочки розсуваються вздовж гірлянди, коли повз проходить вказівник"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div><figcaption><h3>Slide</h3><p>Лампочки розсуваються вздовж гірлянди й лишають проміжок навколо вказівника.</p></figcaption></figure>
+                <figure class="shows-tray" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/arrange-wide.mp4" poster="/media/arrange-wide.webp" data-tall="/media/arrange-tall.mp4" data-tall-poster="/media/arrange-tall.webp" width="1280" height="720" aria-label="Відео: гірлянду тягнуть нижче, потім із лотка перетягують зірку, і вона стає на місце лампочки"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div><figcaption><h3>Розташуйте вручну</h3><p>Потягніть гірлянду нижче або перетягніть на неї зірку. Вона залишиться такою, як ви її лишите.</p></figcaption></figure>
             </div>
-            <p class="fine">Slide і Swing входять до одноразового розблокування, і будь-хто може спробувати їх протягом хвилини. Без нього лампочки біля вказівника стають прозорими.</p>
+            <p class="fine">Swing, Slide і збереження вашого розташування входять до одноразового розблокування. Спробувати їх може будь-хто.</p>
         </section>
-        <section class="arrange" aria-labelledby="arrange-title" data-plays>
-            <h2 id="arrange-title" class="heading">Розташуйте їх вручну</h2>
-            <p>Потягніть гірлянду, дайте одній лампочці нову форму чи розмір або розфарбуйте її. Ваша зміна повторюється вздовж гірлянди. Спробувати може будь-хто, а зберегти результат можна з розблокуванням.</p>
-            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="Відео: у редакторі гірлянди одну лампочку тягнуть униз і збільшують, а потім уздовж гірлянди малюють зірки й рожеві кулі"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div>
+
+        <section class="window" aria-labelledby="window-title">
+            <div class="window-words">
+                <h2 id="window-title">Погляньте, перш ніж повісити</h2>
+                <p>Ваша гірлянда висить наживо у вікні Mirabulb. Гортайте теми, виберіть місто або притушіть лампочки, і екран зробить те саме.</p>
+                <p>Для дрібниць клацніть лампочку на смузі меню.</p>
+                <p class="fine review">Від версії 1.11, яку зараз перевіряє Apple.</p>
+            </div>
+            <div class="mac"><img src="/media/window.webp" alt="Вікно Mirabulb: ліворуч теми на вибір, праворуч жива гірлянда теплих лампочок над засніженою площею вночі" width="898" height="490" loading="lazy" decoding="async"></div>
         </section>
-        <section class="season" aria-labelledby="season-title">
-            <h2 id="season-title" class="heading">Гірлянда для кожної пори свят</h2>
-            <p>Тепле біле світло, Holly і Candy Cane на зиму. Gold and Silver на Новий рік. Гарбузи, кажани й привиди на жовтень. Загалом дванадцять тем, вісім форм лампочок і одинадцять візерунків.</p>
-            <p>Від Steady, який ніколи не рухається, до Twinkle і Chase. Жодна лампочка не блимає частіше ніж двічі на секунду.</p>
-            <div class="look" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look-wide.mp4" poster="/media/pick-a-look-wide.webp" width="1280" height="720" aria-label="Відео: одна гірлянда змінюється з Classic Warm на Holly, Candy Cane, а потім Gold and Silver"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div></div>
-            <ul class="strings">
-                <li><img src="/media/shelf-classic-warm.webp" alt="Classic Warm: теплі білі лампочки-свічки на зеленому дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Classic Warm</p></li>
-                <li><img src="/media/shelf-holly.webp" alt="Червоні й зелені лампочки-свічки на зеленому дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
-                <li><img src="/media/shelf-candy-cane.webp" alt="Червоні й білі круглі лампочки на білому дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
-                <li><img src="/media/shelf-gold-and-silver.webp" alt="Золоті й срібні круглі лампочки на чорному дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
-                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Помаранчеві лампочки-гарбузи на зеленому дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
-                <li><img src="/media/shelf-ghosts.webp" alt="Ghosts: бузкові й салатові лампочки-привиди на чорному дроті" width="1400" height="575" loading="lazy" decoding="async"><p>Ghosts</p></li>
+
+        <section class="calm" aria-labelledby="calm-title">
+            <h2 id="calm-title">Досить спокійні для робочого дня</h2>
+            <div class="calm-parts">
+                <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Відео: з натиснутою клавішею Option клацання лампочки на смузі меню вимикає вогники, а ще одне вмикає"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div></div>
+                <ul>
+                    <li><h3>Клацання проходять наскрізь</h3><p>Вогники ніколи не забирають у вашої роботи ані клацання, ані клавіатуру.</p></li>
+                    <li><h3>Вимкнені на час дзвінка</h3><p>Їх видно, коли ви ділитеся екраном, тож клацніть <span class="keys">з клавішею Option</span> лампочку на смузі меню, і вони зникнуть. Зробіть це ще раз, і вони повернуться.</p></li>
+                    <li><h3>Нерухомі під час фільму</h3><p>Над програмою на весь екран вогники завмирають або ховаються, якщо вам так краще.</p></li>
+                    <li><h3>Тьмяніші ввечері</h3><p>Вони можуть тьмяніти о 21:00 і повертатися вранці або у вибраний вами час.</p></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="pocket" id="iphone" aria-labelledby="devices-title">
+            <h2 id="devices-title">Ті самі вогники на iPhone та iPad</h2>
+            <p class="lead">Повісьте гірлянду на початковий екран як віджет або заповніть увесь екран нічним містом.</p>
+            <div class="group">
+                <figure class="pad"><img src="/media/screen-ipad.webp" alt="iPad із нічною гаванню Нью-Йорка та статуєю Свободи під гірляндою з червоних, білих і синіх лампочок" width="1376" height="1032" loading="lazy" decoding="async"><figcaption>Нью-Йорк на iPad</figcaption></figure>
+                <figure class="phone" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/screen-iphone.mp4" poster="/media/screen-iphone.webp" width="660" height="1434" aria-label="iPhone із засніженою вуличкою нічного Токіо під гірляндою з червоних і білих ліхтариків"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div><figcaption>Токіо на iPhone</figcaption></figure>
+                <figure class="phone"><img src="/media/screen-iphone-countdown.webp" alt="Екран Countdown у Mirabulb на iPhone: два дні до Нового року й календар, дні якого засвічуються" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Відлік на iPhone</figcaption></figure>
+            </div>
+            <a class="button" href="https://apps.apple.com/app/id6849975157">Завантажити з App Store</a>
+            <p class="fine">Спробуйте безкоштовно. Міста й країни входять до одноразового розблокування, яке діє на всіх ваших пристроях. Для iOS 18 та iPadOS 18 або новіших версій. Поки що не в ЄС</p>
+            <p class="fine review">Від версії 1.11, яку зараз перевіряє Apple.</p>
+            <p class="more"><a href="/uk/iphone/">Докладніше про Mirabulb для iPhone та iPad</a></p>
+        </section>
+
+        <section class="stage" id="tv" aria-labelledby="tv-title">
+            <h2 id="tv-title">Для телевізора, коли нічого дивитися</h2>
+            <p class="lead">Заповніть Apple TV озером під північним сяйвом, спокійним вогнем або вечором у Відні, з вогниками вздовж верхнього краю. За бажання додайте час і дні, що лишилися.</p>
+            <figure class="tv"><img src="/media/tv-lake.webp" alt="Телевізор з нічним озером, хатинкою та північним сяйвом під гірляндою з теплих білих лампочок, із часом і днями до Нового року" width="1920" height="1080" loading="lazy" decoding="async"></figure>
+            <div class="pair">
+                <figure class="tv" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/tv-fireplace.mp4" poster="/media/tv-fireplace.webp" width="1280" height="720" aria-label="Телевізор із палаючим каміном і гірляндою з кольорових лампочок уздовж полиці"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div><figcaption>Камін</figcaption></figure>
+                <figure class="tv"><img src="/media/tv-vienna.webp" alt="Телевізор з оглядовим колесом у Відні зимового вечора під червоними, зеленими й золотими лампочками" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Відень</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb для Apple TV зараз перевіряє Apple, тож в App Store його ще немає.</p>
+            <p class="fine">Камін і загальні сцени безкоштовні. Міста й країни входять до одноразового розблокування. Для tvOS 18 або новішої версії</p>
+        </section>
+
+        <section class="stage" id="vision" aria-labelledby="vision-title">
+            <h2 id="vision-title">У кімнаті з Vision Pro</h2>
+            <p class="lead">Повісьте гірлянду або цілу завісу вогників на власну стіну, і вона лишиться там, де ви її повісили. Відкрийте поруч місто, мов вікно.</p>
+            <div class="pair">
+                <figure><img src="/media/vision-curtain.webp" alt="Вітальня із завісою теплих білих вогників уздовж дальньої стіни" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Завіса з вогників</figcaption></figure>
+                <figure><img src="/media/vision-prague.webp" alt="Та сама вітальня з широким вікном на міст у нічній Празі" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Прага замість вікна</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb для Vision Pro зараз перевіряє Apple, тож в App Store його ще немає.</p>
+            <p class="fine">Спробуйте безкоштовно. Міста, країни та інші образи входять до одноразового розблокування. Для visionOS 26 або новішої версії</p>
+        </section>
+
+        <section class="shelf" aria-labelledby="shelf-title">
+            <h2 id="shelf-title">Повісьте місто за вогниками</h2>
+            <p class="lead">Кожне місце намальоване для Mirabulb і має гірлянду у своїх кольорах. Воно йде за вашим днем: уранці ранкове світло, уночі освітлені вікна, узимку сніг.</p>
+            <figure class="cities" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/cities.mp4" poster="/media/cities.webp" width="1280" height="720" aria-label="Відео: нічні Прага, Нью-Йорк і Токіо на екрані Mac, одне місто за одним, кожне під власною гірляндою"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div><figcaption>Прага, Нью-Йорк і Токіо на Mac, з розблокуванням</figcaption></figure>
+            <ul class="cards" tabindex="0" aria-labelledby="shelf-title">
+                <li><img src="/media/card-lisbon.webp" alt="Лісабон: жовтий трамвай піднімається вулицею з будинками в кахлях, під лампочками-свічками жовтого, білого й червоного кольорів" width="660" height="880" loading="lazy" decoding="async"><h3>Лісабон</h3><p>Yellow Tram</p></li>
+                <li><img src="/media/card-cairopyramids.webp" alt="Каїр: верблюди відпочивають біля пірамід на заході сонця, під кулями піщаного, червоного й фіалкового кольорів" width="660" height="880" loading="lazy" decoding="async"><h3>Каїр</h3><p>Desert Evening</p></li>
+                <li><img src="/media/card-sanfranciscofog.webp" alt="Сан-Франциско: червоний міст у вечірньому тумані, під лампочками-свічками помаранчевого, білого й синього кольорів" width="660" height="880" loading="lazy" decoding="async"><h3>Сан-Франциско</h3><p>Orange in the Fog</p></li>
+                <li><img src="/media/card-kyiv.webp" alt="Київ: синій фунікулер піднімається повз осінні дерева, під лампочками-свічками помаранчевого, золотого й білого кольорів" width="660" height="880" loading="lazy" decoding="async"><h3>Київ</h3><p>Chestnuts in Autumn</p></li>
+                <li><img src="/media/card-riosugar.webp" alt="Ріо-де-Жанейро: вітрильники перетинають затоку під високою скелею, під різнокольоровими лампочками-свічками" width="660" height="880" loading="lazy" decoding="async"><h3>Ріо-де-Жанейро</h3><p>Sunset over the Bay</p></li>
+                <li><img src="/media/card-copenhagencanal.webp" alt="Копенгаген: яскраві будинки вздовж нічного каналу, під кулями жовтого, червоного й синього кольорів" width="660" height="880" loading="lazy" decoding="async"><h3>Копенгаген</h3><p>Harbor Houses</p></li>
+                <li><img src="/media/card-hongkongharbor.webp" alt="Гонконг: джонка з червоними вітрилами перетинає гавань, під кулями червоного, золотого й зеленого кольорів" width="660" height="880" loading="lazy" decoding="async"><h3>Гонконг</h3><p>Red Sail</p></li>
+                <li><img src="/media/card-edinburghcastle.webp" alt="Единбург: замок на засніженій скелі, під кулями фіалкового, зеленого й срібного кольорів" width="660" height="880" loading="lazy" decoding="async"><h3>Единбург</h3><p>Heather Hills</p></li>
             </ul>
-            <p class="fine">Classic Warm, Classic Multicolor і Classic Cool безкоштовні весь рік, а Pumpkin Patch, Bats і Ghosts — увесь жовтень. Решту тем відкриває одноразова покупка.</p>
+            <ul class="names">
+                <li><strong>Європа</strong> <span>Харків, Київ, Львів, Одеса, Кишинів, Прага, Варшава, Гданськ, Відень, Будапешт, Копенгаген, Рим, Афіни, Стамбул, Стокгольм, Осло, Берлін, Мюнхен, Гамбург, Париж, Лондон, Единбург, Дублін, Амстердам, Брюгге, Брюссель, Венеція, Барселона, Мадрид, Лісабон</span></li>
+                <li><strong>Америка</strong> <span>Нью-Йорк, Чикаго, Сан-Франциско, Ріо-де-Жанейро, Буенос-Айрес</span></li>
+                <li><strong>Азія</strong> <span>Токіо, Пекін, Сеул, Гонконг, Сінгапур</span></li>
+                <li><strong>Африка</strong> <span>Каїр, Кейптаун</span></li>
+                <li><strong>Країни</strong> <span>Україна, Чехія, Німеччина, США</span></li>
+            </ul>
+            <p class="fine">Міста й країни входять до одноразового розблокування, і кожне місце можна спершу переглянути. Загальні сцени, від хатини в снігу до гавані, безкоштовні.</p>
+            <p class="fine review">Від версії 1.11, яку зараз перевіряє Apple.</p>
         </section>
+
+        <section class="days" aria-labelledby="days-title">
+            <h2 id="days-title">Вогники для ваших днів, увесь рік</h2>
+            <p class="lead">Сцени йдуть за порою року, а гірлянда може йти за вашими днями.</p>
+            <div class="year"><picture><source media="(max-width: 700px)" srcset="/media/year-tall.webp" width="720" height="900"><img src="/media/year.webp" alt="Одна намальована вулиця фахверкових будинків навесні, влітку, восени та взимку, поруч під однією гірляндою теплих білих вогників" width="1736" height="728" loading="lazy" decoding="async"></picture></div>
+            <ul class="facts">
+                <li><h3>Countdown</h3><p>Відлік до свята, дня народження чи подорожі безкоштовний, і один ваш власний день може змінити вогники. Інші дні зі своїми вогниками входять до розблокування.</p></li>
+                <li><h3>Weather</h3><p>Нехай гірлянда йде за погодою надворі. Це вимкнено, доки ви не ввімкнете, і входить до розблокування.</p></li>
+                <li><h3>Hours Ahead</h3><p>Віджет із лампочкою на кожну годину, забарвленою за тим, наскільки буде тепло. Безкоштовно.</p></li>
+            </ul>
+            <p class="fine review">Від версії 1.11, яку зараз перевіряє Apple.</p>
+        </section>
+
         <section class="offer" aria-labelledby="offer-title">
-            <h2 id="offer-title" class="heading">Основне безкоштовно, решта за один платіж</h2>
+            <h2 id="offer-title">Спробуйте безкоштовно, решта за один платіж</h2>
             <div class="offer-parts">
-                <div><h3>Безкоштовно</h3><p>Три класичні вигляди з лампочками-свічками, візерунки Steady і Twinkle, усі дисплеї, See through і вечірнє притемнення, скільки забажаєте. Набір до Гелловіну безкоштовний увесь жовтень.</p></div>
-                <div><h3>З одноразовим розблокуванням</h3><p>Усі теми, форми лампочок і візерунки, Slide і Swing, а також гірлянди, які ви впорядкуєте вручну. Ви платите один раз, без підписки, і Сімейний доступ включено.</p></div>
+                <div><h3>Безкоштовно</h3><ul><li>Три класичні теми, увесь рік</li><li>Усі загальні сцени</li><li>Віджети для Mac, iPhone та iPad</li><li>Кожен дисплей Mac і приглушене світло ввечері</li><li>Відлік до будь-якого дня</li><li>Перегляд кожного міста й країни</li></ul></div>
+                <div><h3>З одноразовим розблокуванням</h3><ul><li>Усі 46 міст і країн</li><li>Усі теми, форми лампочок і візерунки</li><li>Вогники, що йдуть за погодою та всіма вашими днями</li><li>Swing, Slide і гірлянди, які ви розташуєте</li><li>На всіх ваших пристроях, із Сімейним доступом</li></ul></div>
             </div>
-            <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Завантажити з Mac App Store</a>
+            <p class="fine review">Від версії 1.11, яку зараз перевіряє Apple.</p>
         </section>
-        <h2 class="heading">Один день під вогниками</h2>
-        <ol class="hours">
-            <li><p class="time"><time datetime="09:00">9:00<small></small></time></p> <div class="hour"> <h3>Відкрийте, і вони вже висять</h3> <p>Вогники з’являються, щойно відкриється Mirabulb. Клацніть маленьку лампочку в рядку меню, щоб вибрати іншу тему. Без облікового запису й особливих дозволів.</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="Швидка панель: Lights і Brightness, шість тем, три варіанти густоти, Bulb size і Pattern" width="680" height="1150" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="Швидка панель: Lights і Brightness, шість тем, три варіанти густоти, Bulb size і Pattern" width="680" height="1150" loading="lazy" decoding="async"></div> </div></li>
-            <li><p class="time"><time datetime="16:00">16:00<small></small></time></p> <div class="hour"> <h3>Під’єднайте другий дисплей</h3> <p>Вогники висять на кожному дисплеї та в кожному просторі. Якщо вони потрібні лише на одному екрані, виберіть його в Settings.</p> <img class="wide" src="/media/displays.webp" alt="Два дисплеї поруч, угорі кожного гірлянда теплих білих вогників" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
-            <li><p class="time"><time datetime="17:00">17:00<small></small></time></p> <div class="hour"> <h3>Вимкніть їх на час дзвінка</h3> <p>Під час демонстрації екрана вогники видно. Клацніть лампочку в рядку меню з Option, і вони згаснуть; клацніть так ще раз, і вони повернуться.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Відео: клік по лампочці в рядку меню з клавішею Option вимикає вогники, а ще один вмикає їх"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div></div> </div></li>
-            <li><p class="time"><time datetime="20:00">20:00<small></small></time></p> <div class="hour"> <h3>Подивіться фільм</h3> <p>Над програмою на весь екран вогники не рухаються. Виберіть <strong>Hide</strong>, і вони зникнуть, доки ви не закінчите.</p> </div></li>
-            <li><p class="time"><time datetime="21:00">21:00<small></small></time></p> <div class="hour"> <h3>Хай увечері вони тьмяніють</h3> <p>Увімкніть <strong>Dim in the evening</strong>, і о 21:00 вогники потьмяніють, а о 7:00 знову стануть яскравими, або в той час, який ви задасте.</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/evening-dim-wide.mp4" poster="/media/evening-dim-wide.webp" width="1280" height="720" aria-label="Відео: о 21:00 вогники над вечірнім робочим столом тьмяніють, а о 7:00 знову яскраві"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Призупинити відео" data-label-play="Відтворити відео" hidden>Призупинити відео</button></div></div></div> </div></li>
-        </ol>
-        <section class="devices" id="iphone" aria-labelledby="iphone-title">
-            <div class="devices-row">
-                <div class="devices-words">
-                    <h2 id="iphone-title">Ті самі вогники на вашому iPhone та iPad</h2>
-                    <p>Повісьте гірлянду на початковий екран як віджет або заповніть нею весь екран на тлі тихої ночі. Торкніться віджета, і його лампочки замерехтять, а потім заспокояться.</p>
-                    <a class="button" href="https://apps.apple.com/app/id6849975157">Завантажити з App Store</a>
-                    <p class="fine">Безкоштовно, для iOS 18 та iPadOS 18 або новіших версій. Поки не в ЄС</p>
-                    <p><a href="/uk/iphone/">Докладніше про Mirabulb для iPhone та iPad</a></p>
-                </div>
-                <div class="devices-pair">
-                    <img class="device pad" src="/media/ipad-night.webp" alt="iPad, на весь екран якого засніжена ніч під гірляндою теплих білих лампочок, із часом і кількістю днів до Різдва" width="1000" height="1333" loading="lazy" decoding="async">
-                    <img class="device phone" src="/media/iphone-widgets.webp" alt="Початковий екран iPhone з трьома віджетами Mirabulb: зворотний відлік до Різдва та дві гірлянди" width="660" height="1434" loading="lazy" decoding="async">
-                </div>
-            </div>
-        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Повісьте свої вже сьогодні</h2>
-            <p>Mirabulb можна спробувати безкоштовно; потрібна macOS 15 Sequoia або новіша версія. Одна покупка відкриває решту. Без підписки.</p>
+            <h2 id="end-title">Повісьте свої вже сьогодні</h2>
             <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Завантажити з App Store</a>
             <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Завантажити з Mac App Store</a>
-            <p class="fine">Без облікового запису й без відстеження. За замовчуванням ніщо не залишає ваш Mac. <a href="/uk/privacy/">Політика приватності</a></p>
+            <p class="fine">Працює без жодного дозволу. Mirabulb запитує його, лише коли ви додаєте дні з календаря, зберігаєте шпалери, стежите за погодою надворі або вішаєте вогники на стіни навколо себе. Без облікового запису й відстеження. <a href="/uk/privacy/">Політика приватності</a></p>
         </section>
     </main>
     <footer class="site-footer">

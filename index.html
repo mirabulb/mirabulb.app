@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -47,8 +47,8 @@
                 "@type": "SoftwareApplication",
                 "name": "Mirabulb",
                 "url": "https://mirabulb.app/",
-                "description": "Real-looking holiday lights that hang along the top of every Mac display. Click-through and private, with no permissions to grant.",
-                "operatingSystem": "macOS 15 or later",
+                "description": "Real-looking holiday lights for your Mac, iPhone and iPad. Private, and free to try.",
+                "operatingSystem": "macOS 15, iOS 18, iPadOS 18 or later",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "installUrl": "https://apps.apple.com/app/id6849975157",
                 "image": "https://mirabulb.app/media/share.png",
@@ -107,19 +107,27 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen winter" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><div class="menu-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas role="img" aria-label="Holiday lights along the top of a Mac screen change from warm white to Holly, Candy Cane, then Gold and Silver"></canvas></div>
-            <div class="words">
-                <h1 id="title">Holiday lights for the top of your Mac’s screen</h1>
-                <p class="lede">They hang there while you work, and your clicks go straight through.</p>
-                <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Get it on the App Store</a>
-                <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Get it on the Mac App Store</a>
-                <p class="fine on-phone">Free on iPhone and iPad (not in the EU yet), free to try on the Mac</p>
-                <p class="fine">Free to try. One-time unlock, no&nbsp;subscription. macOS 15 or later</p>
-                <p class="also">Also on <a href="#iphone">iPhone and iPad</a></p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="A string of warm white bulbs sways over a cabin in the snow at night"></canvas>
+                <div class="words">
+                    <h1 id="title">Holiday lights for every screen at home</h1>
+                    <p class="lede">Glass bulbs hang along the top of your Mac’s screen. The same lights fill your TV, your iPhone and iPad, and the room around your Vision Pro.</p>
+                    <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Get it on the App Store</a>
+                    <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Get it on the Mac App Store</a>
+                    <p class="fine">Free to try. One-time unlock for all your devices, no&nbsp;subscription. macOS 15 or later</p>
+                    <p class="fine review">You’re seeing version 1.11, which is with Apple for review. The App Store has 1.5 for Mac and 1.1 for iPhone and iPad today.</p>
+                    <ul class="where" aria-label="Your devices">
+                        <li><a href="#mac">Mac</a></li>
+                        <li><a href="#iphone">iPhone and iPad</a></li>
+                        <li><a href="#tv">Apple TV</a></li>
+                        <li><a href="#vision">Vision Pro</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="clips-pause pause" data-label-pause="Pause the lights" data-label-play="Play the lights" hidden>Pause the lights</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="Pause the lights" data-label-play="Play the lights" hidden>Pause the lights</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -132,106 +140,129 @@
         <p data-reply="yes" tabindex="-1">Thank you. Your visits are counted from now on. <a href="/privacy/#visits">Change this</a></p>
         <p data-reply="no" tabindex="-1">OK, your visits aren’t counted. <a href="/privacy/#visits">Change this</a></p>
     </section>
-        <section class="moves" id="film" aria-labelledby="moves-title">
-            <h2 id="moves-title" class="heading">The string moves like a real one</h2>
+
+        <section class="moves" id="mac" aria-labelledby="moves-title">
+            <h2 id="moves-title">On your Mac, it moves like a real string</h2>
             <p class="lead">Bulbs and string have weight. Move the pointer through them and they give way, sway and settle, while your clicks go to the window underneath.</p>
             <div class="clips">
-                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Video: red and green bulbs swing out of the pointer’s way, then settle"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div><figcaption><h3>Swing</h3><p>Bulbs lean away from the pointer, the string sways with them, and everything settles again.</p></figcaption></figure>
+                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="Video: red and green bulbs swing out of the pointer’s way, then settle"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div><figcaption><h3>Swing</h3><p>Bulbs lean away from the pointer, and the string sways with them.</p></figcaption></figure>
                 <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-slide.mp4" poster="/media/close-slide.webp" width="1280" height="720" aria-label="Video: warm white bulbs slide apart along the string as the pointer passes"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div><figcaption><h3>Slide</h3><p>Bulbs part along the string and leave a gap around the pointer.</p></figcaption></figure>
+                <figure class="shows-tray" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/arrange-wide.mp4" poster="/media/arrange-wide.webp" data-tall="/media/arrange-tall.mp4" data-tall-poster="/media/arrange-tall.webp" width="1280" height="720" aria-label="Video: the string is pulled lower, then a star is dragged from the tray and takes a bulb’s place"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div><figcaption><h3>Arrange by hand</h3><p>Pull the string lower, or drag a star onto it. It stays the way you leave it.</p></figcaption></figure>
             </div>
-            <p class="fine">Slide and Swing come with the one-time unlock, and anyone can try them for a minute. Without it, bulbs near the pointer fade.</p>
+            <p class="fine">Swing, Slide and keeping what you arrange come with the one-time unlock. Anyone can try them.</p>
         </section>
-        <section class="arrange" aria-labelledby="arrange-title" data-plays>
-            <h2 id="arrange-title" class="heading">Arrange them by hand</h2>
-            <p>Drag the string, give one bulb a new shape or size, or paint colors along it. What you change repeats along the string. Anyone can try it; keeping what you arrange comes with the unlock.</p>
-            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="Video: in the string editor, one bulb is pulled down and made bigger, then stars and pink globes are painted along the string"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div>
+
+        <section class="window" aria-labelledby="window-title">
+            <div class="window-words">
+                <h2 id="window-title">See it before you hang it</h2>
+                <p>Your string hangs live in Mirabulb’s own window. Step through the themes, choose a city or dim the bulbs, and your screen follows.</p>
+                <p>For the small things, click the bulb in your menu bar.</p>
+                <p class="fine review">From version 1.11, which is with Apple for review.</p>
+            </div>
+            <div class="mac"><img src="/media/window.webp" alt="Mirabulb’s window: themes to choose from on the left, and a live string of warm bulbs over a snowy town square at night on the right" width="898" height="490" loading="lazy" decoding="async"></div>
         </section>
-        <section class="season" aria-labelledby="season-title">
-            <h2 id="season-title" class="heading">A string for every part of the season</h2>
-            <p>Warm white, Holly and Candy Cane for winter. Gold and Silver for New Year. Pumpkins, bats and ghosts for October. Twelve themes, eight bulb shapes and eleven patterns in all.</p>
-            <p>From Steady, which never moves, to Twinkle and Chase. No bulb flashes more than twice a second.</p>
-            <div class="look" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look-wide.mp4" poster="/media/pick-a-look-wide.webp" width="1280" height="720" aria-label="Video: one string changes from Classic Warm to Holly, Candy Cane, then Gold and Silver"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div></div>
-            <ul class="strings">
-                <li><img src="/media/shelf-classic-warm.webp" alt="Classic Warm: warm white candle bulbs on a green string" width="1400" height="575" loading="lazy" decoding="async"><p>Classic Warm</p></li>
-                <li><img src="/media/shelf-holly.webp" alt="Red and green candle bulbs on a green string" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
-                <li><img src="/media/shelf-candy-cane.webp" alt="Red and white globe bulbs on a white string" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
-                <li><img src="/media/shelf-gold-and-silver.webp" alt="Gold and silver globe bulbs on a black string" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
-                <li><img src="/media/shelf-pumpkin-patch.webp" alt="Orange jack-o’-lantern bulbs on a green string" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
-                <li><img src="/media/shelf-ghosts.webp" alt="Ghosts: lilac and lime-green ghost bulbs on a black string" width="1400" height="575" loading="lazy" decoding="async"><p>Ghosts</p></li>
+
+        <section class="calm" aria-labelledby="calm-title">
+            <h2 id="calm-title">Calm enough for a workday</h2>
+            <div class="calm-parts">
+                <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Video: with the Option key held, a click on the bulb in the menu bar turns the lights off, and another turns them on"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div></div>
+                <ul>
+                    <li><h3>Clicks go straight through</h3><p>The lights never take a click or the keyboard from your work.</p></li>
+                    <li><h3>Off for a call</h3><p>They show when you share your screen, so <span class="keys">Option-click</span> the bulb in your menu bar and they’re gone. Do it again and they’re back.</p></li>
+                    <li><h3>Still over a film</h3><p>Over a full-screen app the lights hold still, or hide if you prefer.</p></li>
+                    <li><h3>Dimmer in the evening</h3><p>They can go down at 9 PM and come back in the morning, or at the times you set.</p></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="pocket" id="iphone" aria-labelledby="devices-title">
+            <h2 id="devices-title">The same lights on your iPhone and iPad</h2>
+            <p class="lead">Hang a string across your Home Screen as a widget, or fill the whole screen with a city at night.</p>
+            <div class="group">
+                <figure class="pad"><img src="/media/screen-ipad.webp" alt="An iPad filled by New York harbor at night, with the Statue of Liberty under a string of red, white and blue bulbs" width="1376" height="1032" loading="lazy" decoding="async"><figcaption>New York on iPad</figcaption></figure>
+                <figure class="phone" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/screen-iphone.mp4" poster="/media/screen-iphone.webp" width="660" height="1434" aria-label="An iPhone filled by a snowy lane in Tokyo at night under a string of red and white lanterns"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div><figcaption>Tokyo on iPhone</figcaption></figure>
+                <figure class="phone"><img src="/media/screen-iphone-countdown.webp" alt="Mirabulb’s Countdown screen on iPhone: two days to New Year, with a calendar whose days light up" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Countdown on iPhone</figcaption></figure>
+            </div>
+            <a class="button" href="https://apps.apple.com/app/id6849975157">Get it on the App Store</a>
+            <p class="fine">Free to try. Cities and countries come with the one-time unlock, which covers every device you have. For iOS 18 and iPadOS 18 or later. Not in the EU yet</p>
+            <p class="fine review">From version 1.11, which is with Apple for review.</p>
+            <p class="more"><a href="/iphone/">More about Mirabulb for iPhone and iPad</a></p>
+        </section>
+
+        <section class="stage" id="tv" aria-labelledby="tv-title">
+            <h2 id="tv-title">For your TV, when nothing’s on</h2>
+            <p class="lead">Fill your Apple TV with a lake under northern lights, a slow fire or an evening in Vienna, with lights along the top. Add the time and the days to go if you like.</p>
+            <figure class="tv"><img src="/media/tv-lake.webp" alt="A TV filled by a lake at night with a cabin and northern lights, under a string of warm white bulbs, with the time and the days to New Year" width="1920" height="1080" loading="lazy" decoding="async"></figure>
+            <div class="pair">
+                <figure class="tv" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/tv-fireplace.mp4" poster="/media/tv-fireplace.webp" width="1280" height="720" aria-label="A TV filled by a burning fireplace with a string of colored bulbs along its mantel"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div><figcaption>Fireplace</figcaption></figure>
+                <figure class="tv"><img src="/media/tv-vienna.webp" alt="A TV filled by the big wheel in Vienna on a winter evening, under red, green and gold bulbs" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Vienna</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb for Apple TV is with Apple for review and isn’t in the App Store yet.</p>
+            <p class="fine">The fireplace and the general scenes are free. Cities and countries come with the one-time unlock. For tvOS 18 or later</p>
+        </section>
+
+        <section class="stage" id="vision" aria-labelledby="vision-title">
+            <h2 id="vision-title">In the room with Vision Pro</h2>
+            <p class="lead">Hang a string or a whole curtain of lights on your own wall, and it stays where you put it. Open a city next to it, like a window.</p>
+            <div class="pair">
+                <figure><img src="/media/vision-curtain.webp" alt="A living room with a curtain of warm white lights along the far wall" width="1280" height="720" loading="lazy" decoding="async"><figcaption>A curtain of lights</figcaption></figure>
+                <figure><img src="/media/vision-prague.webp" alt="The same living room with a wide window onto a bridge in Prague at night" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Prague as a window</figcaption></figure>
+            </div>
+            <p class="fine review">Mirabulb for Vision Pro is with Apple for review and isn’t in the App Store yet.</p>
+            <p class="fine">Free to try. Cities, countries and more looks come with the one-time unlock. For visionOS 26 or later</p>
+        </section>
+
+        <section class="shelf" aria-labelledby="shelf-title">
+            <h2 id="shelf-title">Hang a city behind your lights</h2>
+            <p class="lead">Each place is drawn for Mirabulb and comes with a string in its own colors. It follows your day: morning light in the morning, lit windows at night, snow in winter.</p>
+            <figure class="cities" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/cities.mp4" poster="/media/cities.webp" width="1280" height="720" aria-label="Video: Prague, New York and Tokyo at night on a Mac’s screen, one after another, each under its own string of lights"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div><figcaption>Prague, New York and Tokyo on a Mac, with the unlock</figcaption></figure>
+            <ul class="cards" tabindex="0" aria-labelledby="shelf-title">
+                <li><img src="/media/card-lisbon.webp" alt="Lisbon: a yellow tram climbs a street of tiled houses, under candle bulbs in yellow, white and red" width="660" height="880" loading="lazy" decoding="async"><h3>Lisbon</h3><p>Yellow Tram</p></li>
+                <li><img src="/media/card-cairopyramids.webp" alt="Cairo: camels rest by the pyramids at sunset, under globes in sand, red and violet" width="660" height="880" loading="lazy" decoding="async"><h3>Cairo</h3><p>Desert Evening</p></li>
+                <li><img src="/media/card-sanfranciscofog.webp" alt="San Francisco: a red bridge stands in evening fog, under candle bulbs in orange, white and blue" width="660" height="880" loading="lazy" decoding="async"><h3>San Francisco</h3><p>Orange in the Fog</p></li>
+                <li><img src="/media/card-kyiv.webp" alt="Kyiv: a blue funicular climbs past autumn trees, under candle bulbs in orange, gold and white" width="660" height="880" loading="lazy" decoding="async"><h3>Kyiv</h3><p>Chestnuts in Autumn</p></li>
+                <li><img src="/media/card-riosugar.webp" alt="Rio de Janeiro: sailing boats cross the bay below a tall rock, under candle bulbs in many colors" width="660" height="880" loading="lazy" decoding="async"><h3>Rio de Janeiro</h3><p>Sunset over the Bay</p></li>
+                <li><img src="/media/card-copenhagencanal.webp" alt="Copenhagen: bright houses line a canal at night, under globes in yellow, red and blue" width="660" height="880" loading="lazy" decoding="async"><h3>Copenhagen</h3><p>Harbor Houses</p></li>
+                <li><img src="/media/card-hongkongharbor.webp" alt="Hong Kong: a junk with red sails crosses the harbor, under globes in red, gold and green" width="660" height="880" loading="lazy" decoding="async"><h3>Hong Kong</h3><p>Red Sail</p></li>
+                <li><img src="/media/card-edinburghcastle.webp" alt="Edinburgh: a castle stands on a snowy rock, under globes in violet, green and silver" width="660" height="880" loading="lazy" decoding="async"><h3>Edinburgh</h3><p>Heather Hills</p></li>
             </ul>
-            <p class="fine">Classic Warm, Classic Multicolor and Classic Cool are free all year, and Pumpkin Patch, Bats and Ghosts all October. The other themes come with the one-time unlock.</p>
+            <ul class="names">
+                <li><strong>Europe</strong> <span>Kharkiv, Kyiv, Lviv, Odesa, Chișinău, Prague, Warsaw, Gdańsk, Vienna, Budapest, Copenhagen, Rome, Athens, Istanbul, Stockholm, Oslo, Berlin, Munich, Hamburg, Paris, London, Edinburgh, Dublin, Amsterdam, Bruges, Brussels, Venice, Barcelona, Madrid, Lisbon</span></li>
+                <li><strong>Americas</strong> <span>New York, Chicago, San Francisco, Rio de Janeiro, Buenos Aires</span></li>
+                <li><strong>Asia</strong> <span>Tokyo, Beijing, Seoul, Hong Kong, Singapore</span></li>
+                <li><strong>Africa</strong> <span>Cairo, Cape Town</span></li>
+                <li><strong>Countries</strong> <span>Ukraine, Czechia, Germany, United States</span></li>
+            </ul>
+            <p class="fine">Cities and countries come with the one-time unlock, and you can preview every one of them first. The general scenes, from a cabin in the snow to a harbor, are free.</p>
+            <p class="fine review">From version 1.11, which is with Apple for review.</p>
         </section>
+
+        <section class="days" aria-labelledby="days-title">
+            <h2 id="days-title">Lights for your days, all year</h2>
+            <p class="lead">The scenes keep up with the season, and the string can keep up with your days.</p>
+            <div class="year"><picture><source media="(max-width: 700px)" srcset="/media/year-tall.webp" width="720" height="900"><img src="/media/year.webp" alt="One drawn street of timbered houses in spring, summer, autumn and winter, side by side under one string of warm white lights" width="1736" height="728" loading="lazy" decoding="async"></picture></div>
+            <ul class="facts">
+                <li><h3>Countdown</h3><p>Counting down to a holiday, a birthday or a trip is free, and one day of your own can change the lights. More days with their own lights come with the unlock.</p></li>
+                <li><h3>Weather</h3><p>Let the string follow the weather outside. It’s off until you turn it on, and comes with the unlock.</p></li>
+                <li><h3>Hours Ahead</h3><p>A widget with a bulb for each hour, colored by how warm it will be. It’s free.</p></li>
+            </ul>
+            <p class="fine review">From version 1.11, which is with Apple for review.</p>
+        </section>
+
         <section class="offer" aria-labelledby="offer-title">
-            <h2 id="offer-title" class="heading">Free to keep, one price for the rest</h2>
+            <h2 id="offer-title">Free to try, one price for the rest</h2>
             <div class="offer-parts">
-                <div><h3>Free</h3><p>Three classic looks on candle bulbs, the Steady and Twinkle patterns, every display, See through and dimming in the evening, for as long as you like. The Halloween pack is free all October.</p></div>
-                <div><h3>With the one-time unlock</h3><p>Every theme, bulb shape and pattern, Slide and Swing, and the strings you arrange by hand. You pay once, with no subscription, and Family Sharing is included.</p></div>
+                <div><h3>Free</h3><ul><li>Three classic themes, all year</li><li>Every general scene</li><li>Widgets for Mac, iPhone and iPad</li><li>Every Mac display, and dimming in the evening</li><li>Countdowns to any day</li><li>A preview of every city and country</li></ul></div>
+                <div><h3>With the one-time unlock</h3><ul><li>All 46 cities and countries</li><li>Every theme, bulb shape and pattern</li><li>Lights that follow the weather and all your days</li><li>Swing, Slide and the strings you arrange</li><li>On every device you have, with Family Sharing</li></ul></div>
             </div>
-            <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Get it on the Mac App Store</a>
+            <p class="fine review">From version 1.11, which is with Apple for review.</p>
         </section>
-        <h2 class="heading">One day under the lights</h2>
-        <ol class="hours">
-            <li>
-                <p class="time"><time datetime="09:00">9<small> AM</small></time></p>
-                <div class="hour">
-                    <h3>Open it, and they’re up</h3>
-                    <p>The lights hang as soon as Mirabulb opens. Click the small bulb in your menu bar to pick another theme. No account, and no special permissions.</p>
-                    <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="The quick panel: Lights and Brightness, six themes, three densities, Bulb size and Pattern" width="680" height="1150" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="The quick panel: Lights and Brightness, six themes, three densities, Bulb size and Pattern" width="680" height="1150" loading="lazy" decoding="async"></div>
-                </div>
-            </li>
-            <li>
-                <p class="time"><time datetime="16:00">4<small> PM</small></time></p>
-                <div class="hour">
-                    <h3>Plug in a second display</h3>
-                    <p>The lights hang on every display and every Space. If you’d like them on one screen only, choose it in Settings.</p>
-                    <img class="wide" src="/media/displays.webp" alt="Two displays side by side, each with a string of warm white lights along the top" width="1280" height="640" loading="lazy" decoding="async">
-                </div>
-            </li>
-            <li>
-                <p class="time"><time datetime="17:00">5<small> PM</small></time></p>
-                <div class="hour">
-                    <h3>Switch them off for a call</h3>
-                    <p>The lights show when you share your screen. Option-click the bulb in your menu bar and they’re off; Option-click again and they’re back.</p>
-                    <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="Video: with the Option key held, a click on the bulb in the menu bar turns the lights off, and another turns them on"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div></div>
-                </div>
-            </li>
-            <li>
-                <p class="time"><time datetime="20:00">8<small> PM</small></time></p>
-                <div class="hour">
-                    <h3>Watch a film</h3>
-                    <p>Over a full-screen app the lights hold still. Choose <strong>Hide</strong> and they leave until you’re done.</p>
-                </div>
-            </li>
-            <li>
-                <p class="time"><time datetime="21:00">9<small> PM</small></time></p>
-                <div class="hour">
-                    <h3>Let them dim for the evening</h3>
-                    <p>Turn on <strong>Dim in the evening</strong> and the lights go down at 9 PM and come back at 7 AM, or at the times you set.</p>
-                    <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/evening-dim-wide.mp4" poster="/media/evening-dim-wide.webp" width="1280" height="720" aria-label="Video: at 9 PM the lights grow dim over an evening desktop, and at 7 AM they are bright again"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="Pause the video" data-label-play="Play the video" hidden>Pause the video</button></div></div></div>
-                </div>
-            </li>
-        </ol>
-        <section class="devices" id="iphone" aria-labelledby="iphone-title">
-            <div class="devices-row">
-                <div class="devices-words">
-                    <h2 id="iphone-title">The same lights, on your iPhone and iPad</h2>
-                    <p>Hang a string across your Home Screen as a widget, or let it fill the whole screen over a quiet night. Tap a widget and its bulbs twinkle, then rest.</p>
-                    <a class="button" href="https://apps.apple.com/app/id6849975157">Get it on the App Store</a>
-                    <p class="fine">Free, for iOS 18 and iPadOS 18 or later. Not in the EU yet</p>
-                    <p><a href="/iphone/">More about Mirabulb for iPhone and iPad</a></p>
-                </div>
-                <div class="devices-pair">
-                    <img class="device pad" src="/media/ipad-night.webp" alt="An iPad filled by a snowy night under a string of warm white bulbs, with the time and the days to Christmas" width="1000" height="1333" loading="lazy" decoding="async">
-                    <img class="device phone" src="/media/iphone-widgets.webp" alt="An iPhone Home Screen with three Mirabulb widgets: a countdown to Christmas and two strings of lights" width="660" height="1434" loading="lazy" decoding="async">
-                </div>
-            </div>
-        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">Hang yours today</h2>
-            <p>Mirabulb is free to try and needs macOS 15 Sequoia or later. One purchase unlocks the rest. No subscription.</p>
+            <h2 id="end-title">Hang yours today</h2>
             <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">Get it on the App Store</a>
             <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Get it on the Mac App Store</a>
-            <p class="fine">No account and no tracking. By default, nothing leaves your Mac. <a href="/privacy/">Privacy policy</a></p>
+            <p class="fine">Works without any permission. Mirabulb asks only when you add days from your calendar, save a wallpaper, follow the weather outside or hang lights on the walls around you. No account and no tracking. <a href="/privacy/">Privacy policy</a></p>
         </section>
     </main>
     <footer class="site-footer">

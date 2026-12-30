@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/design.css">
-    <link rel="stylesheet" href="/css/one-day.css">
+    <link rel="stylesheet" href="/css/places.css">
     <meta name="theme-color" content="#0E1626">
     <script type="application/ld+json">
     {
@@ -48,7 +48,7 @@
                 "name": "Mirabulb",
                 "url": "https://mirabulb.app/ja/",
                 "description": "Macの画面上部に本物のようなホリデーライトを吊るすmacOSのメニューバーアプリ。クリックは通り抜け、データは集めません。無料で試せます。",
-                "operatingSystem": "macOS 15 or later",
+                "operatingSystem": "macOS 15, iOS 18, iPadOS 18 or later",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "installUrl": "https://apps.apple.com/app/id6849975157",
                 "image": "https://mirabulb.app/media/share.png",
@@ -109,19 +109,27 @@
             </details>
         </div>
     </header>
-    <main id="main" class="day">
-        <section class="screen winter" aria-labelledby="title" data-swing="classic-warm:drift holly:alternate candy-cane:wave gold-and-silver:twinkle">
-            <div class="picture"><img src="/media/themes.jpg" alt="" width="1280" height="720"><div class="menu-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas role="img" aria-label="Macの画面上部のホリデーライトが、電球色からHolly、Candy Cane、Gold and Silverへと変わる"></canvas></div>
-            <div class="words">
-                <h1 id="title">Macの画面上部に灯るホリデーライト</h1>
-                <p class="lede">仕事中もそこに灯り、クリックはそのまま通り抜けます。</p>
-                <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">App Storeで入手</a>
-                <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Mac App Storeで入手</a>
-                <p class="fine on-phone">iPhoneとiPadでは無料（EUではまだ提供していません）、Macでは無料で試せます</p>
-                <p class="fine">無料で試せます。ロック解除は一度の購入だけ、サブスクなし。macOS 15以降</p>
-                <p class="also"><a href="#iphone">iPhoneとiPad</a>にも対応</p>
+    <main id="main" class="places">
+        <section class="travel" aria-labelledby="title">
+            <div class="view" data-swing="classic-warm:drift">
+                <picture class="backdrop"><source media="(max-width: 700px)" srcset="/media/hero-tall.webp" width="780" height="1520"><img src="/media/hero-wide.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>
+                <canvas role="img" aria-label="雪の中の山小屋の上で、温かな白の電球のライトが夜に揺れています"></canvas>
+                <div class="words">
+                    <h1 id="title">家じゅうの画面にホリデーライトを</h1>
+                    <p class="lede">ガラスの電球がMacの画面の上辺に並びます。同じライトがテレビ、iPhoneとiPad、そしてVision Proのまわりの部屋を彩ります。</p>
+                    <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">App Storeで入手</a>
+                    <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Mac App Storeで入手</a>
+                    <p class="fine">無料で試せます。一度の購入ですべてのデバイスをロック解除、サブスク&nbsp;なし。macOS 15以降に対応</p>
+                    <p class="fine review">ここで紹介しているのは、Appleが審査中のバージョン1.11です。現在App Storeにあるのは、Mac用が1.5、iPhoneとiPad用が1.1です。</p>
+                    <ul class="where" aria-label="お使いのデバイス">
+                        <li><a href="#mac">Mac</a></li>
+                        <li><a href="#iphone">iPhoneとiPad</a></li>
+                        <li><a href="#tv">Apple TV</a></li>
+                        <li><a href="#vision">Vision Pro</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="clips-pause pause" data-label-pause="ライトを一時停止" data-label-play="ライトを再生" hidden>ライトを一時停止</button>
             </div>
-            <button type="button" class="clips-pause pause" data-label-pause="ライトを一時停止" data-label-play="ライトを再生" hidden>ライトを一時停止</button>
         </section>
     <section class="visit-question" aria-labelledby="visit-question-title">
         <div class="ask">
@@ -134,72 +142,129 @@
         <p data-reply="yes" tabindex="-1">ありがとうございます。これから訪問を数えます。 <a href="/ja/privacy/#visits">変更する</a></p>
         <p data-reply="no" tabindex="-1">わかりました。訪問は数えません。 <a href="/ja/privacy/#visits">変更する</a></p>
     </section>
-        <section class="moves" id="film" aria-labelledby="moves-title">
-            <h2 id="moves-title" class="heading">本物のように揺れるコード</h2>
+
+        <section class="moves" id="mac" aria-labelledby="moves-title">
+            <h2 id="moves-title">Macでは、本物のライトのように動きます</h2>
             <p class="lead">電球にもコードにも重さがあります。ポインタを通すと、よけて、揺れて、静かに落ち着きます。クリックは下のウインドウに届きます。</p>
             <div class="clips">
-                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="ビデオ：赤と緑の電球が揺れてポインタをよけ、やがて静まる"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div><figcaption><h3>Swing</h3><p>電球がポインタをよけて傾き、コードも一緒に揺れて、やがて静まります。</p></figcaption></figure>
+                <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-swing.mp4" poster="/media/close-swing.webp" width="1280" height="720" aria-label="ビデオ：赤と緑の電球が揺れてポインタをよけ、やがて静まる"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div><figcaption><h3>Swing</h3><p>電球はポインタをよけて傾き、コードも一緒に揺れます。</p></figcaption></figure>
                 <figure data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/close-slide.mp4" poster="/media/close-slide.webp" width="1280" height="720" aria-label="ビデオ：ポインタが通ると、電球色の電球がコードに沿って左右に分かれる"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div><figcaption><h3>Slide</h3><p>電球がコードに沿って分かれ、ポインタのまわりにすき間を作ります。</p></figcaption></figure>
+                <figure class="shows-tray" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/arrange-wide.mp4" poster="/media/arrange-wide.webp" data-tall="/media/arrange-tall.mp4" data-tall-poster="/media/arrange-tall.webp" width="1280" height="720" aria-label="動画：ストリングを下に引っぱり、トレイから星をドラッグすると、電球の代わりに星がつく"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div><figcaption><h3>手で並べる</h3><p>コードを引き下げたり、星をドラッグしてのせたり。置いたままの形で残ります。</p></figcaption></figure>
             </div>
-            <p class="fine">SlideとSwingは、一度きりの購入によるロック解除に含まれます。どなたでも1分間試せます。ロック解除なしでは、ポインタの近くの電球が透けます。</p>
+            <p class="fine">Swing、Slide、並べた形の保存は、一度きりの購入によるロック解除に含まれます。どなたでも試せます。</p>
         </section>
-        <section class="arrange" aria-labelledby="arrange-title" data-plays>
-            <h2 id="arrange-title" class="heading">手で並べる</h2>
-            <p>コードをドラッグしたり、電球の形や大きさを変えたり、色を塗ったりできます。変更はコード全体で繰り返されます。どなたでも試せますが、保存するにはロック解除が必要です。</p>
-            <div class="frame"><video controls muted loop playsinline preload="none" src="/media/string-editor.mp4" poster="/media/string-editor.webp" width="1280" height="720" aria-label="ビデオ：ライトの編集画面で、1つの電球を下に引いて大きくし、星やピンクの丸い電球をコードに沿って塗っていく"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div>
+
+        <section class="window" aria-labelledby="window-title">
+            <div class="window-words">
+                <h2 id="window-title">飾る前に、見て選ぶ</h2>
+                <p>Mirabulbのウインドウに、あなたのライトがそのまま下がっています。テーマを切り替えたり、街を選んだり、明るさを落としたりすると、画面のライトも変わります。</p>
+                <p>ちょっとした変更は、メニューバーの電球をクリックするだけ。</p>
+                <p class="fine review">Appleが審査中のバージョン1.11から。</p>
+            </div>
+            <div class="mac"><img src="/media/window.webp" alt="Mirabulbのウインドウ：左に選べるテーマ、右に夜の雪の広場の上で光る暖かい色の電球のライト" width="898" height="490" loading="lazy" decoding="async"></div>
         </section>
-        <section class="season" aria-labelledby="season-title">
-            <h2 id="season-title" class="heading">シーズンのどの時期にも、ぴったりのライトを</h2>
-            <p>冬は電球色、Holly、Candy Cane。新年はGold and Silver。10月はかぼちゃ、こうもり、おばけ。全部で12のテーマ、8つの電球の形、11のパターンがあります。</p>
-            <p>まったく動かないSteadyから、TwinkleやChaseまで。どの電球も点滅は1秒に2回までです。</p>
-            <div class="look" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/pick-a-look-wide.mp4" poster="/media/pick-a-look-wide.webp" width="1280" height="720" aria-label="ビデオ：1本のライトがClassic WarmからHolly、Candy Cane、Gold and Silverへと変わる"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div></div>
-            <ul class="strings">
-                <li><img src="/media/shelf-classic-warm.webp" alt="Classic Warm：緑のコードに温かい白のキャンドル電球" width="1400" height="575" loading="lazy" decoding="async"><p>Classic Warm</p></li>
-                <li><img src="/media/shelf-holly.webp" alt="緑のコードに下がる、赤と緑のキャンドル形の電球" width="1400" height="575" loading="lazy" decoding="async"><p>Holly</p></li>
-                <li><img src="/media/shelf-candy-cane.webp" alt="白いコードに下がる、赤と白の丸い電球" width="1400" height="575" loading="lazy" decoding="async"><p>Candy Cane</p></li>
-                <li><img src="/media/shelf-gold-and-silver.webp" alt="黒いコードに下がる、金と銀の丸い電球" width="1400" height="575" loading="lazy" decoding="async"><p>Gold and Silver</p></li>
-                <li><img src="/media/shelf-pumpkin-patch.webp" alt="緑のコードに下がる、オレンジ色のジャックオランタン形の電球" width="1400" height="575" loading="lazy" decoding="async"><p>Pumpkin Patch</p></li>
-                <li><img src="/media/shelf-ghosts.webp" alt="Ghosts：黒いコードにライラックとライムグリーンのおばけ電球" width="1400" height="575" loading="lazy" decoding="async"><p>Ghosts</p></li>
+
+        <section class="calm" aria-labelledby="calm-title">
+            <h2 id="calm-title">仕事の日にも、じゃまをしない</h2>
+            <div class="calm-parts">
+                <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="ビデオ：Optionキーを押しながらメニューバーの電球をクリックするとライトが消え、もう一度クリックするとつきます"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div></div>
+                <ul>
+                    <li><h3>クリックはそのまま通り抜ける</h3><p>ライトが仕事中のクリックやキー入力を奪うことはありません。</p></li>
+                    <li><h3>通話のときはオフに</h3><p>画面を共有するとライトも映ります。メニューバーの電球を<span class="keys">Optionキーを押しながらクリック</span>すれば消え、もう一度で戻ります。</p></li>
+                    <li><h3>映画の間は静かに</h3><p>フルスクリーンのアプリの上では、ライトは動きを止めます。隠すこともできます。</p></li>
+                    <li><h3>夜は控えめに</h3><p>午後9時に暗くなり、朝に戻るようにできます。時刻は自分で決められます。</p></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="pocket" id="iphone" aria-labelledby="devices-title">
+            <h2 id="devices-title">同じライトを、iPhoneとiPadにも</h2>
+            <p class="lead">ウィジェットとしてホーム画面に飾ったり、夜の街で画面いっぱいに広げたり。</p>
+            <div class="group">
+                <figure class="pad"><img src="/media/screen-ipad.webp" alt="赤、白、青の電球のライトの下、自由の女神が立つ夜のニューヨーク港を映したiPad" width="1376" height="1032" loading="lazy" decoding="async"><figcaption>iPadでニューヨーク</figcaption></figure>
+                <figure class="phone" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/screen-iphone.mp4" poster="/media/screen-iphone.webp" width="660" height="1434" aria-label="赤と白の提灯のライトの下、雪の積もった夜の東京の路地を映したiPhone"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div><figcaption>iPhoneで東京</figcaption></figure>
+                <figure class="phone"><img src="/media/screen-iphone-countdown.webp" alt="iPhoneのMirabulbのCountdown画面：新年まであと2日、日付が灯るカレンダー" width="660" height="1434" loading="lazy" decoding="async"><figcaption>iPhoneのカウントダウン</figcaption></figure>
+            </div>
+            <a class="button" href="https://apps.apple.com/app/id6849975157">App Storeで入手</a>
+            <p class="fine">無料で試せます。都市と国は一度きりの購入によるロック解除に含まれ、お持ちのすべてのデバイスで使えます。iOS 18とiPadOS 18以降に対応。EUではまだ提供していません</p>
+            <p class="fine review">Appleが審査中のバージョン1.11から。</p>
+            <p class="more"><a href="/ja/iphone/">iPhoneとiPad用のMirabulbについて</a></p>
+        </section>
+
+        <section class="stage" id="tv" aria-labelledby="tv-title">
+            <h2 id="tv-title">見るものがないときのテレビに</h2>
+            <p class="lead">オーロラの下の湖、静かな暖炉の火、ウィーンの夕べでApple TVの画面を満たし、上辺にはライトを。お好みで時刻と残りの日数も表示できます。</p>
+            <figure class="tv"><img src="/media/tv-lake.webp" alt="山小屋とオーロラのある夜の湖を映したテレビ。温かな白の電球のライトの下に、時刻と新年までの日数" width="1920" height="1080" loading="lazy" decoding="async"></figure>
+            <div class="pair">
+                <figure class="tv" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/tv-fireplace.mp4" poster="/media/tv-fireplace.webp" width="1280" height="720" aria-label="燃える暖炉を映したテレビ。炉棚に沿って色とりどりの電球のライト"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div><figcaption>暖炉</figcaption></figure>
+                <figure class="tv"><img src="/media/tv-vienna.webp" alt="冬の夕べのウィーンの大観覧車を映したテレビ。上には赤、緑、金の電球" width="1280" height="720" loading="lazy" decoding="async"><figcaption>ウィーン</figcaption></figure>
+            </div>
+            <p class="fine review">Apple TV用のMirabulbはAppleが審査中で、まだApp Storeにはありません。</p>
+            <p class="fine">暖炉と一般シーンは無料です。都市と国は一度きりの購入によるロック解除に含まれます。tvOS 18以降に対応</p>
+        </section>
+
+        <section class="stage" id="vision" aria-labelledby="vision-title">
+            <h2 id="vision-title">Vision Proなら、部屋の中に</h2>
+            <p class="lead">自分の部屋の壁にライトを一本、またはカーテンのようにたっぷり飾れば、置いた場所にそのまま残ります。となりには、窓のように都市を開けます。</p>
+            <div class="pair">
+                <figure><img src="/media/vision-curtain.webp" alt="奥の壁に温かな白のライトのカーテンを飾ったリビング" width="1280" height="720" loading="lazy" decoding="async"><figcaption>ライトのカーテン</figcaption></figure>
+                <figure><img src="/media/vision-prague.webp" alt="夜のプラハの橋を望む広い窓が開いた、同じリビング" width="1280" height="720" loading="lazy" decoding="async"><figcaption>窓としてのプラハ</figcaption></figure>
+            </div>
+            <p class="fine review">Vision Pro用のMirabulbはAppleが審査中で、まだApp Storeにはありません。</p>
+            <p class="fine">無料で試せます。都市、国、そのほかのルックは一度きりの購入によるロック解除に含まれます。visionOS 26以降に対応</p>
+        </section>
+
+        <section class="shelf" aria-labelledby="shelf-title">
+            <h2 id="shelf-title">ライトの後ろに、街を飾る</h2>
+            <p class="lead">どの場所もMirabulbのために描かれ、その街の色のライトが付いています。一日にも合わせます。朝は朝の光、夜は窓の明かり、冬は雪。</p>
+            <figure class="cities" data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/cities.mp4" poster="/media/cities.webp" width="1280" height="720" aria-label="ビデオ：夜のプラハ、ニューヨーク、東京がMacの画面に順番に映り、それぞれに専用のライトが下がる"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div><figcaption>Macに映るプラハ、ニューヨーク、東京（ロック解除で利用可能）</figcaption></figure>
+            <ul class="cards" tabindex="0" aria-labelledby="shelf-title">
+                <li><img src="/media/card-lisbon.webp" alt="リスボン：黄、白、赤のキャンドル電球の下、タイル張りの家が並ぶ坂を黄色い路面電車がのぼる" width="660" height="880" loading="lazy" decoding="async"><h3>リスボン</h3><p>Yellow Tram</p></li>
+                <li><img src="/media/card-cairopyramids.webp" alt="カイロ：砂色、赤、紫の丸い電球の下、夕暮れのピラミッドのそばでラクダが休む" width="660" height="880" loading="lazy" decoding="async"><h3>カイロ</h3><p>Desert Evening</p></li>
+                <li><img src="/media/card-sanfranciscofog.webp" alt="サンフランシスコ：オレンジ、白、青のキャンドル電球の下、夕霧の中に赤い橋が立つ" width="660" height="880" loading="lazy" decoding="async"><h3>サンフランシスコ</h3><p>Orange in the Fog</p></li>
+                <li><img src="/media/card-kyiv.webp" alt="キーウ：オレンジ、金、白のキャンドル電球の下、青いケーブルカーが秋の木々のそばをのぼる" width="660" height="880" loading="lazy" decoding="async"><h3>キーウ</h3><p>Chestnuts in Autumn</p></li>
+                <li><img src="/media/card-riosugar.webp" alt="リオデジャネイロ：色とりどりのキャンドル電球の下、高い岩山のふもとの湾をヨットが渡る" width="660" height="880" loading="lazy" decoding="async"><h3>リオデジャネイロ</h3><p>Sunset over the Bay</p></li>
+                <li><img src="/media/card-copenhagencanal.webp" alt="コペンハーゲン：黄、赤、青の丸い電球の下、夜の運河に色鮮やかな家が並ぶ" width="660" height="880" loading="lazy" decoding="async"><h3>コペンハーゲン</h3><p>Harbor Houses</p></li>
+                <li><img src="/media/card-hongkongharbor.webp" alt="香港：赤、金、緑の丸い電球の下、赤い帆のジャンク船が港を渡る" width="660" height="880" loading="lazy" decoding="async"><h3>香港</h3><p>Red Sail</p></li>
+                <li><img src="/media/card-edinburghcastle.webp" alt="エディンバラ：紫、緑、銀の丸い電球の下、雪の岩山に城が立つ" width="660" height="880" loading="lazy" decoding="async"><h3>エディンバラ</h3><p>Heather Hills</p></li>
             </ul>
-            <p class="fine">Classic Warm、Classic Multicolor、Classic Coolは一年中無料、Pumpkin Patch、Bats、Ghostsは10月中ずっと無料です。ほかのテーマは、一度きりの購入によるロック解除に含まれます。</p>
+            <ul class="names">
+                <li><strong>ヨーロッパ</strong> <span>ハルキウ、キーウ、リヴィウ、オデーサ、キシナウ、プラハ、ワルシャワ、グダニスク、ウィーン、ブダペスト、コペンハーゲン、ローマ、アテネ、イスタンブール、ストックホルム、オスロ、ベルリン、ミュンヘン、ハンブルク、パリ、ロンドン、エディンバラ、ダブリン、アムステルダム、ブルージュ、ブリュッセル、ヴェネツィア、バルセロナ、マドリード、リスボン</span></li>
+                <li><strong>南北アメリカ</strong> <span>ニューヨーク、シカゴ、サンフランシスコ、リオデジャネイロ、ブエノスアイレス</span></li>
+                <li><strong>アジア</strong> <span>東京、北京、ソウル、香港、シンガポール</span></li>
+                <li><strong>アフリカ</strong> <span>カイロ、ケープタウン</span></li>
+                <li><strong>国</strong> <span>ウクライナ、チェコ、ドイツ、アメリカ</span></li>
+            </ul>
+            <p class="fine">都市と国は、一度きりの購入によるロック解除に含まれます。どれも先にプレビューできます。雪の山小屋から港まで、一般のシーンは無料です。</p>
+            <p class="fine review">Appleが審査中のバージョン1.11から。</p>
         </section>
+
+        <section class="days" aria-labelledby="days-title">
+            <h2 id="days-title">一年中、あなたの日のためのライト</h2>
+            <p class="lead">シーンは季節に合わせて変わり、ライトはあなたの日に合わせられます。</p>
+            <div class="year"><picture><source media="(max-width: 700px)" srcset="/media/year-tall.webp" width="720" height="900"><img src="/media/year.webp" alt="木組みの家が並ぶ同じ通りの春、夏、秋、冬を、電球色のライトの下に並べた絵" width="1736" height="728" loading="lazy" decoding="async"></picture></div>
+            <ul class="facts">
+                <li><h3>Countdown</h3><p>祝日、誕生日、旅行までのカウントダウンは無料で、自分の日ひとつでライトを変えられます。ほかの日にもそれぞれのライトを使うには、ロック解除が必要です。</p></li>
+                <li><h3>Weather</h3><p>ライトを外の天気に合わせます。オンにするまではオフのままで、ロック解除に含まれます。</p></li>
+                <li><h3>Hours Ahead</h3><p>1時間ごとに電球がひとつ、その時間の気温の色で並ぶウィジェットです。無料です。</p></li>
+            </ul>
+            <p class="fine review">Appleが審査中のバージョン1.11から。</p>
+        </section>
+
         <section class="offer" aria-labelledby="offer-title">
-            <h2 id="offer-title" class="heading">基本はずっと無料、残りは一度の購入で</h2>
+            <h2 id="offer-title">無料で試せて、残りは一度の購入で</h2>
             <div class="offer-parts">
-                <div><h3>無料</h3><p>キャンドル電球の3つのクラシックなテーマ、SteadyとTwinkleのパターン、すべてのディスプレイ、See through、夜の減光を、好きなだけ使えます。ハロウィンのパックは10月中ずっと無料です。</p></div>
-                <div><h3>一度きりの購入によるロック解除</h3><p>すべてのテーマ、電球の形、パターン、SlideとSwing、そして手で並べたライト。お支払いは一度だけで、サブスクリプションはありません。ファミリー共有にも対応しています。</p></div>
+                <div><h3>無料</h3><ul><li>一年中使える3つのクラシックテーマ</li><li>すべての一般シーン</li><li>Mac、iPhone、iPadのウィジェット</li><li>Macのすべてのディスプレイと、夜の減光</li><li>好きな日までのカウントダウン</li><li>すべての都市と国のプレビュー</li></ul></div>
+                <div><h3>一度きりの購入によるロック解除</h3><ul><li>46の都市と国すべて</li><li>すべてのテーマ、電球の形、パターン</li><li>天気と、すべての自分の日に合わせるライト</li><li>Swing、Slide、自分で並べたライト</li><li>お持ちのすべてのデバイスで、ファミリー共有にも対応</li></ul></div>
             </div>
-            <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Mac App Storeで入手</a>
+            <p class="fine review">Appleが審査中のバージョン1.11から。</p>
         </section>
-        <h2 class="heading">ライトの下で過ごす一日</h2>
-        <ol class="hours">
-            <li><p class="time"><time datetime="09:00">9:00<small></small></time></p> <div class="hour"> <h3>開けば、もう灯っている</h3> <p>Mirabulbを開くとすぐにライトが下がります。メニューバーの小さな電球をクリックすると、別のテーマを選べます。アカウントも特別な許可も不要です。</p> <div class="panel"><img class="for-light" src="/media/quick-panel-light.webp" alt="クイックパネル：LightsとBrightness、6つのテーマ、3段階の密度、Bulb sizeとPattern" width="680" height="1150" loading="lazy" decoding="async"><img class="for-dark" src="/media/quick-panel-dark.webp" alt="クイックパネル：LightsとBrightness、6つのテーマ、3段階の密度、Bulb sizeとPattern" width="680" height="1150" loading="lazy" decoding="async"></div> </div></li>
-            <li><p class="time"><time datetime="16:00">16:00<small></small></time></p> <div class="hour"> <h3>2台目のディスプレイをつなぐ</h3> <p>ライトはすべてのディスプレイとすべての操作スペースに下がります。1つの画面だけにしたいときは、Settingsで選びます。</p> <img class="wide" src="/media/displays.webp" alt="並んだ2台のディスプレイ。それぞれの上部に電球色のライトが下がっている" width="1280" height="640" loading="lazy" decoding="async"> </div></li>
-            <li><p class="time"><time datetime="17:00">17:00<small></small></time></p> <div class="hour"> <h3>通話の前にはオフに</h3> <p>画面共有ではライトも映ります。Optionキーを押しながらメニューバーの電球をクリックするとオフに、もう一度で元に戻ります。</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/off-for-a-call-wide.mp4" poster="/media/off-for-a-call-wide.webp" data-tall="/media/off-for-a-call-tall.mp4" data-tall-poster="/media/off-for-a-call-tall.webp" width="1280" height="720" aria-label="ビデオ：Optionキーを押しながらメニューバーの電球をクリックするとライトが消え、もう一度クリックするとつく"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div></div> </div></li>
-            <li><p class="time"><time datetime="20:00">20:00<small></small></time></p> <div class="hour"> <h3>映画を観る</h3> <p>フルスクリーンAppの上では、ライトは動きを止めます。<strong>Hide</strong>を選べば、終わるまで隠れます。</p> </div></li>
-            <li><p class="time"><time datetime="21:00">21:00<small></small></time></p> <div class="hour"> <h3>夜は明るさを落とす</h3> <p><strong>Dim in the evening</strong>をオンにすると、ライトは21:00に暗くなり、7:00に元に戻ります。時刻は変更できます。</p> <div data-plays><div class="frame"><video controls muted loop playsinline preload="none" src="/media/evening-dim-wide.mp4" poster="/media/evening-dim-wide.webp" width="1280" height="720" aria-label="ビデオ：21:00に夕暮れのデスクトップの上でライトが暗くなり、7:00にまた明るくなる"></video><div class="film-controls"><button type="button" class="clips-pause pause" data-label-pause="動画を一時停止" data-label-play="動画を再生" hidden>動画を一時停止</button></div></div></div> </div></li>
-        </ol>
-        <section class="devices" id="iphone" aria-labelledby="iphone-title">
-            <div class="devices-row">
-                <div class="devices-words">
-                    <h2 id="iphone-title">同じライトを、iPhoneとiPadにも</h2>
-                    <p>ウィジェットとしてホーム画面に吊るしたり、静かな夜の景色で画面いっぱいに灯したり。ウィジェットをタップすると電球がきらめき、やがて落ち着きます。</p>
-                    <a class="button" href="https://apps.apple.com/app/id6849975157">App Storeで入手</a>
-                    <p class="fine">無料。iOS 18、iPadOS 18以降に対応。EUではまだ提供していません</p>
-                    <p><a href="/ja/iphone/">iPhoneとiPad用のMirabulbについて</a></p>
-                </div>
-                <div class="devices-pair">
-                    <img class="device pad" src="/media/ipad-night.webp" alt="電球色のライトの下に雪の夜が画面いっぱいに広がるiPad。時刻とクリスマスまでの日数が表示されている" width="1000" height="1333" loading="lazy" decoding="async">
-                    <img class="device phone" src="/media/iphone-widgets.webp" alt="Mirabulbのウィジェットが3つあるiPhoneのホーム画面。クリスマスまでのカウントダウンと2本のライト" width="660" height="1434" loading="lazy" decoding="async">
-                </div>
-            </div>
-        </section>
+
         <section class="end" aria-labelledby="end-title">
-            <h2 id="end-title" class="heading">今日から、あなたのMacにも</h2>
-            <p>Mirabulbは無料で試せます。macOS 15 Sequoia以降が必要です。一度の購入で残りのすべてのロックを解除できます。サブスクリプションはありません。</p>
+            <h2 id="end-title">今日から、あなたのMacにも</h2>
             <a class="button on-phone" href="https://apps.apple.com/app/id6849975157">App Storeで入手</a>
             <a class="button" href="https://apps.apple.com/app/id6849975157?platform=mac">Mac App Storeで入手</a>
-            <p class="fine">アカウントもトラッキングもありません。初期設定では、Macの外には何も送信されません。<a href="/ja/privacy/">プライバシーポリシー</a></p>
+            <p class="fine">どの許可もなしで動きます。Mirabulbが許可を求めるのは、カレンダーから日を追加するとき、壁紙を保存するとき、外の天気に合わせるとき、まわりの壁にライトを飾るときだけです。アカウントもトラッキングもありません。<a href="/ja/privacy/">プライバシーポリシー</a></p>
         </section>
     </main>
     <footer class="site-footer">
